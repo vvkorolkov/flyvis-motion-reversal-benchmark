@@ -1,0 +1,30 @@
+{
+  "energy_upper_zero_bracket": [
+    0.7833966327738017,
+    0.7833966327784583
+  ],
+  "energy_lower_zero_bracket": [
+    0.07315053927944973,
+    0.07315053928468843
+  ],
+  "witness_root_brackets": [
+    [
+      0.8599344539642334,
+      0.8599344635009766
+    ],
+    [
+      0.8587609577178955,
+      0.8587609672546387
+    ]
+  ],
+  "discovered_active_counts": [
+    13,
+    479
+  ],
+  "individual_A_energy": -0.642295209660141,
+  "joint_energy_lower": -0.23138161806880286,
+  "reference_dual": "49671/3025000",
+  "original_joint_lower": 0.0164201652892562,
+  "fitted_joint_lower": 0.023358409156376297,
+  "attained_joint_upper": 0.024428194
+}

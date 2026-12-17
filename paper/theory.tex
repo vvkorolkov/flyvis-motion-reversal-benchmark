@@ -1,0 +1,245 @@
+\section{Contrast modulation in a correlation detector}\label{thy:setup}
+
+Consider a grating on a ring of 80 pixels. At pixel \(x\) and integer frame \(t\) the luminance is
+\begin{equation}
+ I_{s,t}(x)=\tfrac12+Cg_t\cos(kx-\omega_s t+\phi_s),\qquad
+ C=\tfrac38,\quad k=\tfrac{\pi}{8},\quad
+ (\cos\omega_A,\cos\omega_B)=(\tfrac23,-\tfrac13).
+ \label{thy:movie}
+\end{equation}
+We take \(0<\omega_s<\pi\). Both carriers move rightward, by \(2.142\) and \(4.865\) pixels per frame respectively. The ring contains five whole wavelengths. The spatial average therefore eliminates dependence on the initial phase \(\phi_s\). Our main class consists of real, spatially uniform gains of any finite integer period \(P\), with
+\begin{equation}
+  b=\tfrac18\le g_t\le1,\qquad
+  \langle g\rangle=\mu=\tfrac{11}{32},\qquad
+  r_\ell=\langle g_t g_{t-\ell}\rangle .
+  \label{thy:gain}
+\end{equation}
+Angle brackets denote a complete-period average. Only the gain wraps after \(P\) frames. The grating continues to advance. Every gain in this class preserves contrast polarity and spatial mean luminance.
+
+Let \(w_\ell\) be the weights on causal delays \(\ell\ge1\), with \(\sum_\ell |w_\ell|<\infty\). For each delay we average
+\(I_{s,t-\ell}(x)I_{s,t}(x+1)-I_{s,t-\ell}(x+1)I_{s,t}(x)\)
+over pixels and time. The difference of the two cosine products gives \(C^2\sin k\,r_\ell\sin(\ell\omega_s)\). Define \(S_s\) by dividing the weighted sum by its value at the constant gain \(\mu\), provided that control is positive. Then
+\begin{equation}
+  S_s(g)=
+  \frac{\sum_{\ell\ge1} w_\ell r_\ell\sin(\ell\omega_s)}
+       {\mu^2\sum_{\ell\ge1} w_\ell\sin(\ell\omega_s)} .
+  \label{thy:score}
+\end{equation}
+For a fixed detector and speed, \(S_s<0\) is a reversal. A single gain reverses both scenes exactly when \(\max(S_A,S_B)<0\).
+
+Equation~\eqref{thy:score} explains how a positive modulation can change the sign. The carrier advances by less than half a wavelength per frame, yet a comparison several frames apart can accumulate enough phase for \(\sin(\ell\omega_s)\) to be negative. Repeating high-contrast frames at a chosen separation increases the weight of those frame pairs in the correlation. In a fixed-lag comparison this is temporal aliasing of a translating periodic pattern. A mixture of lags can switch sign when the relative contributions change. In the frequency domain, multiplying the grating by a temporal modulation produces sidebands. The signs and sensitivities of the detector at those frequencies determine the net directional response.
+
+\subsection{Two delays with an attainable common bound}\label{thy:delays}
+
+Take \(w_3=w_4=1\) and all other weights zero. Substituting the two temporal frequencies in \eqref{thy:score} gives
+\begin{equation}
+ S_A=\frac{21r_3-8r_4}{13\mu^2},\qquad
+ S_B=\frac{-15r_3+28r_4}{13\mu^2}.
+ \label{thy:delay-score}
+\end{equation}
+Thus \(A\) reverses for \(r_4/r_3>21/8\), while \(B\) reverses for \(r_4/r_3<15/28\). Each condition can be met separately. In a period of eight frames, set two gains to one and the other six to \(b\). If the high frames have indices \(0,4\), the fourth-lag overlap is maximal. If they have indices \(0,3\), the third-lag overlap grows while the fourth-lag overlap vanishes.\footnote{Overlap here counts products of the deviations from the floor \(b\). All raw lag products are strictly positive.}
+
+\begin{table}[htbp]
+ \centering\small
+ \caption{Complete-period normalized responses in the two-delay control. Indices start at zero. The two individual witnesses have identical gain histograms.}
+ \label{thy:delay-table}
+ \begin{tabular}{@{}lrrrr@{}}\toprule
+ High indices & \(r_3\) & \(r_4\) & \(S_A\) & \(S_B\)\\\midrule
+ Constant \(\mu\) & \(121/1024\) & \(121/1024\) & \(1\) & \(1\)\\
+ \(0,4\) & \(9/128\) & \(67/256\) & \(-632/1573\) & \(6424/1573\)\\
+ \(0,3\) & \(85/512\) & \(9/128\) & \(2994/1573\) & \(-534/1573\)\\
+ \(0,1\) & \(9/128\) & \(9/128\) & \(72/121\) & \(72/121\)\\\bottomrule
+ \end{tabular}
+\end{table}
+
+\newtheorem{motionprop}{Proposition}
+\begin{theorem}[Two-delay minimax]\label{thy:delay-bound}
+Let \(0\le b\le\mu\le1\), \(\mu>0\), and allow every finite-period gain in \([b,1]\) with mean \(\mu\). Suppose the two positive-control-normalized scores are
+\(S_s=[p_s r_3+(1-p_s)r_4]/\mu^2\).
+If the interval with endpoints \(p_A,p_B\) intersects \([0,1]\), every common gain satisfies
+\[
+ \max(S_A,S_B)\ge \frac{L}{\mu^2}
+    =1-(1-b/\mu)^2,\qquad L=2b\mu-b^2 .
+\]
+If additionally \(\mu\le(3+4b)/7\), this bound is attained.
+\end{theorem}
+\begin{proof}
+For every lag, \(r_\ell=L+\langle(g_t-b)(g_{t-\ell}-b)\rangle\ge L\). Choose a convex combination of the two scores whose coefficient on \(r_3\) is \(q\in[0,1]\) before division by \(\mu^2\). Its other coefficient is \(1-q\), which proves the inequality. For attainment use a seven-frame cycle \((h,h,h,b,b,b,b)\), where \(h=(7\mu-4b)/3\). The hypotheses give \(b\le h\le1\). Two of the first three positions never differ by \(3\) or \(4\) modulo seven. Thus both lag products equal \(L\) and both scores attain the lower bound. The mean restriction is a sufficient construction. Constant zero gain has no normalized response.
+\end{proof}
+For equal weights on delays three and four, \(p_s=\sin(3\omega_s)/[\sin(3\omega_s)+\sin(4\omega_s)]\) when the constant response is positive. At the reference speeds these weights are \(21/13,-15/13\); mixing the scores with weights \(5/12,7/12\) eliminates \(r_3\). The sharp value \(72/121\) follows from the floor and mean, and the adjacent eight-frame peaks in Table~\ref{thy:delay-table} also attain it. Separate reversal at both speeds is a further property, not a hypothesis of the minimax identity.
+
+The separation persists when the weight on delay four is changed to \(h>0\). Both constant controls are positive for \(15/28<h<21/8\). In that interval the sign thresholds apply to \(h r_4/r_3\). Writing \(d_A=21-8h\), \(d_B=28h-15\), the convex weights \(15d_A/(468h)\), \(21d_B/(468h)\) again leave \(r_4/\mu^2\). The common minimum therefore remains \(72/121\). Both scenes are individually reversible exactly when \(189/268<h<335/168\). Indeed \(L\le r_\ell\le U=(1+b)\mu-b=67/256\), by the squared-difference bound \(r_\ell\le\langle g^2\rangle\) and \((g-b)(1-g)\ge0\). The first individual schedule in Table~\ref{thy:delay-table} attains the maximum ratio \(U/L\). To approach the opposite extreme \(L/U\), use high indices \(0,3,\ldots,3(3N-1)\) in a period \(12N\). Then \(r_4=L\) and \(r_3=U-(1-b)^2/(12N)\). Substitution of the two extreme ratios gives the open interval above.
+
+\subsection{A signed control at matched contrast energy}\label{thy:signed}
+Changing the sign of \(g_t\) reverses contrast polarity at the affected frames. To isolate the role of the allowed period in this larger class, retain the mean \(\mu\) and bound the mean square by \(E=67/256\), the value of the eight-frame positive witnesses. Set \(V=E-\mu^2=147/1024\). With the Fourier transform normalized by \(1/P\), let \(v_j=|\widehat{g-\mu}_j|^2\) and \(\theta_j=2\pi j/P\). Then
+\begin{equation}
+ r_\ell=\mu^2+\sum_jv_j\cos(\ell\theta_j),\qquad
+ v_j\ge0,\qquad \sum_j v_j\le V .
+ \label{thy:acf}
+\end{equation}
+
+For \(P=8\), the exact minimum of \(\max(S_A,S_B)\) is
+\begin{equation}
+ m_8=\frac{1028-588\sqrt2}{2057}=0.095499\ldots .
+ \label{thy:signed-opt}
+\end{equation}
+To verify the lower bound put \(a_j=(21\cos3\theta_j-8\cos4\theta_j)/13\) and \(b_j=(-15\cos3\theta_j+28\cos4\theta_j)/13\). In the convex combination \(\lambda S_A+(1-\lambda)S_B\), take \(\lambda=(411+26\sqrt2)/612\). Direct substitution for \(j=1,2,3,4\) shows that the smallest combined coefficient \(\lambda a_j+(1-\lambda)b_j\) is \(-(7+4\sqrt2)/17\), attained at \(j=1,4,7\) over the full set of nonzero modes. Equation~\eqref{thy:acf} bounds the combined score below by \(1-(V/\mu^2)(7+4\sqrt2)/17=m_8\). Equality follows by assigning fraction \(s=(5-2\sqrt2)/17\) of the variance to the alternating mode \(j=4\). Explicitly,
+\[
+ g_t=\mu+\sqrt{2V(1-s)}\cos(\pi t/4)+\sqrt{Vs}\,(-1)^t .
+\]
+Substitution gives \(S_A=S_B=m_8\), and the sum of the three absolute amplitudes is below \(0.98\). Thus the optimum is attained even under \(|g_t|\le1\). For \(P=7\), shifts by three and four have the same autocorrelation because \(4\equiv-3\bmod 7\). The gain \(\mu+\sqrt{2V}\cos(2\pi t/7)\) has the same mean and variance, lies in \([-1,1]\), and gives both scores \(1-(147/121)\cos(\pi/7)<0\). An observation of 56 frames contains whole periods for both comparisons.
+
+\section{A first-order temporal filter}\label{thy:lowpass}
+
+A delay distribution arises directly from an exponentially filtered input. Let \(y_t(x)=\rho y_{t-1}(x)+(1-\rho)I_t(x)\) with \(0<\rho<1\), and compare \(y_{t-1}\) at one pixel with the present input at its neighbor. The one-frame offset fixes the timing convention. In steady state the weights in \eqref{thy:score} are \(w_\ell=(1-\rho)\rho^{\ell-1}\). The unmodulated response is positive on both gratings since
+\(\sum_{\ell\ge1}\rho^{\ell-1}\sin(\ell\omega)=\sin\omega/(1-2\rho\cos\omega+\rho^2)>0\).
+
+\begin{theorem}\label{thy:lowpass-bound}
+Under \eqref{thy:movie}--\eqref{thy:gain}, at retention \(\rho=43/50\) both gratings admit individual reversals. Every admissible shared gain of any finite integer period satisfies
+\[
+       \max(S_A,S_B)\ \ge\ \frac{49671}{3025000}>0.01642 .
+\]
+At retention \(\rho=19/20\), a single admissible gain reverses both gratings.
+\end{theorem}
+
+\paragraph{Individual and shared witnesses.}
+At \(\rho=43/50\) the witness for \(A\) consists of ten length-six blocks with high index \(3\), followed by four length-nineteen blocks with high indices \(3,4,9,10,15,16\). Each block uses local zero-based indexing and levels \(b,1\). The witness for \(B\) repeats \((25/32,b,b)\). At \(\rho=19/20\) use a length-thirteen gain with ones at \(0,6,12\), gain \(\mu\) at \(7\), and \(b\) elsewhere. All three have the required mean.
+For each schedule, set \(z=\rho e^{i\omega}\). The weighted numerator in \eqref{thy:score}, after canceling the factor \(1-\rho\), is
+\[
+ \frac{1}{\rho}\operatorname{Im}
+ \frac{\sum_{\ell=1}^P r_\ell z^\ell}{1-z^P}.
+\]
+Since \(\cos\omega\) is rational, every complex operation in this expression can use pairs \(p+i q\sin\omega\) with \(p,q\) rational. Dividing by the corresponding control cancels \(\sin\omega\). This gives exact signs for the schedules in Table~\ref{thy:lp-witness} without truncating the infinite response.
+
+\begin{table}[htbp]\centering\small
+\caption{Steady-state normalized scores for the exponential filter. Values are rounded after the sign check in rational arithmetic. The first witness produces a small negative signal, about \(0.044\%\) of the constant-gain response on \(A\).}
+\label{thy:lp-witness}
+\begin{tabular}{@{}lrlrr@{}}\toprule
+Retention & Period & Gain & \(S_A\) & \(S_B\)\\\midrule
+\(0.86\) & 136 & Individual for \(A\) & \(-0.00043618\) & \(+0.48459652\)\\
+\(0.86\) & 3 & Individual for \(B\) & \(+0.76478913\) & \(-3.00268181\)\\
+\(0.95\) & 13 & Shared & \(-0.95943519\) & \(-1.50227194\)\\\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Amplitude of the individual reversal.}
+The period-136 response is close to zero. To test whether this magnitude is forced by the filter, consider a longer analytic witness for scene \(A\), constructed separately from the schedules in Table~\ref{thy:lp-witness}. Concatenate \(3n\) six-frame blocks with high index 1 and \(2n\) thirteen-frame blocks with high indices \(1,2,7,8\), using levels \(b,1\). Exactly \(11n\) of the \(44n\) frames are high. At \(\rho=43/50\), \(n=10\) gives \(-0.006210<S_A<-0.006209\); \(n=100\) gives \(-0.009859<S_A<-0.009858\) and \(0.90850<S_B<0.90852\). These intervals follow by evaluating the first 160 terms of \eqref{thy:score} rationally using \(\sin(\ell\omega)/\sin\omega\). The absolute omitted contribution is at most
+\[
+ \frac{2U(1-2\rho c+\rho^2)\rho^{160}}{\mu^2(1-\rho)},
+ \qquad c=\cos\omega,\quad U=67/256,
+\]
+since \(r_\ell\le U\) and \(\sin\omega>1/2\) at both speeds. Longer periods thus give a larger negative mean response at the cost of longer observation times. The period-4400 witness still reaches only about one percent of the unmodulated response.
+
+\paragraph{An all-period certificate at retention \(43/50\).}
+It remains to exclude all shared gains at this retention. A numerical search over a finite set of periods cannot establish this part of Theorem~\ref{thy:lowpass-bound}. Write \(e_j=v_j/\mu^2\), \(x_j=\cos\theta_j\) and let \(T_\ell(x)\) denote the Chebyshev polynomial \(\cos(\ell\arccos x)\). Equation~\eqref{thy:acf} gives the normalized centered lag products \(M_\ell=(r_\ell-\mu^2)/\mu^2=\sum_j e_jT_\ell(x_j)\). For \(c=\cos\omega\), \(z_0=1+\rho^2\), the normalized score has representation
+\begin{align}
+ S_c&=1+\sum_j e_j H_c(x_j),\qquad H_c(x)=N_c(x)/D_c(x),\label{thy:transfer}\\
+ N_c(x)&=(z_0-2\rho c)(z_0x-2\rho c),\nonumber\\
+ D_c(x)&=(z_0-2\rho c x)^2-4\rho^2(1-c^2)(1-x^2).\nonumber
+\end{align}
+This follows by evaluating the sine sums at \(\omega\pm\theta_j\). The denominator is the product of the positive terms \(\lvert1-\rho e^{i(\omega\pm\arccos x)}\rvert^2\).
+
+The spectral powers alone do not encode the gain range. To use this constraint set \(u_t=(g_t-b)/(1-b)\in[0,1]\), which has mean \(1/4\). Then \(M_\ell=(784/121)(\langle u_t u_{t-\ell}\rangle-1/16)\). We use the following valid inequalities.
+\begin{enumerate}
+\item \(M_0\le147/121\) since \(u_t^2\le u_t\), and \(-M_\ell\le49/121\) since all products are nonnegative.
+\item For \(0<i<j\), any sum of two of \(M_i,M_j,M_{j-i}\) minus the third is at most \(147/121\). For instance \(xy+xz-yz\le x\) on \([0,1]^3\) by checking binary vertices and interpolating separately in each variable. Apply this to three shifted gains, average and permute the shifts.
+\item \(W=-\sum_{\ell=1}^5(6-\ell)M_\ell\le343/121\). On six consecutive samples \(1-\sum_i u_i+\sum_{i<j}u_iu_j\ge0\), since the expression at a binary vertex with \(k\) ones is \((k-1)(k-2)/2\). Separate affine interpolation and averaging give the stated bound. These pointwise inequalities also hold when shifts coincide modulo \(P\).
+\end{enumerate}
+
+Let \(L_h(M)\le B_h\) denote these inequalities and construct \(G(x)=\sum_h\eta_h L_h(T_0(x),T_1(x),\ldots)\) with the nonnegative multipliers in Table~\ref{thy:mult}. Use \(\lambda=86717/100000\) and abbreviate the two sets of polynomials in \eqref{thy:transfer} by \(N_A,D_A,N_B,D_B\). The degree-22 polynomial
+\begin{equation}
+  p=\lambda N_A D_B+(1-\lambda)N_B D_A+G D_A D_B
+  \label{thy:certpoly}
+\end{equation}
+is positive on \([-1,1]\). Here is a reproducible exact check. Expand \(p(2u-1)=\sum_i q_i u^i\). Its Bernstein coefficients on \([0,1]\) are \(b_k=\sum_{i=0}^k q_i\binom{k}{i}/\binom{22}{i}\). Subdivide three times at the midpoints by averaging adjacent Bernstein coefficients (de Casteljau subdivision). Each of the 23 coefficients on each of the eight resulting intervals exceeds \(1/1000\), as verified over rational numbers in \texttt{verify\_lowpass.py}. Positivity follows throughout each interval because Bernstein basis polynomials are nonnegative and sum to one.
+
+\begin{table}[htbp]\centering\small
+\caption{Rational certificate for Eq.~\eqref{thy:certpoly}. Each listed integer multiplier is divided by \(100000\). Signs for triples apply to \(M_i,M_j,M_{j-i}\) in that order.}
+\label{thy:mult}
+\begin{tabular}{@{}llr@{}}\toprule
+Linear form & Lag or triple \((i,j,\mathrm{signs})\) & Multiplier numerator\\\midrule
+\(M_0\) & --- & 27500\\
+\(-M_\ell\) & \(2,4,8,10,16\) & \(8591,16171,2742,2962,706\)\\
+Triple & \((6,7,++-)\) & 8107\\
+ & \((1,13,-++)\) & 3433\\
+ & \((6,11,+-+)\) & 5359\\
+ & \((6,13,++-)\) & 1739\\
+ & \((6,17,+-+)\) & 3577\\
+ & \((6,18,+-+)\) & 2168\\
+\(W\) & \(1,\ldots,5\) & 8009\\\bottomrule
+\end{tabular}
+\end{table}
+
+Finally divide \eqref{thy:certpoly} by \(D_A D_B>0\), weight by the nonnegative powers \(e_j\), and sum over frequency. Since \(\sum_j e_jG(x_j)=\sum_h\eta_hL_h(M)\le\sum_h\eta_hB_h\),
+\[
+ \max(S_A,S_B)\ge\lambda S_A+(1-\lambda)S_B
+ \ge 1-\sum_h\eta_h B_h=\frac{49671}{3025000}.
+\]
+Together with the three explicit witnesses this completes the proof. The bound suffices for exclusion. The strict individual reversals and the positive common margin persist in a neighborhood of \(43/50\). The witnesses have finite periods, and the kernels in \eqref{thy:transfer} vary uniformly continuously with \(\rho\) on the compact frequency interval near that retention, with \(\sum_j e_j=M_0\le147/121\). These results alone give no unique transition point. The interpretation in physical time depends on frame duration through the decay time \(-\Delta t/\log\rho\).
+
+\subsection{Which parameter changes remove the exclusion?}\label{thy:map}
+Figure~\ref{fig:theory} distinguishes exclusion of the slow grating alone from exclusion that requires both gratings. For each retention and floor we recomputed the spectral lower bound, including the moment correction when it improved the result. For general floor \(b\), the normalized variable \(u=(g-b)/(1-b)\) has mean \(d=(\mu-b)/(1-b)\). With \(s=(1-b)^2/\mu^2\), the variance and triangle caps are \(sd(1-d)\), the cap for \(-M_\ell\) is \(sd^2\), and the six-frame cap is \(s(15d^2-6d+1)\). These follow by the same pointwise inequalities as above. If the residual \(H_{\rm mix}+G\) has lower bound \(h\), its contribution is at least \(\min(0,h)M_0^{\rm cap}\). To bound a polynomial ratio on a frequency subinterval we use a common-degree Bernstein representation. When the denominator coefficients are positive, their normalized contributions make the ratio a convex combination of coefficient ratios.
+
+\input{figure-wrap}
+
+The witness search ranked finite waveforms by their spectra, then checked signs directly with rational lag products. We also concatenated long runs of three six-frame blocks with high index sets \(\{0\}\), \(\{0,1\}\), and \(\{0,3\}\). Integer block counts enforce the prescribed mean. For these signals the verifier includes every junction and bounds the discarded infinite lag tail geometrically. A search result supplies an upper bound on the minimax. On the \(15\times10\) grid, 69 points rule out slow-grating reversal by itself, nine admit individual reversals while excluding a common gain, and 71 admit a common gain. At the remaining point \((\rho,b)=(0.875,11/80)\), both gratings reverse individually and the joint bounds straddle zero. All slow-grating statuses are therefore determined. Of the 68 joint exclusions obtained with the original spectral certificate, three exhibit individual reversals of both gratings and 65 also exclude the slow grating alone.
+
+To strengthen the lower bounds, put \(u_t=(g_t-b)/(1-b)\), revisit the sequence from a uniform starting phase, and independently round each visited value to a Bernoulli bit with conditional mean \(u_t\). This preserves the products at every positive lag in expectation, including lags equal to a waveform period. A word of \(k+1\) consecutive bits and its one-sample shift have identical length-\(k\) marginals. We combine these stationarity identities with the gain variance cap and the nonnegative spectral measure of the original gain. The archived rational dual checks one inequality per binary word and one polynomial inequality on the full frequency domain. The certificate construction is given below.
+
+For the complementary constructive bounds, concatenate long runs of pulse trains, each with a different period and duty cycle. Choose rational duration shares so that the full waveform has exactly the required mean. If there are \(J\) runs and \(P\) frames in one repeat, at most \(J\ell\) products of lag \(\ell\) cross a boundary. On the two reference carriers \(\sin\omega>1/2\); hence replacing ideal infinite runs by the finite repeat costs at most \(2J(1-2\rho\cos\omega+\rho^2)/[\mu^2P(1-\rho)^2]\) in the normalized score. The certificates include this error. Table~\ref{tab:band-spacing} quantifies the retention scale on which individual and shared witnesses appear as the floor varies.
+
+\begin{table}[tbp]\centering\small
+\caption{First reversing witnesses in a refined retention scan for each gain floor. We scan \(0.50\) to \(0.95\) in steps of \(0.005\), then refine the first successful cell in steps of \(0.0005\). The last column is the difference between two sampled witness locations. Only Proposition~\ref{prop:separation-band} certifies separation throughout a continuous interval.}\label{tab:band-spacing}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Floor \(b\) & Slow witness & Shared witness & Difference in \(\rho\)\\\midrule
+\(0\) & 0.7365 & 0.7710 & 0.0345\\
+\(1/32\) & 0.7610 & 0.7875 & 0.0265\\
+\(1/16\) & 0.7905 & 0.8120 & 0.0215\\
+\(3/32\) & 0.8220 & 0.8375 & 0.0155\\
+\(9/80\) & 0.8435 & 0.8530 & 0.0095\\
+\(1/8\) & 0.8590 & 0.8645 & 0.0055\\
+\(11/80\) & 0.8700 & 0.8760 & 0.0060\\
+\(5/32\) & 0.8845 & 0.8930 & 0.0085\\
+\(3/16\) & 0.9085 & 0.9225 & 0.0140\\
+\(1/4\) & 0.9450 & \multicolumn{2}{c}{No shared witness in scan}\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{motionprop}[Separation throughout a retention interval]\label{prop:separation-band}
+For \(b=1/8\), \(\mu=11/32\) and the two reference carriers, each carrier admits a strictly negative normalized response throughout \(0.859\le\rho\le0.861\). For every admissible periodic gain in this interval, \(\max(S_A,S_B)\ge12921/3025000>0\).
+\end{motionprop}
+\noindent The verifier is \texttt{map\_certificates.py --interval}. To obtain the bound we added a cushion of \(1/100\) to the polynomial \(G\) and subtracted that cushion times the variance cap from the score bound. The cleared numerator has degrees at most eight in retention and 22 in modulation-frequency cosine. The tensor-product Bernstein coefficients are checked on the retention interval and eight frequency subintervals. For the two individual waveforms of periods 4400 and three, interval evaluation of the first 140 lags plus a geometric tail verifies negative scores throughout. At a 20-ms frame duration this certified interval corresponds to 131.59--133.64~ms. Already at \(\rho=0.865\) a finite common waveform reverses both gratings. These are inner and outer examples; they do not establish a globally unique window.
+
+\begin{motionprop}[Maximum magnitude of a slow-grating reversal]\label{prop:slow-strength}
+Under the assumptions of Proposition~\ref{prop:separation-band}, \(S_A>-0.03463\) for every admissible periodic gain and every \(\rho\) in the stated interval. Thus the magnitude of any negative slow-grating response is below \(3.5\%\) of the constant-gain response at the same retention.
+\end{motionprop}
+\noindent To verify the bound, use the finite-word inequality below with \(k=13\), hence \(2^{14}\) binary words. The stored rational coefficients are fixed across the entire retention interval. For the residual \(H_A-\sum_{\ell=0}^{13}y_\ell T_\ell\), the cleared numerator has degree at most 15 in \(x\) and four in \(\rho\). The denominator is strictly positive. The verifier \texttt{band\_amplitude.py} expresses both polynomials in a common tensor-product Bernstein basis on 64 frequency-cosine subintervals and the full retention interval. All denominator coefficients are positive. The smallest coefficient ratio bounds the residual below and gives \(S_A\ge -0.03462993\) after outward rounding. At \(\rho=0.86\) the period-4400 construction above attains a reversal of about \(0.99\%\). The upper bound and this attainable example quantify different sides of the optimization.
+
+\begin{motionprop}[A bracket on the gain floor]\label{prop:floor-bracket}
+For the same two carriers and mean at \(\rho=0.86\), a shared reversal exists for \(0\le b\le0.1203\); every admissible waveform fails to reverse both carriers for \(0.1219\le b\le\mu\).
+\end{motionprop}
+\noindent At the lower endpoint, \texttt{block\_witnesses.py} computes a finite block waveform with both scores below \(-0.00020\), including all junctions and an infinite-tail enclosure. At the upper endpoint the certificate gives \(\max(S_A,S_B)\ge336557561/2363281250000>0\). The command \texttt{certify.py --map} reproduces both calculations. Raising the floor restricts the admissible waveforms, which extends each endpoint result to the stated range. This locates the effect of the modulation-depth constraint with fixed peak, mean, speeds and memory. For comparison, the period-80 witness at \(b=3/32\) gives \((-0.04872,-0.02482)\). A single unit flash every six frames gives \((-2.361,-7.738)\) under its own constant-mean normalization; its mean is \(1/6\), outside the fixed-mean experiment.
+
+\begin{motionprop}[Individual exclusion at sampled carriers]\label{prop:slow-carriers}
+At \((\rho,b,\mu)=(0.86,1/8,11/32)\), every admissible periodic gain has a positive score for each carrier \(f=k/100\) cycles/frame, \(k=1,\ldots,12\).
+\end{motionprop}
+\noindent The verifier \texttt{map\_individual.py} encloses \(\cos(2\pi f)\) by rational endpoints, then evaluates the variance and moment bounds over all modulation frequencies. The smallest of the twelve certified lower bounds exceeds \(0.0332\). At 0.13 the computed lower and upper bounds straddle zero. Each grid point from 0.14 to 0.49 admits a reversal, as do both original carriers. These results are pointwise. At \(0.15\) and \(0.20\) cycles/frame explicit gains give scores of approximately \(-0.138\) and \(-0.782\). Reducing just the slow angular frequency by \(10\%\) prevents its reversal (score at least \(+0.04836\)); increasing it by \(10\%\) permits a shared 200-frame waveform with scores about \((-0.055,-0.190)\).
+
+For other one-at-a-time changes about the original point, reducing retention by \(10\%\) excludes slow-scene reversal; increasing retention by \(10\%\) produces a common witness. Lowering the floor by \(10\%\) permits joint reversal, while raising it retains joint exclusion. Raising the mean by \(10\%\) retains joint exclusion; at the lower mean the calculated bounds straddle zero. For the particular thirteen-frame waveform at retention \(0.95\), a \(10\%\) reduction in retention restores both positive signs. The corresponding increase lies outside the stable filter domain. These time constants describe the analytic filter and do not calibrate FlyVis or a biological delay.
+
+\paragraph{Verification of finite-word lower bounds.}\label{sec:word-certificate}
+Write \(d=(\mu-b)/(1-b)\), \(s=(1-b)^2/\mu^2\), and let \(w\) range over binary words of length \(k+1\) with probabilities \(p_w\). Let \(a_0\) be the most recent bit and \(a_\ell\) the bit \(\ell\) steps earlier. For the original spectral measure \(\nu=\sum_j e_j\delta_{x_j}\),
+\[
+ \sum_w p_w a_0=d,\qquad \int T_\ell\,d\nu=s\left(\sum_w p_w a_0a_\ell-d^2\right)\ (1\le\ell\le k),\qquad
+ 0\le \int 1\,d\nu\le V=sd(1-d).
+\]
+For \(H=H_A\) or a convex mixture of the two kernels, choose \(y_0,\ldots,y_k\) and \(h\) such that \(H(x)-\sum_{\ell=0}^k y_\ell T_\ell(x)\ge h\) on \([-1,1]\). Choose \(\alpha,\beta\) and a potential \(v\) on \(k\)-bit states. Compute the finite minimum
+\[
+ E=\min_w\left\{s\sum_{\ell=1}^k y_\ell a_0a_\ell-\alpha-\beta a_0-v(w_{\rm prefix})+v(w_{\rm suffix})\right\}.
+\]
+Averaging cancels the potentials by stationarity. Substitution yields the all-period bound
+\[
+ 1+\int H\,d\nu\ \ge\ 1+\alpha+\beta d+E+V\min(0,y_0+h)-sd^2\sum_{\ell=1}^k y_\ell .
+\]
+A sampled linear program proposes coefficients. The verifier \texttt{word\_certificate.py} reads their rational values, enumerates the word inequalities and bounds the kernel residual using Bernstein coefficients after clearing its positive denominator. Verification is independent of the optimizer.
+
+\input{certificate-method}

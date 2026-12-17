@@ -1,0 +1,27 @@
+\paragraph{Do the spectral components add?}
+At carrier frequency $f$ and modulation frequency $m$, the contrast waveform contains the carrier $C$ and two sidebands $U,L$ at $f\pm m$. Their contrast amplitudes are $0.37(11/32)$ for $C$ and $0.37(7/64)$ for each sideband. All three start with the same phase. We presented each tone, each pair and the triple, using the same two mirror pairs, and averaged over 250 frames (five seconds). Each constituent completes an integer number of cycles in the scored window. The six original frequency pairs are accompanied by a further pair whose lines all lie between 2 and 6 Hz.
+\begin{table}[htbp]\centering\small
+\caption{Component addition at $\lambda=12$, $\Delta t=10$ ms. The rule weights the independently measured, interpolated tuning curve by squared relative amplitude. The measured sum adds the three single-tone responses. The last column gives the residual $I=D_{CUL}-D_C-D_U-D_L$ divided by the in-band tuning maximum $T_{\max}$. Responses are means over both phases.}\label{tab:component-addition}
+\begin{tabular}{rrrrrr}\toprule $f$ (Hz)&$m$ (Hz)&Rule&Measured sum&Measured $D_{CUL}$&$I/T_{\max}$\\\midrule
+15.2 & 16.6 & $+0.0018$ & $-0.0057$ & $-0.0014$ & $+0.049$ \\
+15.2 & 18.8 & $-0.0021$ & $-0.0168$ & $-0.0127$ & $+0.048$ \\
+12.0 & 16.6 & $+0.0070$ & $-0.0111$ & $-0.0047$ & $+0.074$ \\
+6.6 & 12.2 & $+0.0695$ & $+0.0508$ & $+0.0640$ & $+0.154$ \\
+6.6 & 4.0 & $+0.0856$ & $+0.1002$ & $+0.0773$ & $-0.266$ \\
+15.2 & 7.6 & $+0.0119$ & $+0.0252$ & $+0.0180$ & $-0.084$ \\
+\midrule
+4.0 & 2.0 & $+0.0889$ & $+0.1158$ & $+0.0746$ & $-0.481$ \\
+\bottomrule\end{tabular}\end{table}
+For the six original pairs, the twelve separate sideband responses at the reference setting range from 1.54 to 3.19 times their corresponding quadratic predictions. The upper-sideband ratios span 1.54--2.74, and lower-sideband ratios span 2.95--3.19. Replacing the interpolated tuning values with matched full-amplitude measurements on exactly the same signed tones and time windows gives 1.53 to 3.19. A locally linear amplitude dependence would give a ratio of 3.14.
+Among the six original frequency pairs at 10 ms and wavelength 12, the largest absolute three-tone residual occurs at $f=6.6$ and $m=4.0$ Hz. The signed contributions of T4b, T5b, T4a and T5a to this residual are, respectively, $-0.0114, +0.0031, -0.0052, -0.0094$, summing to $-0.0229$ in membrane-activity units.
+\begin{table}[htbp]\centering\small
+\caption{Component tests across integration steps and spatial wavelengths. The sign tally compares the tuning rule with $D_{CUL}$ for the six original pairs. The middle column shows the largest absolute residual on those pairs relative to the maximum positive unmodulated readout sampled in $(0,12]$ Hz for that step and wavelength. The right-hand columns give the additional in-band case $(f,m)=(4,2)$ Hz.}\label{tab:component-extension}
+\begin{tabular}{rrrrrr}\toprule $\lambda$ & $\Delta t$ (ms) & Correct signs & $\max |I|/T_{\max}$ & In-band rule & In-band $D_{CUL}$\\\midrule
+12 & 5 & 5/6 & 0.273 & $+0.0746$ & $+0.0631$ \\
+12 & 10 & 4/6 & 0.266 & $+0.0889$ & $+0.0746$ \\
+12 & 20 & 6/6 & 0.303 & $+0.1290$ & $+0.1071$ \\
+16 & 5 & 5/6 & 0.258 & $+0.0711$ & $+0.0605$ \\
+16 & 10 & 4/6 & 0.243 & $+0.0851$ & $+0.0718$ \\
+16 & 20 & 5/6 & 0.309 & $+0.1251$ & $+0.1029$ \\
+\bottomrule\end{tabular}\end{table}
+Across steps and wavelengths, the tuning rule consistently overestimated the additional in-band response, even though it predicted its sign correctly (Table~\ref{tab:component-extension}). The complete results include signed pair residuals, phase-specific responses and the contribution of each subtype for every setting. The residual for the complete stimulus includes all pair interactions and any interaction involving all three tones.

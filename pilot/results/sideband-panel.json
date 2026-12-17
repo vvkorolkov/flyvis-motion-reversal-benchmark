@@ -1,0 +1,3127 @@
+{
+ "rows": [
+  {
+   "scene": "A",
+   "gain": "delay_A8",
+   "period": 8,
+   "mean": 0.34375,
+   "frequency_hz": 6.693011820030751,
+   "control": 0.07691032297813816,
+   "spectral_lines": [
+    {
+     "mode": 0,
+     "frequency_hz": 6.693011820030751,
+     "normalized_power": 1.0,
+     "tuning": 0.07691032297813816,
+     "contribution": 0.07691032297813816
+    },
+    {
+     "mode": 1,
+     "frequency_hz": 12.943011820030751,
+     "normalized_power": 1.5534773766297042e-33,
+     "tuning": 0.01109312881649915,
+     "contribution": 1.7232924652470475e-35
+    },
+    {
+     "mode": 2,
+     "frequency_hz": 19.19301182003075,
+     "normalized_power": 0.4049586776859504,
+     "tuning": 0.0017413851460739713,
+     "contribution": 0.000705189026096071
+    },
+    {
+     "mode": 3,
+     "frequency_hz": -24.55698817996925,
+     "normalized_power": 6.621378982356115e-33,
+     "tuning": -3.412753912885035e-05,
+     "contribution": -2.2597137030730564e-37
+    },
+    {
+     "mode": 4,
+     "frequency_hz": -18.30698817996925,
+     "normalized_power": 0.4049586776859504,
+     "tuning": -0.002233243528121629,
+     "contribution": -0.0009043713460988415
+    },
+    {
+     "mode": 5,
+     "frequency_hz": -12.056988179969249,
+     "normalized_power": 8.363310991560572e-32,
+     "tuning": -0.01517875583979634,
+     "contribution": -1.2694465555318296e-33
+    },
+    {
+     "mode": 6,
+     "frequency_hz": -5.806988179969249,
+     "normalized_power": 0.4049586776859503,
+     "tuning": -0.084398044345117,
+     "contribution": -0.03417772043727877
+    },
+    {
+     "mode": 7,
+     "frequency_hz": 0.443011820030751,
+     "normalized_power": 7.612039145485552e-32,
+     "tuning": 0.015141747829842308,
+     "contribution": 1.1525957721183055e-33
+    }
+   ],
+   "predicted_raw": 0.04253342022085661,
+   "predicted_ratio": 0.553026155317886,
+   "observed_raw": 0.03182939951405,
+   "observed_ratio": 0.413850744156,
+   "phase_scores": [
+    0.414287971874,
+    0.413413516438
+   ],
+   "sign_match_both_phases": true
+  },
+  {
+   "scene": "B",
+   "gain": "delay_A8",
+   "period": 8,
+   "mean": 0.34375,
+   "frequency_hz": 15.204336199234818,
+   "control": 0.005349073298569187,
+   "spectral_lines": [
+    {
+     "mode": 0,
+     "frequency_hz": 15.204336199234818,
+     "normalized_power": 1.0,
+     "tuning": 0.005349073298569187,
+     "contribution": 0.005349073298569187
+    },
+    {
+     "mode": 1,
+     "frequency_hz": 21.454336199234817,
+     "normalized_power": 1.5534773766297042e-33,
+     "tuning": 0.0008809702098769185,
+     "contribution": 1.3685672905285153e-36
+    },
+    {
+     "mode": 2,
+     "frequency_hz": -22.295663800765183,
+     "normalized_power": 0.4049586776859504,
+     "tuning": -0.0006467101595584019,
+     "contribution": -0.00026189089106084043
+    },
+    {
+     "mode": 3,
+     "frequency_hz": -16.045663800765183,
+     "normalized_power": 6.621378982356115e-33,
+     "tuning": -0.004205144892520168,
+     "contribution": -2.784385800909521e-35
+    },
+    {
+     "mode": 4,
+     "frequency_hz": -9.795663800765182,
+     "normalized_power": 0.4049586776859504,
+     "tuning": -0.033752518835807155,
+     "contribution": -0.0136683753963186
+    },
+    {
+     "mode": 5,
+     "frequency_hz": -3.545663800765182,
+     "normalized_power": 8.363310991560572e-32,
+     "tuning": -0.06855433426034432,
+     "contribution": -5.733412172386552e-33
+    },
+    {
+     "mode": 6,
+     "frequency_hz": 2.704336199234818,
+     "normalized_power": 0.4049586776859503,
+     "tuning": 0.05232042157819304,
+     "contribution": 0.021187608738276513
+    },
+    {
+     "mode": 7,
+     "frequency_hz": 8.954336199234818,
+     "normalized_power": 7.612039145485552e-32,
+     "tuning": 0.04441864570623931,
+     "contribution": 3.3811646990534734e-33
+    }
+   ],
+   "predicted_raw": 0.01260641574946626,
+   "predicted_ratio": 2.3567476169822394,
+   "observed_raw": 0.0160887092067,
+   "observed_ratio": 3.00775937545,
+   "phase_scores": [
+    3.01496328348,
+    3.00055546742
+   ],
+   "sign_match_both_phases": true
+  },
+  {
+   "scene": "A",
+   "gain": "delay_B8",
+   "period": 8,
+   "mean": 0.34375,
+   "frequency_hz": 6.693011820030751,
+   "control": 0.07691032297813816,
+   "spectral_lines": [
+    {
+     "mode": 0,
+     "frequency_hz": 6.693011820030751,
+     "normalized_power": 1.0,
+     "tuning": 0.07691032297813816,
+     "contribution": 0.07691032297813816
+    },
+    {
+     "mode": 1,
+     "frequency_hz": 12.943011820030751,
+     "normalized_power": 0.059304825296938715,
+     "tuning": 0.01109312881649915,
+     "contribution": 0.0006578760664589186
+    },
+    {
+     "mode": 2,
+     "frequency_hz": 19.19301182003075,
+     "normalized_power": 0.20247933884297514,
+     "tuning": 0.0017413851460739713,
+     "contribution": 0.0003525945130480354
+    },
+    {
+     "mode": 3,
+     "frequency_hz": -24.55698817996925,
+     "normalized_power": 0.34565385238901164,
+     "tuning": -3.412753912885035e-05,
+     "contribution": -1.1796315372443857e-05
+    },
+    {
+     "mode": 4,
+     "frequency_hz": -18.30698817996925,
+     "normalized_power": 1.9366732730654152e-32,
+     "tuning": -0.002233243528121629,
+     "contribution": -4.325063053159471e-35
+    },
+    {
+     "mode": 5,
+     "frequency_hz": -12.056988179969249,
+     "normalized_power": 0.34565385238901125,
+     "tuning": -0.01517875583979634,
+     "contribution": -0.005246595430497806
+    },
+    {
+     "mode": 6,
+     "frequency_hz": -5.806988179969249,
+     "normalized_power": 0.20247933884297517,
+     "tuning": -0.084398044345117,
+     "contribution": -0.01708886021863939
+    },
+    {
+     "mode": 7,
+     "frequency_hz": 0.443011820030751,
+     "normalized_power": 0.059304825296938805,
+     "tuning": 0.015141747829842308,
+     "contribution": 0.0008979787097391004
+    }
+   ],
+   "predicted_raw": 0.05647152030287457,
+   "predicted_ratio": 0.7342515037796248,
+   "observed_raw": 0.04851024875585,
+   "observed_ratio": 0.630737689126,
+   "phase_scores": [
+    0.631538786304,
+    0.629936591949
+   ],
+   "sign_match_both_phases": true
+  },
+  {
+   "scene": "B",
+   "gain": "delay_B8",
+   "period": 8,
+   "mean": 0.34375,
+   "frequency_hz": 15.204336199234818,
+   "control": 0.005349073298569187,
+   "spectral_lines": [
+    {
+     "mode": 0,
+     "frequency_hz": 15.204336199234818,
+     "normalized_power": 1.0,
+     "tuning": 0.005349073298569187,
+     "contribution": 0.005349073298569187
+    },
+    {
+     "mode": 1,
+     "frequency_hz": 21.454336199234817,
+     "normalized_power": 0.059304825296938715,
+     "tuning": 0.0008809702098769185,
+     "contribution": 5.2245784388558086e-05
+    },
+    {
+     "mode": 2,
+     "frequency_hz": -22.295663800765183,
+     "normalized_power": 0.20247933884297514,
+     "tuning": -0.0006467101595584019,
+     "contribution": -0.00013094544553042016
+    },
+    {
+     "mode": 3,
+     "frequency_hz": -16.045663800765183,
+     "normalized_power": 0.34565385238901164,
+     "tuning": -0.004205144892520168,
+     "contribution": -0.0014535245319535724
+    },
+    {
+     "mode": 4,
+     "frequency_hz": -9.795663800765182,
+     "normalized_power": 1.9366732730654152e-32,
+     "tuning": -0.033752518835807155,
+     "contribution": -6.536760112794472e-34
+    },
+    {
+     "mode": 5,
+     "frequency_hz": -3.545663800765182,
+     "normalized_power": 0.34565385238901125,
+     "tuning": -0.06855433426034432,
+     "contribution": -0.023696069735051995
+    },
+    {
+     "mode": 6,
+     "frequency_hz": 2.704336199234818,
+     "normalized_power": 0.20247933884297517,
+     "tuning": 0.05232042157819304,
+     "contribution": 0.010593804369138258
+    },
+    {
+     "mode": 7,
+     "frequency_hz": 8.954336199234818,
+     "normalized_power": 0.059304825296938805,
+     "tuning": 0.04441864570623931,
+     "contribution": 0.0026342400235351434
+    }
+   ],
+   "predicted_raw": -0.006651176236904841,
+   "predicted_ratio": -1.243425891861297,
+   "observed_raw": -0.01647105107615,
+   "observed_ratio": -3.07923167555,
+   "phase_scores": [
+    -3.07233070842,
+    -3.08613264268
+   ],
+   "sign_match_both_phases": true
+  },
+  {
+   "scene": "A",
+   "gain": "delay_opt8",
+   "period": 8,
+   "mean": 0.34375,
+   "frequency_hz": 6.693011820030751,
+   "control": 0.07691032297813816,
+   "spectral_lines": [
+    {
+     "mode": 0,
+     "frequency_hz": 6.693011820030751,
+     "normalized_power": 1.0,
+     "tuning": 0.07691032297813816,
+     "contribution": 0.07691032297813816
+    },
+    {
+     "mode": 1,
+     "frequency_hz": 12.943011820030751,
+     "normalized_power": 0.34565385238901164,
+     "tuning": 0.01109312881649915,
+     "contribution": 0.0038343827104704888
+    },
+    {
+     "mode": 2,
+     "frequency_hz": 19.19301182003075,
+     "normalized_power": 0.20247933884297517,
+     "tuning": 0.0017413851460739713,
+     "contribution": 0.00035259451304803544
+    },
+    {
+     "mode": 3,
+     "frequency_hz": -24.55698817996925,
+     "normalized_power": 0.0593048252969387,
+     "tuning": -3.412753912885035e-05,
+     "contribution": -2.0239277458509094e-06
+    },
+    {
+     "mode": 4,
+     "frequency_hz": -18.30698817996925,
+     "normalized_power": 3.749399456654644e-33,
+     "tuning": -0.002233243528121629,
+     "contribution": -8.373322070916736e-36
+    },
+    {
+     "mode": 5,
+     "frequency_hz": -12.056988179969249,
+     "normalized_power": 0.05930482529693866,
+     "tuning": -0.01517875583979634,
+     "contribution": -0.0009001734633040094
+    },
+    {
+     "mode": 6,
+     "frequency_hz": -5.806988179969249,
+     "normalized_power": 0.2024793388429751,
+     "tuning": -0.084398044345117,
+     "contribution": -0.017088860218639382
+    },
+    {
+     "mode": 7,
+     "frequency_hz": 0.443011820030751,
+     "normalized_power": 0.3456538523890119,
+     "tuning": 0.015141747829842308,
+     "contribution": 0.005233803469287954
+    }
+   ],
+   "predicted_raw": 0.06834004606125539,
+   "predicted_ratio": 0.8885679244993046,
+   "observed_raw": 0.0504602551545,
+   "observed_ratio": 0.656092387264,
+   "phase_scores": [
+    0.654185058076,
+    0.657999716453
+   ],
+   "sign_match_both_phases": true
+  },
+  {
+   "scene": "B",
+   "gain": "delay_opt8",
+   "period": 8,
+   "mean": 0.34375,
+   "frequency_hz": 15.204336199234818,
+   "control": 0.005349073298569187,
+   "spectral_lines": [
+    {
+     "mode": 0,
+     "frequency_hz": 15.204336199234818,
+     "normalized_power": 1.0,
+     "tuning": 0.005349073298569187,
+     "contribution": 0.005349073298569187
+    },
+    {
+     "mode": 1,
+     "frequency_hz": 21.454336199234817,
+     "normalized_power": 0.34565385238901164,
+     "tuning": 0.0008809702098769185,
+     "contribution": 0.000304510746883913
+    },
+    {
+     "mode": 2,
+     "frequency_hz": -22.295663800765183,
+     "normalized_power": 0.20247933884297517,
+     "tuning": -0.0006467101595584019,
+     "contribution": -0.0001309454455304202
+    },
+    {
+     "mode": 3,
+     "frequency_hz": -16.045663800765183,
+     "normalized_power": 0.0593048252969387,
+     "tuning": -0.004205144892520168,
+     "contribution": -0.00024938538319922265
+    },
+    {
+     "mode": 4,
+     "frequency_hz": -9.795663800765182,
+     "normalized_power": 3.749399456654644e-33,
+     "tuning": -0.033752518835807155,
+     "contribution": -1.2655167578370098e-34
+    },
+    {
+     "mode": 5,
+     "frequency_hz": -3.545663800765182,
+     "normalized_power": 0.05930482529693866,
+     "tuning": -0.06855433426034432,
+     "contribution": -0.004065602816657657
+    },
+    {
+     "mode": 6,
+     "frequency_hz": 2.704336199234818,
+     "normalized_power": 0.2024793388429751,
+     "tuning": 0.05232042157819304,
+     "contribution": 0.010593804369138255
+    },
+    {
+     "mode": 7,
+     "frequency_hz": 8.954336199234818,
+     "normalized_power": 0.3456538523890119,
+     "tuning": 0.04441864570623931,
+     "contribution": 0.01535347600626426
+    }
+   ],
+   "predicted_raw": 0.027154930775468315,
+   "predicted_ratio": 5.076567334145885,
+   "observed_raw": 0.0241590840015,
+   "observed_ratio": 4.5165048887,
+   "phase_scores": [
+    4.53067486742,
+    4.50233490998
+   ],
+   "sign_match_both_phases": true
+  },
+  {
+   "scene": "A",
+   "gain": "memory_A136",
+   "period": 136,
+   "mean": 0.34375,
+   "frequency_hz": 6.693011820030751,
+   "control": 0.07691032297813816,
+   "spectral_lines": [
+    {
+     "mode": 0,
+     "frequency_hz": 6.693011820030751,
+     "normalized_power": 1.0,
+     "tuning": 0.07691032297813816,
+     "contribution": 0.07691032297813816
+    },
+    {
+     "mode": 1,
+     "frequency_hz": 7.06065887885428,
+     "normalized_power": 0.014381767545399448,
+     "tuning": 0.07222228872508014,
+     "contribution": 0.001038684168040826
+    },
+    {
+     "mode": 2,
+     "frequency_hz": 7.42830593767781,
+     "normalized_power": 0.000515651871618108,
+     "tuning": 0.06700576025107105,
+     "contribution": 3.4551645682659014e-05
+    },
+    {
+     "mode": 3,
+     "frequency_hz": 7.795952996501339,
+     "normalized_power": 0.0014141592759435316,
+     "tuning": 0.06156537356337298,
+     "contribution": 8.706324410157258e-05
+    },
+    {
+     "mode": 4,
+     "frequency_hz": 8.163600055324869,
+     "normalized_power": 0.0005937618056337911,
+     "tuning": 0.05606844640338481,
+     "contribution": 3.329130197555521e-05
+    },
+    {
+     "mode": 5,
+     "frequency_hz": 8.531247114148398,
+     "normalized_power": 0.000403814222327893,
+     "tuning": 0.05058096133650249,
+     "contribution": 2.0425311566696977e-05
+    },
+    {
+     "mode": 6,
+     "frequency_hz": 8.898894172971927,
+     "normalized_power": 0.0010853650875909447,
+     "tuning": 0.04522616184658948,
+     "contribution": 4.908689711402583e-05
+    },
+    {
+     "mode": 7,
+     "frequency_hz": 9.266541231795458,
+     "normalized_power": 0.0011773077306053079,
+     "tuning": 0.04024277994127858,
+     "contribution": 4.7378135925915495e-05
+    },
+    {
+     "mode": 8,
+     "frequency_hz": 9.634188290618987,
+     "normalized_power": 2.709030937233976e-32,
+     "tuning": 0.03561773717308942,
+     "contribution": 9.648955191616787e-34
+    },
+    {
+     "mode": 9,
+     "frequency_hz": 10.001835349442516,
+     "normalized_power": 9.287441438559645e-07,
+     "tuning": 0.031373762284023596,
+     "contribution": 2.9138197992016046e-08
+    },
+    {
+     "mode": 10,
+     "frequency_hz": 10.369482408266045,
+     "normalized_power": 0.00018653849320555038,
+     "tuning": 0.02767786251943697,
+     "contribution": 5.162986769526151e-06
+    },
+    {
+     "mode": 11,
+     "frequency_hz": 10.737129467089575,
+     "normalized_power": 6.0336120045551394e-05,
+     "tuning": 0.02433796890433736,
+     "contribution": 1.468458613476996e-06
+    },
+    {
+     "mode": 12,
+     "frequency_hz": 11.104776525913104,
+     "normalized_power": 0.00031126541948842384,
+     "tuning": 0.021337278503612455,
+     "contribution": 6.6415569441682594e-06
+    },
+    {
+     "mode": 13,
+     "frequency_hz": 11.472423584736633,
+     "normalized_power": 0.0005782191387913656,
+     "tuning": 0.01869599639152721,
+     "contribution": 1.0810382932355342e-05
+    },
+    {
+     "mode": 14,
+     "frequency_hz": 11.840070643560162,
+     "normalized_power": 0.002924786461535222,
+     "tuning": 0.01643463896764165,
+     "contribution": 4.806780955277749e-05
+    },
+    {
+     "mode": 15,
+     "frequency_hz": 12.207717702383691,
+     "normalized_power": 0.0006679472670177256,
+     "tuning": 0.014423426577152797,
+     "contribution": 9.63408836324004e-06
+    },
+    {
+     "mode": 16,
+     "frequency_hz": 12.575364761207222,
+     "normalized_power": 2.777560094807889e-34,
+     "tuning": 0.012641375710300523,
+     "contribution": 3.5112180716404465e-36
+    },
+    {
+     "mode": 17,
+     "frequency_hz": 12.943011820030751,
+     "normalized_power": 0.00012020748216186463,
+     "tuning": 0.01109312881649915,
+     "contribution": 1.3334770843285881e-06
+    },
+    {
+     "mode": 18,
+     "frequency_hz": 13.31065887885428,
+     "normalized_power": 1.631903294267522e-05,
+     "tuning": 0.009783347518630255,
+     "contribution": 1.59654770446167e-07
+    },
+    {
+     "mode": 19,
+     "frequency_hz": 13.67830593767781,
+     "normalized_power": 0.0014030752929898116,
+     "tuning": 0.008623418542039468,
+     "contribution": 1.20993054974458e-05
+    },
+    {
+     "mode": 20,
+     "frequency_hz": 14.04595299650134,
+     "normalized_power": 0.0020484900274917906,
+     "tuning": 0.0076036334399918765,
+     "contribution": 1.5575967274526456e-05
+    },
+    {
+     "mode": 21,
+     "frequency_hz": 14.413600055324869,
+     "normalized_power": 0.07312378962577314,
+     "tuning": 0.0067761485962877675,
+     "contribution": 0.0004954976644279247
+    },
+    {
+     "mode": 22,
+     "frequency_hz": 14.781247114148398,
+     "normalized_power": 0.24995304608241997,
+     "tuning": 0.006071537562721487,
+     "contribution": 0.0015175993082060676
+    },
+    {
+     "mode": 23,
+     "frequency_hz": 15.148894172971927,
+     "normalized_power": 0.01239558610724564,
+     "tuning": 0.005437437888827662,
+     "contribution": 6.740022955376323e-05
+    },
+    {
+     "mode": 24,
+     "frequency_hz": 15.516541231795458,
+     "normalized_power": 3.281041548601983e-31,
+     "tuning": 0.004881606416654465,
+     "contribution": 1.6016753476965346e-33
+    },
+    {
+     "mode": 25,
+     "frequency_hz": 15.884188290618987,
+     "normalized_power": 4.326983349184522e-06,
+     "tuning": 0.004406457510686159,
+     "contribution": 1.9066668277628086e-08
+    },
+    {
+     "mode": 26,
+     "frequency_hz": 16.251835349442516,
+     "normalized_power": 0.0010444873957383167,
+     "tuning": 0.003972004492559783,
+     "contribution": 4.148708628294662e-06
+    },
+    {
+     "mode": 27,
+     "frequency_hz": 16.619482408266045,
+     "normalized_power": 0.00016270864612560104,
+     "tuning": 0.003572145232990046,
+     "contribution": 5.812189146238301e-07
+    },
+    {
+     "mode": 28,
+     "frequency_hz": 16.987129467089574,
+     "normalized_power": 0.008258435682094998,
+     "tuning": 0.0032052664288490834,
+     "contribution": 2.647048664662848e-05
+    },
+    {
+     "mode": 29,
+     "frequency_hz": 17.354776525913103,
+     "normalized_power": 0.007078355233636733,
+     "tuning": 0.002897632679176158,
+     "contribution": 2.0510473439803385e-05
+    },
+    {
+     "mode": 30,
+     "frequency_hz": 17.72242358473663,
+     "normalized_power": 0.0003443372977438189,
+     "tuning": 0.002620621538991053,
+     "contribution": 9.023777391454272e-07
+    },
+    {
+     "mode": 31,
+     "frequency_hz": 18.090070643560164,
+     "normalized_power": 5.961835284019695e-05,
+     "tuning": 0.0023691002548301364,
+     "contribution": 1.412418549062636e-07
+    },
+    {
+     "mode": 32,
+     "frequency_hz": 18.457717702383693,
+     "normalized_power": 5.295102849141487e-32,
+     "tuning": 0.0021388407432082696,
+     "contribution": 1.1325381713222004e-34
+    },
+    {
+     "mode": 33,
+     "frequency_hz": 18.825364761207222,
+     "normalized_power": 5.712224020432141e-05,
+     "tuning": 0.001931037983742966,
+     "contribution": 1.103052155510342e-07
+    },
+    {
+     "mode": 34,
+     "frequency_hz": 19.19301182003075,
+     "normalized_power": 1.2896397452527754e-31,
+     "tuning": 0.0017413851460739713,
+     "contribution": 2.2457594961698034e-34
+    },
+    {
+     "mode": 35,
+     "frequency_hz": 19.56065887885428,
+     "normalized_power": 0.002553775867160911,
+     "tuning": 0.0015686105145546088,
+     "contribution": 4.005879677044419e-06
+    },
+    {
+     "mode": 36,
+     "frequency_hz": 19.92830593767781,
+     "normalized_power": 0.005804305304907867,
+     "tuning": 0.001411508521872167,
+     "contribution": 8.19282640142528e-06
+    },
+    {
+     "mode": 37,
+     "frequency_hz": 20.295952996501338,
+     "normalized_power": 0.0010061777391491683,
+     "tuning": 0.001266781590721299,
+     "contribution": 1.2746074369477436e-06
+    },
+    {
+     "mode": 38,
+     "frequency_hz": 20.663600055324867,
+     "normalized_power": 0.00016157918468111596,
+     "tuning": 0.001132623129267615,
+     "contribution": 1.8300832177803544e-07
+    },
+    {
+     "mode": 39,
+     "frequency_hz": 21.0312471141484,
+     "normalized_power": 3.231586496792247e-05,
+     "tuning": 0.0010090477591876428,
+     "contribution": 3.260825113209261e-08
+    },
+    {
+     "mode": 40,
+     "frequency_hz": 21.39889417297193,
+     "normalized_power": 1.3591312897126772e-30,
+     "tuning": 0.0008977536228811122,
+     "contribution": 1.2201650393106344e-33
+    },
+    {
+     "mode": 41,
+     "frequency_hz": 21.766541231795458,
+     "normalized_power": 2.113906707121924e-05,
+     "tuning": 0.00079290857326926,
+     "contribution": 1.6761347511683642e-08
+    },
+    {
+     "mode": 42,
+     "frequency_hz": 22.134188290618987,
+     "normalized_power": 0.005357433849879663,
+     "tuning": 0.0006910432108680093,
+     "contribution": 3.7022182896338026e-06
+    },
+    {
+     "mode": 43,
+     "frequency_hz": 22.501835349442516,
+     "normalized_power": 0.04724546758966478,
+     "tuning": 0.0005901210141099506,
+     "contribution": 2.7880543246111785e-05
+    },
+    {
+     "mode": 44,
+     "frequency_hz": 22.869482408266045,
+     "normalized_power": 0.04830956746993227,
+     "tuning": 0.0004922262845714159,
+     "contribution": 2.37792389049769e-05
+    },
+    {
+     "mode": 45,
+     "frequency_hz": 23.237129467089574,
+     "normalized_power": 0.045327969059284386,
+     "tuning": 0.00039117198339969436,
+     "contribution": 1.7731031560400252e-05
+    },
+    {
+     "mode": 46,
+     "frequency_hz": 23.604776525913103,
+     "normalized_power": 0.01382691126753545,
+     "tuning": 0.00028682837260148616,
+     "contribution": 3.965950456972345e-06
+    },
+    {
+     "mode": 47,
+     "frequency_hz": 23.97242358473663,
+     "normalized_power": 0.0005582852319987867,
+     "tuning": 0.00017859536077057797,
+     "contribution": 9.970715242170912e-08
+    },
+    {
+     "mode": 48,
+     "frequency_hz": 24.340070643560164,
+     "normalized_power": 1.2053681139543643e-30,
+     "tuning": 8.072600197391234e-05,
+     "contribution": 9.7304548746371e-35
+    },
+    {
+     "mode": 49,
+     "frequency_hz": 24.707717702383693,
+     "normalized_power": 0.0008664205807561138,
+     "tuning": 2.2516048325479075e-05,
+     "contribution": 1.9508367666494303e-08
+    },
+    {
+     "mode": 50,
+     "frequency_hz": -24.924635238792778,
+     "normalized_power": 0.007634739272012531,
+     "tuning": -5.805745401685638e-06,
+     "contribution": -4.432535242155551e-08
+    },
+    {
+     "mode": 51,
+     "frequency_hz": -24.55698817996925,
+     "normalized_power": 0.004083515815616427,
+     "tuning": -3.412753912885035e-05,
+     "contribution": -1.3936034578072886e-07
+    },
+    {
+     "mode": 52,
+     "frequency_hz": -24.18934112114572,
+     "normalized_power": 3.4008024164171285e-05,
+     "tuning": -0.00012050635539928776,
+     "contribution": -4.098183046355191e-09
+    },
+    {
+     "mode": 53,
+     "frequency_hz": -23.82169406232219,
+     "normalized_power": 0.00037331513366528965,
+     "tuning": -0.00022296919646765679,
+     "contribution": -8.323777538256553e-08
+    },
+    {
+     "mode": 54,
+     "frequency_hz": -23.454047003498662,
+     "normalized_power": 5.691221460708638e-05,
+     "tuning": -0.00033052229324658433,
+     "contribution": -1.8810755685675944e-08
+    },
+    {
+     "mode": 55,
+     "frequency_hz": -23.086399944675133,
+     "normalized_power": 4.212134576178307e-05,
+     "tuning": -0.0004333156430719204,
+     "contribution": -1.8251838025821738e-08
+    },
+    {
+     "mode": 56,
+     "frequency_hz": -22.7187528858516,
+     "normalized_power": 7.417038917611233e-31,
+     "tuning": -0.0005323615868296535,
+     "contribution": -3.9485466077568115e-34
+    },
+    {
+     "mode": 57,
+     "frequency_hz": -22.35110582702807,
+     "normalized_power": 0.0007691120638143556,
+     "tuning": -0.0006314885684155964,
+     "contribution": -4.856854761292923e-07
+    },
+    {
+     "mode": 58,
+     "frequency_hz": -21.983458768204542,
+     "normalized_power": 0.0016605348061033247,
+     "tuning": -0.0007324917043854748,
+     "contribution": -1.2163279703140283e-06
+    },
+    {
+     "mode": 59,
+     "frequency_hz": -21.615811709381013,
+     "normalized_power": 5.937320024809829e-06,
+     "tuning": -0.0008348904523896958,
+     "contribution": -4.957011801495878e-09
+    },
+    {
+     "mode": 60,
+     "frequency_hz": -21.248164650557484,
+     "normalized_power": 0.0004984979314761265,
+     "tuning": -0.0009433824715565029,
+     "contribution": -4.7027421066175244e-07
+    },
+    {
+     "mode": 61,
+     "frequency_hz": -20.880517591733955,
+     "normalized_power": 3.305961727388194e-05,
+     "tuning": -0.0010590386519446584,
+     "contribution": -3.501141251153827e-08
+    },
+    {
+     "mode": 62,
+     "frequency_hz": -20.512870532910426,
+     "normalized_power": 0.00033672901391830506,
+     "tuning": -0.0011837547865214037,
+     "contribution": -3.98604581986426e-07
+    },
+    {
+     "mode": 63,
+     "frequency_hz": -20.145223474086897,
+     "normalized_power": 0.00013383192909891464,
+     "tuning": -0.0013248882948821176,
+     "contribution": -1.7731235634464546e-07
+    },
+    {
+     "mode": 64,
+     "frequency_hz": -19.77757641526337,
+     "normalized_power": 2.691189971270783e-29,
+     "tuning": -0.0014759178725226455,
+     "contribution": -3.971975376952253e-32
+    },
+    {
+     "mode": 65,
+     "frequency_hz": -19.409929356439836,
+     "normalized_power": 0.00359715281470368,
+     "tuning": -0.0016376182333457398,
+     "contribution": -5.890763037489696e-06
+    },
+    {
+     "mode": 66,
+     "frequency_hz": -19.042282297616307,
+     "normalized_power": 0.0007478129173735344,
+     "tuning": -0.0018134896769333418,
+     "contribution": -1.3561510059343107e-06
+    },
+    {
+     "mode": 67,
+     "frequency_hz": -18.674635238792778,
+     "normalized_power": 0.01847211982547525,
+     "tuning": -0.002015037381654675,
+     "contribution": -3.722201196673706e-05
+    },
+    {
+     "mode": 68,
+     "frequency_hz": -18.30698817996925,
+     "normalized_power": 0.03503102748148359,
+     "tuning": -0.002233243528121629,
+     "contribution": -7.823281540647416e-05
+    },
+    {
+     "mode": 69,
+     "frequency_hz": -17.93934112114572,
+     "normalized_power": 0.018472119825475013,
+     "tuning": -0.0024681493829259663,
+     "contribution": -4.5591951148580664e-05
+    },
+    {
+     "mode": 70,
+     "frequency_hz": -17.57169406232219,
+     "normalized_power": 0.0007478129173734453,
+     "tuning": -0.002726569889897311,
+     "contribution": -2.038964183786702e-06
+    },
+    {
+     "mode": 71,
+     "frequency_hz": -17.204047003498662,
+     "normalized_power": 0.003597152814703565,
+     "tuning": -0.003022876514392449,
+     "contribution": -1.08737487622481e-05
+    },
+    {
+     "mode": 72,
+     "frequency_hz": -16.836399944675133,
+     "normalized_power": 1.0132540112572327e-29,
+     "tuning": -0.0033556809789045297,
+     "contribution": -3.4001572123746117e-32
+    },
+    {
+     "mode": 73,
+     "frequency_hz": -16.4687528858516,
+     "normalized_power": 0.00013383192909895486,
+     "tuning": -0.0037267124456150168,
+     "contribution": -4.987531157937416e-07
+    },
+    {
+     "mode": 74,
+     "frequency_hz": -16.10110582702807,
+     "normalized_power": 0.0003367290139183392,
+     "tuning": -0.004142450615543213,
+     "contribution": -1.3948833109772835e-06
+    },
+    {
+     "mode": 75,
+     "frequency_hz": -15.733458768204542,
+     "normalized_power": 3.3059617273885316e-05,
+     "tuning": -0.004601261102754946,
+     "contribution": -1.52115931034294e-07
+    },
+    {
+     "mode": 76,
+     "frequency_hz": -15.365811709381013,
+     "normalized_power": 0.0004984979314758526,
+     "tuning": -0.0051054437630587085,
+     "contribution": -2.545053155151059e-06
+    },
+    {
+     "mode": 77,
+     "frequency_hz": -14.998164650557484,
+     "normalized_power": 5.93732002480567e-06,
+     "tuning": -0.005678077430396249,
+     "contribution": -3.3712562829888774e-08
+    },
+    {
+     "mode": 78,
+     "frequency_hz": -14.630517591733955,
+     "normalized_power": 0.0016605348061035329,
+     "tuning": -0.006344941266342116,
+     "contribution": -1.0535995815443709e-05
+    },
+    {
+     "mode": 79,
+     "frequency_hz": -14.262870532910425,
+     "normalized_power": 0.0007691120638143679,
+     "tuning": -0.00711540439149482,
+     "contribution": -5.472543356416398e-06
+    },
+    {
+     "mode": 80,
+     "frequency_hz": -13.895223474086896,
+     "normalized_power": 5.7633330382228154e-30,
+     "tuning": -0.008005521889516443,
+     "contribution": -4.6138488794066055e-32
+    },
+    {
+     "mode": 81,
+     "frequency_hz": -13.527576415263367,
+     "normalized_power": 4.212134576178551e-05,
+     "tuning": -0.009052776485514514,
+     "contribution": -3.813151284505183e-07
+    },
+    {
+     "mode": 82,
+     "frequency_hz": -13.159929356439838,
+     "normalized_power": 5.6912214607112185e-05,
+     "tuning": -0.010302402594309416,
+     "contribution": -5.863325474162068e-07
+    },
+    {
+     "mode": 83,
+     "frequency_hz": -12.792282297616309,
+     "normalized_power": 0.0003733151336653217,
+     "tuning": -0.011727885736979077,
+     "contribution": -4.378197231511964e-06
+    },
+    {
+     "mode": 84,
+     "frequency_hz": -12.424635238792778,
+     "normalized_power": 3.400802416415665e-05,
+     "tuning": -0.013336418801862258,
+     "contribution": -4.535452528770447e-07
+    },
+    {
+     "mode": 85,
+     "frequency_hz": -12.056988179969249,
+     "normalized_power": 0.004083515815616329,
+     "tuning": -0.01517875583979634,
+     "contribution": -6.198268953318708e-05
+    },
+    {
+     "mode": 86,
+     "frequency_hz": -11.68934112114572,
+     "normalized_power": 0.0076347392720122285,
+     "tuning": -0.01734912913610505,
+     "contribution": -0.0001324560775506328
+    },
+    {
+     "mode": 87,
+     "frequency_hz": -11.32169406232219,
+     "normalized_power": 0.0008664205807561792,
+     "tuning": -0.019778880591907872,
+     "contribution": -1.713682920914794e-05
+    },
+    {
+     "mode": 88,
+     "frequency_hz": -10.95404700349866,
+     "normalized_power": 1.3512868810528512e-29,
+     "tuning": -0.022482991685421932,
+     "contribution": -3.038097171133099e-31
+    },
+    {
+     "mode": 89,
+     "frequency_hz": -10.586399944675131,
+     "normalized_power": 0.0005582852319988782,
+     "tuning": -0.025626937214255352,
+     "contribution": -1.4307140588081233e-05
+    },
+    {
+     "mode": 90,
+     "frequency_hz": -10.218752885851602,
+     "normalized_power": 0.013826911267536199,
+     "tuning": -0.02919312340086617,
+     "contribution": -0.00040365072688601115
+    },
+    {
+     "mode": 91,
+     "frequency_hz": -9.851105827028073,
+     "normalized_power": 0.04532796905928489,
+     "tuning": -0.03311210293652929,
+     "contribution": -0.001500904377394856
+    },
+    {
+     "mode": 92,
+     "frequency_hz": -9.483458768204542,
+     "normalized_power": 0.048309567469931515,
+     "tuning": -0.03738563256115778,
+     "contribution": -0.0018060837386193204
+    },
+    {
+     "mode": 93,
+     "frequency_hz": -9.115811709381013,
+     "normalized_power": 0.047245467589664164,
+     "tuning": -0.04222812638768625,
+     "contribution": -0.0019950875766216727
+    },
+    {
+     "mode": 94,
+     "frequency_hz": -8.748164650557484,
+     "normalized_power": 0.005357433849879869,
+     "tuning": -0.04742154557228145,
+     "contribution": -0.0002540577934625614
+    },
+    {
+     "mode": 95,
+     "frequency_hz": -8.380517591733955,
+     "normalized_power": 2.113906707119931e-05,
+     "tuning": -0.052823472276480335,
+     "contribution": -1.1166389233861552e-06
+    },
+    {
+     "mode": 96,
+     "frequency_hz": -8.012870532910425,
+     "normalized_power": 2.673048157304997e-29,
+     "tuning": -0.058323282081921723,
+     "contribution": -1.559009416970604e-30
+    },
+    {
+     "mode": 97,
+     "frequency_hz": -7.645223474086896,
+     "normalized_power": 3.231586496790883e-05,
+     "tuning": -0.06381807983170046,
+     "contribution": -2.062336450352458e-06
+    },
+    {
+     "mode": 98,
+     "frequency_hz": -7.277576415263367,
+     "normalized_power": 0.00016157918468102762,
+     "tuning": -0.06914445503096361,
+     "contribution": -1.1172304669117079e-05
+    },
+    {
+     "mode": 99,
+     "frequency_hz": -6.909929356439838,
+     "normalized_power": 0.0010061777391493709,
+     "tuning": -0.07420592276418568,
+     "contribution": -7.466434759836118e-05
+    },
+    {
+     "mode": 100,
+     "frequency_hz": -6.542282297616308,
+     "normalized_power": 0.005804305304907616,
+     "tuning": -0.07860975211515545,
+     "contribution": -0.0004562750012194694
+    },
+    {
+     "mode": 101,
+     "frequency_hz": -6.174635238792779,
+     "normalized_power": 0.0025537758671608526,
+     "tuning": -0.08196041606864046,
+     "contribution": -0.00020930853261855658
+    },
+    {
+     "mode": 102,
+     "frequency_hz": -5.806988179969249,
+     "normalized_power": 1.4176204711373636e-29,
+     "tuning": -0.084398044345117,
+     "contribution": -1.1964439538759686e-30
+    },
+    {
+     "mode": 103,
+     "frequency_hz": -5.43934112114572,
+     "normalized_power": 5.7122240204379505e-05,
+     "tuning": -0.08578632367775704,
+     "contribution": -4.900306987371487e-06
+    },
+    {
+     "mode": 104,
+     "frequency_hz": -5.07169406232219,
+     "normalized_power": 1.0550344264582406e-29,
+     "tuning": -0.08557204898756131,
+     "contribution": -9.028145762444821e-31
+    },
+    {
+     "mode": 105,
+     "frequency_hz": -4.704047003498661,
+     "normalized_power": 5.961835284016044e-05,
+     "tuning": -0.08370961990625282,
+     "contribution": -4.990629655686699e-06
+    },
+    {
+     "mode": 106,
+     "frequency_hz": -4.336399944675131,
+     "normalized_power": 0.000344337297743976,
+     "tuning": -0.08046577268908373,
+     "contribution": -2.7707366728640115e-05
+    },
+    {
+     "mode": 107,
+     "frequency_hz": -3.968752885851602,
+     "normalized_power": 0.007078355233637347,
+     "tuning": -0.075838775294587,
+     "contribution": -0.0005368137920190866
+    },
+    {
+     "mode": 108,
+     "frequency_hz": -3.6011058270280727,
+     "normalized_power": 0.008258435682095493,
+     "tuning": -0.06950889486085819,
+     "contribution": -0.0005740347375419353
+    },
+    {
+     "mode": 109,
+     "frequency_hz": -3.2334587682045433,
+     "normalized_power": 0.00016270864612583192,
+     "tuning": -0.0625121265382185,
+     "contribution": -1.017126347548022e-05
+    },
+    {
+     "mode": 110,
+     "frequency_hz": -2.865811709381014,
+     "normalized_power": 0.0010444873957384426,
+     "tuning": -0.05537231964996178,
+     "contribution": -5.783568994718518e-05
+    },
+    {
+     "mode": 111,
+     "frequency_hz": -2.4981646505574844,
+     "normalized_power": 4.3269833491805416e-06,
+     "tuning": -0.04842970654922956,
+     "contribution": -2.0955453384421614e-07
+    },
+    {
+     "mode": 112,
+     "frequency_hz": -2.130517591733955,
+     "normalized_power": 3.211800456200597e-29,
+     "tuning": -0.04267125989461976,
+     "contribution": -1.37051571996194e-30
+    },
+    {
+     "mode": 113,
+     "frequency_hz": -1.7628705329104255,
+     "normalized_power": 0.012395586107245967,
+     "tuning": -0.037709426285960405,
+     "contribution": -0.0004674304405824667
+    },
+    {
+     "mode": 114,
+     "frequency_hz": -1.395223474086896,
+     "normalized_power": 0.24995304608242308,
+     "tuning": -0.03312032183202685,
+     "contribution": -0.008278525329145291
+    },
+    {
+     "mode": 115,
+     "frequency_hz": -1.0275764152633666,
+     "normalized_power": 0.07312378962577304,
+     "tuning": -0.028366304891053427,
+     "contribution": -0.0020742517113139275
+    },
+    {
+     "mode": 116,
+     "frequency_hz": -0.6599293564398372,
+     "normalized_power": 0.0020484900274917095,
+     "tuning": -0.020582462281864965,
+     "contribution": -4.2162968725624634e-05
+    },
+    {
+     "mode": 117,
+     "frequency_hz": -0.2922822976163078,
+     "normalized_power": 0.0014030752929895388,
+     "tuning": -0.009989947548861906,
+     "contribution": -1.4016648584069545e-05
+    },
+    {
+     "mode": 118,
+     "frequency_hz": 0.07536476120722159,
+     "normalized_power": 1.631903294265773e-05,
+     "tuning": 0.0025759001404902014,
+     "contribution": 4.203619924965627e-08
+    },
+    {
+     "mode": 119,
+     "frequency_hz": 0.443011820030751,
+     "normalized_power": 0.0001202074821619519,
+     "tuning": 0.015141747829842308,
+     "contribution": 1.8201513821565431e-06
+    },
+    {
+     "mode": 120,
+     "frequency_hz": 0.8106588788542805,
+     "normalized_power": 2.425925260652438e-29,
+     "tuning": 0.02387444432374012,
+     "contribution": 5.7917617569001364e-31
+    },
+    {
+     "mode": 121,
+     "frequency_hz": 1.1783059376778098,
+     "normalized_power": 0.0006679472670175755,
+     "tuning": 0.03031537720338505,
+     "contribution": 2.0249073351607956e-05
+    },
+    {
+     "mode": 122,
+     "frequency_hz": 1.5459529965013392,
+     "normalized_power": 0.0029247864615357215,
+     "tuning": 0.03504056541693868,
+     "contribution": 0.00010248617133601906
+    },
+    {
+     "mode": 123,
+     "frequency_hz": 1.9136000553248687,
+     "normalized_power": 0.0005782191387913291,
+     "tuning": 0.039563938054983934,
+     "contribution": 2.2876626189346302e-05
+    },
+    {
+     "mode": 124,
+     "frequency_hz": 2.281247114148398,
+     "normalized_power": 0.0003112654194883139,
+     "tuning": 0.04503213262096736,
+     "contribution": 1.401694565071879e-05
+    },
+    {
+     "mode": 125,
+     "frequency_hz": 2.6488941729719273,
+     "normalized_power": 6.033612004554452e-05,
+     "tuning": 0.051272563529046924,
+     "contribution": 3.0935875481313833e-06
+    },
+    {
+     "mode": 126,
+     "frequency_hz": 3.0165412317954567,
+     "normalized_power": 0.0001865384932054089,
+     "tuning": 0.05823466862778331,
+     "contribution": 1.0863007338142995e-05
+    },
+    {
+     "mode": 127,
+     "frequency_hz": 3.384188290618986,
+     "normalized_power": 9.287441438571657e-07,
+     "tuning": 0.06548440438472632,
+     "contribution": 6.081825708628907e-08
+    },
+    {
+     "mode": 128,
+     "frequency_hz": 3.7518353494425156,
+     "normalized_power": 4.6581928101832354e-30,
+     "tuning": 0.072104046465687,
+     "contribution": 3.358745508315811e-31
+    },
+    {
+     "mode": 129,
+     "frequency_hz": 4.1194824082660455,
+     "normalized_power": 0.0011773077306053402,
+     "tuning": 0.07782909752966266,
+     "contribution": 9.162879818770884e-05
+    },
+    {
+     "mode": 130,
+     "frequency_hz": 4.4871294670895745,
+     "normalized_power": 0.0010853650875909506,
+     "tuning": 0.08229791956904854,
+     "contribution": 8.932328868161338e-05
+    },
+    {
+     "mode": 131,
+     "frequency_hz": 4.854776525913104,
+     "normalized_power": 0.0004038142223278938,
+     "tuning": 0.08463687787946306,
+     "contribution": 3.417757502115629e-05
+    },
+    {
+     "mode": 132,
+     "frequency_hz": 5.222423584736633,
+     "normalized_power": 0.0005937618056336395,
+     "tuning": 0.0856598982466362,
+     "contribution": 5.0861575853316535e-05
+    },
+    {
+     "mode": 133,
+     "frequency_hz": 5.590070643560162,
+     "normalized_power": 0.0014141592759435097,
+     "tuning": 0.08540398196012655,
+     "contribution": 0.00012077483329142513
+    },
+    {
+     "mode": 134,
+     "frequency_hz": 5.957717702383692,
+     "normalized_power": 0.0005156518716181917,
+     "tuning": 0.08369904831741382,
+     "contribution": 4.3159570917535894e-05
+    },
+    {
+     "mode": 135,
+     "frequency_hz": 6.325364761207221,
+     "normalized_power": 0.014381767545398407,
+     "tuning": 0.0806290235499067,
+     "contribution": 0.001159587874107212
+    }
+   ],
+   "predicted_raw": 0.06307702175179256,
+   "predicted_ratio": 0.8201372625846632,
+   "observed_raw": 0.055303915459950004,
+   "observed_ratio": 0.719069833795,
+   "phase_scores": [
+    0.720977935768,
+    0.717161731822
+   ],
+   "sign_match_both_phases": true
+  },
+  {
+   "scene": "B",
+   "gain": "memory_A136",
+   "period": 136,
+   "mean": 0.34375,
+   "frequency_hz": 15.204336199234818,
+   "control": 0.005349073298569187,
+   "spectral_lines": [
+    {
+     "mode": 0,
+     "frequency_hz": 15.204336199234818,
+     "normalized_power": 1.0,
+     "tuning": 0.005349073298569187,
+     "contribution": 0.005349073298569187
+    },
+    {
+     "mode": 1,
+     "frequency_hz": 15.571983258058347,
+     "normalized_power": 0.014381767545399448,
+     "tuning": 0.004809952863358604,
+     "contribution": 6.917562398515192e-05
+    },
+    {
+     "mode": 2,
+     "frequency_hz": 15.939630316881876,
+     "normalized_power": 0.000515651871618108,
+     "tuning": 0.004334803957390297,
+     "contribution": 2.235249773725888e-06
+    },
+    {
+     "mode": 3,
+     "frequency_hz": 16.307277375705407,
+     "normalized_power": 0.0014141592759435316,
+     "tuning": 0.0039093102155828285,
+     "contribution": 5.528387303907264e-06
+    },
+    {
+     "mode": 4,
+     "frequency_hz": 16.674924434528936,
+     "normalized_power": 0.0005937618056337911,
+     "tuning": 0.0035168190613090577,
+     "contribution": 2.0881528359302004e-06
+    },
+    {
+     "mode": 5,
+     "frequency_hz": 17.042571493352465,
+     "normalized_power": 0.000403814222327893,
+     "tuning": 0.0031570493815273265,
+     "contribution": 1.274861440852213e-06
+    },
+    {
+     "mode": 6,
+     "frequency_hz": 17.410218552175994,
+     "normalized_power": 0.0010853650875909447,
+     "tuning": 0.0028515649156080213,
+     "contribution": 3.094989004400165e-06
+    },
+    {
+     "mode": 7,
+     "frequency_hz": 17.777865610999523,
+     "normalized_power": 0.0011773077306053079,
+     "tuning": 0.0025816511292175537,
+     "contribution": 3.0393978321537486e-06
+    },
+    {
+     "mode": 8,
+     "frequency_hz": 18.145512669823052,
+     "normalized_power": 2.709030937233976e-32,
+     "tuning": 0.0023343765882476502,
+     "contribution": 6.323898396717584e-35
+    },
+    {
+     "mode": 9,
+     "frequency_hz": 18.51315972864658,
+     "normalized_power": 9.287441438559645e-07,
+     "tuning": 0.002105025364184545,
+     "contribution": 1.9550299796546653e-09
+    },
+    {
+     "mode": 10,
+     "frequency_hz": 18.880806787470114,
+     "normalized_power": 0.00018653849320555038,
+     "tuning": 0.0019001409388211166,
+     "contribution": 3.54449427605871e-07
+    },
+    {
+     "mode": 11,
+     "frequency_hz": 19.248453846293643,
+     "normalized_power": 6.0336120045551394e-05,
+     "tuning": 0.00171486332586554,
+     "contribution": 1.0346819949113673e-07
+    },
+    {
+     "mode": 12,
+     "frequency_hz": 19.61610090511717,
+     "normalized_power": 0.00031126541948842384,
+     "tuning": 0.0015449191709270423,
+     "contribution": 4.808799138143138e-07
+    },
+    {
+     "mode": 13,
+     "frequency_hz": 19.9837479639407,
+     "normalized_power": 0.0005782191387913656,
+     "tuning": 0.0013878171782446002,
+     "contribution": 8.024624536044558e-07
+    },
+    {
+     "mode": 14,
+     "frequency_hz": 20.35139502276423,
+     "normalized_power": 0.002924786461535222,
+     "tuning": 0.0012454085155165877,
+     "contribution": 3.642553965263594e-06
+    },
+    {
+     "mode": 15,
+     "frequency_hz": 20.71904208158776,
+     "normalized_power": 0.0006679472670177256,
+     "tuning": 0.0011138156479001955,
+     "contribution": 7.43970117976513e-07
+    },
+    {
+     "mode": 16,
+     "frequency_hz": 21.086689140411288,
+     "normalized_power": 2.777560094807889e-34,
+     "tuning": 0.0009922643461834492,
+     "contribution": 2.756073851459789e-37
+    },
+    {
+     "mode": 17,
+     "frequency_hz": 21.454336199234817,
+     "normalized_power": 0.00012020748216186463,
+     "tuning": 0.0008809702098769185,
+     "contribution": 1.0589921078891382e-07
+    },
+    {
+     "mode": 18,
+     "frequency_hz": 21.821983258058346,
+     "normalized_power": 1.631903294267522e-05,
+     "tuning": 0.000777466605382167,
+     "contribution": 1.268750314506146e-08
+    },
+    {
+     "mode": 19,
+     "frequency_hz": 22.18963031688188,
+     "normalized_power": 0.0014030752929898116,
+     "tuning": 0.0006758216197252038,
+     "contribution": 9.482286171047894e-07
+    },
+    {
+     "mode": 20,
+     "frequency_hz": 22.557277375705407,
+     "normalized_power": 0.0020484900274917906,
+     "tuning": 0.0005753582626182293,
+     "contribution": 1.1786156632084455e-06
+    },
+    {
+     "mode": 21,
+     "frequency_hz": 22.924924434528936,
+     "normalized_power": 0.07312378962577314,
+     "tuning": 0.00047746353307969456,
+     "contribution": 3.4913942946897955e-05
+    },
+    {
+     "mode": 22,
+     "frequency_hz": 23.292571493352465,
+     "normalized_power": 0.24995304608241997,
+     "tuning": 0.0003756705086458807,
+     "contribution": 9.389998795936997e-05
+    },
+    {
+     "mode": 23,
+     "frequency_hz": 23.660218552175994,
+     "normalized_power": 0.01239558610724564,
+     "tuning": 0.00027050658424380676,
+     "contribution": 3.3530876575710033e-06
+    },
+    {
+     "mode": 24,
+     "frequency_hz": 24.027865610999523,
+     "normalized_power": 3.281041548601983e-31,
+     "tuning": 0.0001631227769221821,
+     "contribution": 5.352126086050122e-35
+    },
+    {
+     "mode": 25,
+     "frequency_hz": 24.395512669823052,
+     "normalized_power": 4.326983349184522e-06,
+     "tuning": 6.609380939459454e-05,
+     "contribution": 2.8598681273458607e-10
+    },
+    {
+     "mode": 26,
+     "frequency_hz": 24.76315972864658,
+     "normalized_power": 0.0010444873957383167,
+     "tuning": 1.824505636743559e-05,
+     "contribution": 1.905673141032159e-08
+    },
+    {
+     "mode": 27,
+     "frequency_hz": -24.869193212529886,
+     "normalized_power": 0.00016270864612560104,
+     "tuning": -1.0076737359729122e-05,
+     "contribution": -1.639572293164789e-09
+    },
+    {
+     "mode": 28,
+     "frequency_hz": -24.501546153706357,
+     "normalized_power": 0.008258435682094998,
+     "tuning": -3.839853108689384e-05,
+     "contribution": -3.171117992680381e-07
+    },
+    {
+     "mode": 29,
+     "frequency_hz": -24.13389909488283,
+     "normalized_power": 0.007078355233636733,
+     "tuning": -0.00013513854797860556,
+     "contribution": -9.565586483504313e-07
+    },
+    {
+     "mode": 30,
+     "frequency_hz": -23.7662520360593,
+     "normalized_power": 0.0003443372977438189,
+     "tuning": -0.00023929098482533618,
+     "contribution": -8.239681108921344e-08
+    },
+    {
+     "mode": 31,
+     "frequency_hz": -23.39860497723577,
+     "normalized_power": 5.961835284019695e-05,
+     "tuning": -0.00034602376800039797,
+     "contribution": -2.062936709174218e-08
+    },
+    {
+     "mode": 32,
+     "frequency_hz": -23.03095791841224,
+     "normalized_power": 5.295102849141487e-32,
+     "tuning": -0.00044881711782573404,
+     "contribution": -2.376532799342515e-35
+    },
+    {
+     "mode": 33,
+     "frequency_hz": -22.663310859588712,
+     "normalized_power": 5.712224020432141e-05,
+     "tuning": -0.0005471243383213748,
+     "contribution": -3.1252967875223985e-08
+    },
+    {
+     "mode": 34,
+     "frequency_hz": -22.295663800765183,
+     "normalized_power": 1.2896397452527754e-31,
+     "tuning": -0.0006467101595584019,
+     "contribution": -8.340231254252792e-35
+    },
+    {
+     "mode": 35,
+     "frequency_hz": -21.928016741941654,
+     "normalized_power": 0.002553775867160911,
+     "tuning": -0.0007479336722725678,
+     "contribution": -1.9100549624867217e-06
+    },
+    {
+     "mode": 36,
+     "frequency_hz": -21.56036968311812,
+     "normalized_power": 0.005804305304907867,
+     "tuning": -0.0008503324202767887,
+     "contribution": -4.935588977947711e-06
+    },
+    {
+     "mode": 37,
+     "frequency_hz": -21.192722624294593,
+     "normalized_power": 0.0010061777391491683,
+     "tuning": -0.0009601658845606966,
+     "contribution": -9.66097538935443e-07
+    },
+    {
+     "mode": 38,
+     "frequency_hz": -20.825075565471064,
+     "normalized_power": 0.00016157918468111596,
+     "tuning": -0.0010778461333120779,
+     "contribution": -1.7415749943225896e-07
+    },
+    {
+     "mode": 39,
+     "frequency_hz": -20.457428506647535,
+     "normalized_power": 3.231586496792247e-05,
+     "tuning": -0.0012045322745489605,
+     "contribution": -3.892550233382872e-08
+    },
+    {
+     "mode": 40,
+     "frequency_hz": -20.089781447824006,
+     "normalized_power": 1.3591312897126772e-30,
+     "tuning": -0.0013462613700868289,
+     "contribution": -1.8297459522164676e-33
+    },
+    {
+     "mode": 41,
+     "frequency_hz": -19.722134389000477,
+     "normalized_power": 2.113906707121924e-05,
+     "tuning": -0.001499609216150212,
+     "contribution": -3.170033980081784e-08
+    },
+    {
+     "mode": 42,
+     "frequency_hz": -19.354487330176948,
+     "normalized_power": 0.005357433849879663,
+     "tuning": -0.0016641400535541712,
+     "contribution": -8.915520253851672e-06
+    },
+    {
+     "mode": 43,
+     "frequency_hz": -18.98684027135342,
+     "normalized_power": 0.04724546758966478,
+     "tuning": -0.0018410500012130961,
+     "contribution": -8.698126816326564e-05
+    },
+    {
+     "mode": 44,
+     "frequency_hz": -18.619193212529886,
+     "normalized_power": 0.04830956746993227,
+     "tuning": -0.0020459344265765247,
+     "contribution": -9.88382072197558e-05
+    },
+    {
+     "mode": 45,
+     "frequency_hz": -18.251546153706357,
+     "normalized_power": 0.045327969059284386,
+     "tuning": -0.0022679671947041153,
+     "contribution": -0.00010280234682902014
+    },
+    {
+     "mode": 46,
+     "frequency_hz": -17.88389909488283,
+     "normalized_power": 0.01382691126753545,
+     "tuning": -0.002507119792699466,
+     "contribution": -3.466572291073738e-05
+    },
+    {
+     "mode": 47,
+     "frequency_hz": -17.5162520360593,
+     "normalized_power": 0.0005582852319987867,
+     "tuning": -0.0027655402996708107,
+     "contribution": -1.5439603078037126e-06
+    },
+    {
+     "mode": 48,
+     "frequency_hz": -17.14860497723577,
+     "normalized_power": 1.2053681139543643e-30,
+     "tuning": -0.0030689442779605856,
+     "contribution": -3.6992075761563895e-33
+    },
+    {
+     "mode": 49,
+     "frequency_hz": -16.78095791841224,
+     "normalized_power": 0.0008664205807561138,
+     "tuning": -0.0034110071505855186,
+     "contribution": -2.955366796373562e-06
+    },
+    {
+     "mode": 50,
+     "frequency_hz": -16.413310859588712,
+     "normalized_power": 0.007634739272012531,
+     "tuning": -0.0037894067225919714,
+     "contribution": -2.8931132322601218e-05
+    },
+    {
+     "mode": 51,
+     "frequency_hz": -16.045663800765183,
+     "normalized_power": 0.004083515815616427,
+     "tuning": -0.004205144892520168,
+     "contribution": -1.7171775675564746e-05
+    },
+    {
+     "mode": 52,
+     "frequency_hz": -15.678016741941653,
+     "normalized_power": 3.4008024164171285e-05,
+     "tuning": -0.004672914656050808,
+     "contribution": -1.5891659454008602e-07
+    },
+    {
+     "mode": 53,
+     "frequency_hz": -15.310369683118124,
+     "normalized_power": 0.00037331513366528965,
+     "tuning": -0.005189093073681469,
+     "contribution": -1.937166974403026e-06
+    },
+    {
+     "mode": 54,
+     "frequency_hz": -14.942722624294595,
+     "normalized_power": 5.691221460708638e-05,
+     "tuning": -0.005778642038269338,
+     "contribution": -3.288753158195156e-07
+    },
+    {
+     "mode": 55,
+     "frequency_hz": -14.575075565471064,
+     "normalized_power": 4.212134576178307e-05,
+     "tuning": -0.006445505874215204,
+     "contribution": -2.714933815374225e-07
+    },
+    {
+     "mode": 56,
+     "frequency_hz": -14.207428506647535,
+     "normalized_power": 7.417038917611233e-31,
+     "tuning": -0.007240191018602881,
+     "contribution": -5.3700778555916887e-33
+    },
+    {
+     "mode": 57,
+     "frequency_hz": -13.839781447824006,
+     "normalized_power": 0.0007691120638143556,
+     "tuning": -0.008163450303253944,
+     "contribution": -6.278608110581567e-06
+    },
+    {
+     "mode": 58,
+     "frequency_hz": -13.472134389000477,
+     "normalized_power": 0.0016605348061033247,
+     "tuning": -0.009227287353397265,
+     "contribution": -1.5322231816233188e-05
+    },
+    {
+     "mode": 59,
+     "frequency_hz": -13.104487330176946,
+     "normalized_power": 5.937320024809829e-06,
+     "tuning": -0.010493323819804742,
+     "contribution": -6.230222164214066e-08
+    },
+    {
+     "mode": 60,
+     "frequency_hz": -12.736840271353417,
+     "normalized_power": 0.0004984979314761265,
+     "tuning": -0.01196136494723648,
+     "contribution": -5.962715683828432e-06
+    },
+    {
+     "mode": 61,
+     "frequency_hz": -12.369193212529888,
+     "normalized_power": 3.305961727388194e-05,
+     "tuning": -0.013614247485625144,
+     "contribution": -4.500818113466768e-07
+    },
+    {
+     "mode": 62,
+     "frequency_hz": -12.001546153706359,
+     "normalized_power": 0.00033672901391830506,
+     "tuning": -0.015456584523559226,
+     "contribution": -5.204680465163034e-06
+    },
+    {
+     "mode": 63,
+     "frequency_hz": -11.633899094882828,
+     "normalized_power": 0.00013383192909891464,
+     "tuning": -0.017685501116357836,
+     "contribution": -2.3668847314831776e-06
+    },
+    {
+     "mode": 64,
+     "frequency_hz": -11.2662520360593,
+     "normalized_power": 2.691189971270783e-29,
+     "tuning": -0.020177192039562412,
+     "contribution": -5.430065686527504e-31
+    },
+    {
+     "mode": 65,
+     "frequency_hz": -10.89860497723577,
+     "normalized_power": 0.00359715281470368,
+     "tuning": -0.02295710593819594,
+     "contribution": -8.25802182430321e-05
+    },
+    {
+     "mode": 66,
+     "frequency_hz": -10.530957918412241,
+     "normalized_power": 0.0007478129173735344,
+     "tuning": -0.02610105146702936,
+     "contribution": -1.9518703444075994e-05
+    },
+    {
+     "mode": 67,
+     "frequency_hz": -10.163310859588712,
+     "normalized_power": 0.01847211982547525,
+     "tuning": -0.029750473628198135,
+     "contribution": -0.0005495543137247174
+    },
+    {
+     "mode": 68,
+     "frequency_hz": -9.795663800765182,
+     "normalized_power": 0.03503102748148359,
+     "tuning": -0.033752518835807155,
+     "contribution": -0.001182385414906453
+    },
+    {
+     "mode": 69,
+     "frequency_hz": -9.428016741941653,
+     "normalized_power": 0.018472119825475013,
+     "tuning": -0.038115891823308296,
+     "contribution": -0.0007040813210149942
+    },
+    {
+     "mode": 70,
+     "frequency_hz": -9.060369683118124,
+     "normalized_power": 0.0007478129173734453,
+     "tuning": -0.04295838564983676,
+     "contribution": -3.212483569845798e-05
+    },
+    {
+     "mode": 71,
+     "frequency_hz": -8.692722624294595,
+     "normalized_power": 0.003597152814703565,
+     "tuning": -0.04822906171263162,
+     "contribution": -0.00017348730509010476
+    },
+    {
+     "mode": 72,
+     "frequency_hz": -8.325075565471064,
+     "normalized_power": 1.0132540112572327e-29,
+     "tuning": -0.053652856307594116,
+     "contribution": -5.436397186907765e-31
+    },
+    {
+     "mode": 73,
+     "frequency_hz": -7.957428506647535,
+     "normalized_power": 0.00013383192909895486,
+     "tuning": -0.05915206469022779,
+     "contribution": -7.916434927679356e-06
+    },
+    {
+     "mode": 74,
+     "frequency_hz": -7.589781447824006,
+     "normalized_power": 0.0003367290139183392,
+     "tuning": -0.0646466806133561,
+     "contribution": -2.1768413016029216e-05
+    },
+    {
+     "mode": 75,
+     "frequency_hz": -7.222134389000476,
+     "normalized_power": 3.3059617273885316e-05,
+     "tuning": -0.069931119582511,
+     "contribution": -2.3118960489321203e-06
+    },
+    {
+     "mode": 76,
+     "frequency_hz": -6.854487330176947,
+     "normalized_power": 0.0004984979314758526,
+     "tuning": -0.07489714132663769,
+     "contribution": -3.733607002478348e-05
+    },
+    {
+     "mode": 77,
+     "frequency_hz": -6.486840271353417,
+     "normalized_power": 5.93732002480567e-06,
+     "tuning": -0.07920271181798041,
+     "contribution": -4.7025184689580785e-07
+    },
+    {
+     "mode": 78,
+     "frequency_hz": -6.119193212529888,
+     "normalized_power": 0.0016605348061035329,
+     "tuning": -0.08245013498904476,
+     "contribution": -0.00013691131891724356
+    },
+    {
+     "mode": 79,
+     "frequency_hz": -5.751546153706358,
+     "normalized_power": 0.0007691120638143679,
+     "tuning": -0.08465515227928148,
+     "contribution": -6.510929888203777e-05
+    },
+    {
+     "mode": 80,
+     "frequency_hz": -5.383899094882829,
+     "normalized_power": 5.7633330382228154e-30,
+     "tuning": -0.08575401055919349,
+     "contribution": -4.94228922215908e-31
+    },
+    {
+     "mode": 81,
+     "frequency_hz": -5.016252036059299,
+     "normalized_power": 4.212134576178551e-05,
+     "tuning": -0.08553973586899777,
+     "contribution": -3.603048790909861e-06
+    },
+    {
+     "mode": 82,
+     "frequency_hz": -4.64860497723577,
+     "normalized_power": 5.6912214607112185e-05,
+     "tuning": -0.08336855161332848,
+     "contribution": -4.744688900901859e-06
+    },
+    {
+     "mode": 83,
+     "frequency_hz": -4.28095791841224,
+     "normalized_power": 0.0003733151336653217,
+     "tuning": -0.07979186399615239,
+     "contribution": -2.9787510373128797e-05
+    },
+    {
+     "mode": 84,
+     "frequency_hz": -3.9133108595887114,
+     "normalized_power": 3.400802416415665e-05,
+     "tuning": -0.07488421469407312,
+     "contribution": -2.546664182829933e-06
+    },
+    {
+     "mode": 85,
+     "frequency_hz": -3.545663800765182,
+     "normalized_power": 0.004083515815616329,
+     "tuning": -0.06855433426034432,
+     "contribution": -0.0002799427081811644
+    },
+    {
+     "mode": 86,
+     "frequency_hz": -3.1780167419416525,
+     "normalized_power": 0.0076347392720122285,
+     "tuning": -0.061418849628778076,
+     "contribution": -0.0004689169033026457
+    },
+    {
+     "mode": 87,
+     "frequency_hz": -2.810369683118123,
+     "normalized_power": 0.0008664205807561792,
+     "tuning": -0.05432446160081566,
+     "contribution": -4.706783156944546e-05
+    },
+    {
+     "mode": 88,
+     "frequency_hz": -2.4427226242945936,
+     "normalized_power": 1.3512868810528512e-29,
+     "tuning": -0.0475613194834389,
+     "contribution": -6.426898706353435e-31
+    },
+    {
+     "mode": 89,
+     "frequency_hz": -2.075075565471064,
+     "normalized_power": 0.0005582852319988782,
+     "tuning": -0.0418028728288291,
+     "contribution": -2.3337926555462455e-05
+    },
+    {
+     "mode": 90,
+     "frequency_hz": -1.707428506647535,
+     "normalized_power": 0.013826911267536199,
+     "tuning": -0.03702729123666106,
+     "contribution": -0.0005119730704065332
+    },
+    {
+     "mode": 91,
+     "frequency_hz": -1.3397814478240055,
+     "normalized_power": 0.04532796905928489,
+     "tuning": -0.03240340508872662,
+     "contribution": -0.0014687805432772748
+    },
+    {
+     "mode": 92,
+     "frequency_hz": -0.9721343890004761,
+     "normalized_power": 0.048309567469931515,
+     "tuning": -0.02740112225045907,
+     "contribution": -0.001323736364110394
+    },
+    {
+     "mode": 93,
+     "frequency_hz": -0.6044873301769467,
+     "normalized_power": 0.047245467589664164,
+     "tuning": -0.019371590304703326,
+     "contribution": -0.0009152198419011135
+    },
+    {
+     "mode": 94,
+     "frequency_hz": -0.2368402713534173,
+     "normalized_power": 0.005357433849879869,
+     "tuning": -0.008094988672166672,
+     "contribution": -4.336836632665982e-05
+    },
+    {
+     "mode": 95,
+     "frequency_hz": 0.13080678747011212,
+     "normalized_power": 2.113906707119931e-05,
+     "tuning": 0.004470859017185435,
+     "contribution": 9.450978863015915e-08
+    },
+    {
+     "mode": 96,
+     "frequency_hz": 0.49845384629364153,
+     "normalized_power": 2.673048157304997e-29,
+     "tuning": 0.017036706706537542,
+     "contribution": 4.553993746845586e-31
+    },
+    {
+     "mode": 97,
+     "frequency_hz": 0.866100905117171,
+     "normalized_power": 3.231586496790883e-05,
+     "tuning": 0.025085316300901758,
+     "contribution": 8.106536942572236e-07
+    },
+    {
+     "mode": 98,
+     "frequency_hz": 1.2337479639407003,
+     "normalized_power": 0.00016157918468102762,
+     "tuning": 0.031032293946685285,
+     "contribution": 5.014172754687397e-06
+    },
+    {
+     "mode": 99,
+     "frequency_hz": 1.6013950227642297,
+     "normalized_power": 0.0010061777391493709,
+     "tuning": 0.035722700466238023,
+     "contribution": 3.594338599142955e-05
+    },
+    {
+     "mode": 100,
+     "frequency_hz": 1.9690420815877592,
+     "normalized_power": 0.005804305304907616,
+     "tuning": 0.04024607310428327,
+     "contribution": 0.0002336004956208911
+    },
+    {
+     "mode": 101,
+     "frequency_hz": 2.3366891404112886,
+     "normalized_power": 0.0025537758671608526,
+     "tuning": 0.04590051968675802,
+     "contribution": 0.00011721963946618425
+    },
+    {
+     "mode": 102,
+     "frequency_hz": 2.704336199234818,
+     "normalized_power": 1.4176204711373636e-29,
+     "tuning": 0.05232042157819304,
+     "contribution": 7.41705006877835e-31
+    },
+    {
+     "mode": 103,
+     "frequency_hz": 3.0719832580583475,
+     "normalized_power": 5.7122240204379505e-05,
+     "tuning": 0.05932794553722373,
+     "contribution": 3.388945155809639e-06
+    },
+    {
+     "mode": 104,
+     "frequency_hz": 3.439630316881877,
+     "normalized_power": 1.0550344264582406e-29,
+     "tuning": 0.06657768129416673,
+     "contribution": 7.024174579911073e-31
+    },
+    {
+     "mode": 105,
+     "frequency_hz": 3.8072773757054064,
+     "normalized_power": 5.961835284016044e-05,
+     "tuning": 0.07305860706620088,
+     "contribution": 4.355633814083403e-06
+    },
+    {
+     "mode": 106,
+     "frequency_hz": 4.174924434528935,
+     "normalized_power": 0.000344337297743976,
+     "tuning": 0.078503006222594,
+     "contribution": 2.7031513027466554e-05
+    },
+    {
+     "mode": 107,
+     "frequency_hz": 4.542571493352465,
+     "normalized_power": 0.007078355233637347,
+     "tuning": 0.0827162547587832,
+     "contribution": 0.0005854950347787132
+    },
+    {
+     "mode": 108,
+     "frequency_hz": 4.910218552175994,
+     "normalized_power": 0.008258435682095493,
+     "tuning": 0.08497794617238741,
+     "contribution": 0.0007017849028612342
+    },
+    {
+     "mode": 109,
+     "frequency_hz": 5.277865610999524,
+     "normalized_power": 0.00016270864612583192,
+     "tuning": 0.08569221136519974,
+     "contribution": 1.3942863694760276e-05
+    },
+    {
+     "mode": 110,
+     "frequency_hz": 5.645512669823053,
+     "normalized_power": 0.0010444873957384426,
+     "tuning": 0.08514687402596206,
+     "contribution": 8.893483670664636e-05
+    },
+    {
+     "mode": 111,
+     "frequency_hz": 6.013159728646583,
+     "normalized_power": 4.3269833491805416e-06,
+     "tuning": 0.08338672780056675,
+     "contribution": 3.6081298273570246e-07
+    },
+    {
+     "mode": 112,
+     "frequency_hz": 6.380806787470112,
+     "normalized_power": 3.211800456200597e-29,
+     "tuning": 0.0801393046295024,
+     "contribution": 2.5739145516863443e-30
+    },
+    {
+     "mode": 113,
+     "frequency_hz": 6.748453846293642,
+     "normalized_power": 0.012395586107245967,
+     "tuning": 0.07621910441568615,
+     "contribution": 0.000944780471801809
+    },
+    {
+     "mode": 114,
+     "frequency_hz": 7.116100905117171,
+     "normalized_power": 0.24995304608242308,
+     "tuning": 0.07143562417353276,
+     "contribution": 0.01785555186097369
+    },
+    {
+     "mode": 115,
+     "frequency_hz": 7.483747963940701,
+     "normalized_power": 0.07312378962577304,
+     "tuning": 0.06621909569952367,
+     "contribution": 0.004842191223140901
+    },
+    {
+     "mode": 116,
+     "frequency_hz": 7.85139502276423,
+     "normalized_power": 0.0020484900274917095,
+     "tuning": 0.06073677278171733,
+     "contribution": 0.00012441867334537786
+    },
+    {
+     "mode": 117,
+     "frequency_hz": 8.219042081587759,
+     "normalized_power": 0.0014030752929895388,
+     "tuning": 0.05523906237227103,
+     "contribution": 7.750456362244159e-05
+    },
+    {
+     "mode": 118,
+     "frequency_hz": 8.586689140411288,
+     "normalized_power": 1.631903294265773e-05,
+     "tuning": 0.049773445196152316,
+     "contribution": 8.122544918255788e-07
+    },
+    {
+     "mode": 119,
+     "frequency_hz": 8.954336199234818,
+     "normalized_power": 0.0001202074821619519,
+     "tuning": 0.04441864570623931,
+     "contribution": 5.3394535613908226e-06
+    },
+    {
+     "mode": 120,
+     "frequency_hz": 9.321983258058347,
+     "normalized_power": 2.425925260652438e-29,
+     "tuning": 0.03951252067912807,
+     "contribution": 9.58544220275486e-31
+    },
+    {
+     "mode": 121,
+     "frequency_hz": 9.689630316881876,
+     "normalized_power": 0.0006679472670175755,
+     "tuning": 0.034977321273811555,
+     "contribution": 2.336300615243813e-05
+    },
+    {
+     "mode": 122,
+     "frequency_hz": 10.057277375705405,
+     "normalized_power": 0.0029247864615357215,
+     "tuning": 0.03081641205669163,
+     "contribution": 9.013142477651786e-05
+    },
+    {
+     "mode": 123,
+     "frequency_hz": 10.424924434528936,
+     "normalized_power": 0.0005782191387913291,
+     "tuning": 0.027120512292105003,
+     "contribution": 1.568159926112061e-05
+    },
+    {
+     "mode": 124,
+     "frequency_hz": 10.792571493352465,
+     "normalized_power": 0.0003112654194883139,
+     "tuning": 0.02386385465156335,
+     "contribution": 7.427992728727017e-06
+    },
+    {
+     "mode": 125,
+     "frequency_hz": 11.160218552175994,
+     "normalized_power": 6.033612004554452e-05,
+     "tuning": 0.020938967055957918,
+     "contribution": 1.263376029917979e-06
+    },
+    {
+     "mode": 126,
+     "frequency_hz": 11.527865610999523,
+     "normalized_power": 0.0001865384932054089,
+     "tuning": 0.018328816221361535,
+     "contribution": 3.419029760171637e-06
+    },
+    {
+     "mode": 127,
+     "frequency_hz": 11.895512669823054,
+     "normalized_power": 9.287441438571657e-07,
+     "tuning": 0.01609826698738886,
+     "contribution": 1.4951171190786542e-08
+    },
+    {
+     "mode": 128,
+     "frequency_hz": 12.263159728646583,
+     "normalized_power": 4.6581928101832354e-30,
+     "tuning": 0.014145597893389912,
+     "contribution": 6.589292240273201e-32
+    },
+    {
+     "mode": 129,
+     "frequency_hz": 12.630806787470112,
+     "normalized_power": 0.0011773077306053402,
+     "tuning": 0.012407896500043121,
+     "contribution": 1.460791247005171e-05
+    },
+    {
+     "mode": 130,
+     "frequency_hz": 12.998453846293641,
+     "normalized_power": 0.0010853650875909506,
+     "tuning": 0.010859649606241749,
+     "contribution": 1.1786684546085607e-05
+    },
+    {
+     "mode": 131,
+     "frequency_hz": 13.366100905117172,
+     "normalized_power": 0.0004038142223278938,
+     "tuning": 0.009592426293134929,
+     "contribution": 3.873558163799922e-06
+    },
+    {
+     "mode": 132,
+     "frequency_hz": 13.7337479639407,
+     "normalized_power": 0.0005937618056336395,
+     "tuning": 0.008465490128301967,
+     "contribution": 5.0264847041543265e-06
+    },
+    {
+     "mode": 133,
+     "frequency_hz": 14.10139502276423,
+     "normalized_power": 0.0014141592759435097,
+     "tuning": 0.007478846812883816,
+     "contribution": 1.0576280593800202e-05
+    },
+    {
+     "mode": 134,
+     "frequency_hz": 14.469042081587759,
+     "normalized_power": 0.0005156518716181917,
+     "tuning": 0.006651361969179707,
+     "contribution": 3.4297872482175766e-06
+    },
+    {
+     "mode": 135,
+     "frequency_hz": 14.836689140411288,
+     "normalized_power": 0.014381767545398407,
+     "tuning": 0.005970972954848398,
+     "contribution": 8.587314505649032e-05
+    }
+   ],
+   "predicted_raw": 0.022951925990830645,
+   "predicted_ratio": 4.290822860283109,
+   "observed_raw": 0.026425489743750002,
+   "observed_ratio": 4.94019292761,
+   "phase_scores": [
+    4.92399583616,
+    4.95639001905
+   ],
+   "sign_match_both_phases": true
+  },
+  {
+   "scene": "A",
+   "gain": "memory_B3",
+   "period": 3,
+   "mean": 0.34375,
+   "frequency_hz": 6.693011820030751,
+   "control": 0.07691032297813816,
+   "spectral_lines": [
+    {
+     "mode": 0,
+     "frequency_hz": 6.693011820030751,
+     "normalized_power": 1.0,
+     "tuning": 0.07691032297813816,
+     "contribution": 0.07691032297813816
+    },
+    {
+     "mode": 1,
+     "frequency_hz": 23.35967848669742,
+     "normalized_power": 0.4049586776859504,
+     "tuning": 0.00035690753345791565,
+     "contribution": 0.00014453280280527162
+    },
+    {
+     "mode": 2,
+     "frequency_hz": -9.973654846635915,
+     "normalized_power": 0.40495867768595056,
+     "tuning": -0.0316965280398681,
+     "contribution": -0.012835784082260642
+    }
+   ],
+   "predicted_raw": 0.06421907169868278,
+   "predicted_ratio": 0.8349863738959609,
+   "observed_raw": 0.06391537724815,
+   "observed_ratio": 0.831041431507,
+   "phase_scores": [
+    0.830625795909,
+    0.831457067105
+   ],
+   "sign_match_both_phases": true
+  },
+  {
+   "scene": "B",
+   "gain": "memory_B3",
+   "period": 3,
+   "mean": 0.34375,
+   "frequency_hz": 15.204336199234818,
+   "control": 0.005349073298569187,
+   "spectral_lines": [
+    {
+     "mode": 0,
+     "frequency_hz": 15.204336199234818,
+     "normalized_power": 1.0,
+     "tuning": 0.005349073298569187,
+     "contribution": 0.005349073298569187
+    },
+    {
+     "mode": 1,
+     "frequency_hz": -18.128997134098515,
+     "normalized_power": 0.4049586776859504,
+     "tuning": -0.0023447203652447375,
+     "contribution": -0.0009495148586528275
+    },
+    {
+     "mode": 2,
+     "frequency_hz": -1.4623304674318487,
+     "normalized_power": 0.40495867768595056,
+     "tuning": -0.03398807740238443,
+     "contribution": -0.013763766881957335
+    }
+   ],
+   "predicted_raw": -0.009364208442040976,
+   "predicted_ratio": -1.7506225694356794,
+   "observed_raw": -0.015367883417050001,
+   "observed_ratio": -2.87657066572,
+   "phase_scores": [
+    -2.87650826587,
+    -2.87663306557
+   ],
+   "sign_match_both_phases": true
+  },
+  {
+   "scene": "A",
+   "gain": "memory_shared13",
+   "period": 13,
+   "mean": 0.34375,
+   "frequency_hz": 6.693011820030751,
+   "control": 0.07691032297813816,
+   "spectral_lines": [
+    {
+     "mode": 0,
+     "frequency_hz": 6.693011820030751,
+     "normalized_power": 1.0,
+     "tuning": 0.07691032297813816,
+     "contribution": 0.07691032297813816
+    },
+    {
+     "mode": 1,
+     "frequency_hz": 10.539165666184598,
+     "normalized_power": 0.0204212853987045,
+     "tuning": 0.02603086265063228,
+     "contribution": 0.0005315836753630393
+    },
+    {
+     "mode": 2,
+     "frequency_hz": 14.385319512338443,
+     "normalized_power": 0.32693755884188347,
+     "tuning": 0.006839801276572699,
+     "contribution": 0.0022361879323262767
+    },
+    {
+     "mode": 3,
+     "frequency_hz": 18.23147335849229,
+     "normalized_power": 0.010718732185994485,
+     "tuning": 0.0022805389042063417,
+     "contribution": 2.444448575392911e-05
+    },
+    {
+     "mode": 4,
+     "frequency_hz": 22.077627204646134,
+     "normalized_power": 0.1628195831303799,
+     "tuning": 0.0007065720395076665,
+     "contribution": 0.00011504376492422057
+    },
+    {
+     "mode": 5,
+     "frequency_hz": -24.07621894920002,
+     "normalized_power": 0.001465678231436024,
+     "tuning": -0.00015036142233085318,
+     "contribution": -2.2038146355808998e-07
+    },
+    {
+     "mode": 6,
+     "frequency_hz": -20.230065103046172,
+     "normalized_power": 0.03834917746907127,
+     "tuning": -0.001292181580527225,
+     "contribution": -4.955410075390356e-05
+    },
+    {
+     "mode": 7,
+     "frequency_hz": -16.383911256892326,
+     "normalized_power": 0.03834917746907162,
+     "tuning": -0.0038226520232907545,
+     "contribution": -0.00014659556084368284
+    },
+    {
+     "mode": 8,
+     "frequency_hz": -12.53775741073848,
+     "normalized_power": 0.001465678231436,
+     "tuning": -0.01279974897114926,
+     "contribution": -1.8760313434858807e-05
+    },
+    {
+     "mode": 9,
+     "frequency_hz": -8.691603564584634,
+     "normalized_power": 0.16281958313038042,
+     "tuning": -0.048245360878421906,
+     "contribution": -0.007855289546199419
+    },
+    {
+     "mode": 10,
+     "frequency_hz": -4.845449718430787,
+     "normalized_power": 0.010718732185994801,
+     "tuning": -0.08457950121917752,
+     "contribution": -0.0009065850219933847
+    },
+    {
+     "mode": 11,
+     "frequency_hz": -0.9992958722769413,
+     "normalized_power": 0.32693755884188447,
+     "tuning": -0.027994337924101036,
+     "contribution": -0.00915240050230038
+    },
+    {
+     "mode": 12,
+     "frequency_hz": 2.846857973876905,
+     "normalized_power": 0.020421285398704636,
+     "tuning": 0.055014092765987656,
+     "contribution": 0.0011234584893250461
+    }
+   ],
+   "predicted_raw": 0.06281163589884148,
+   "predicted_ratio": 0.8166866743843444,
+   "observed_raw": 0.05714943233785,
+   "observed_ratio": 0.743068763296,
+   "phase_scores": [
+    0.741348086587,
+    0.744789440005
+   ],
+   "sign_match_both_phases": true
+  },
+  {
+   "scene": "B",
+   "gain": "memory_shared13",
+   "period": 13,
+   "mean": 0.34375,
+   "frequency_hz": 15.204336199234818,
+   "control": 0.005349073298569187,
+   "spectral_lines": [
+    {
+     "mode": 0,
+     "frequency_hz": 15.204336199234818,
+     "normalized_power": 1.0,
+     "tuning": 0.005349073298569187,
+     "contribution": 0.005349073298569187
+    },
+    {
+     "mode": 1,
+     "frequency_hz": 19.050490045388663,
+     "normalized_power": 0.0204212853987045,
+     "tuning": 0.0018095633339511718,
+     "contribution": 3.69536092896481e-05
+    },
+    {
+     "mode": 2,
+     "frequency_hz": 22.89664389154251,
+     "normalized_power": 0.32693755884188347,
+     "tuning": 0.0004849938968903511,
+     "contribution": 0.00015856272070254352
+    },
+    {
+     "mode": 3,
+     "frequency_hz": -23.257202262303643,
+     "normalized_power": 0.010718732185994485,
+     "tuning": -0.0003855596717793734,
+     "contribution": -4.132710863523039e-06
+    },
+    {
+     "mode": 4,
+     "frequency_hz": -19.411048416149796,
+     "normalized_power": 0.1628195831303799,
+     "tuning": -0.001637082908386848,
+     "contribution": -0.0002665491566934165
+    },
+    {
+     "mode": 5,
+     "frequency_hz": -15.564894569995952,
+     "normalized_power": 0.001465678231436024,
+     "tuning": -0.004819114319425671,
+     "contribution": -7.063270952783836e-06
+    },
+    {
+     "mode": 6,
+     "frequency_hz": -11.718740723842105,
+     "normalized_power": 0.03834917746907127,
+     "tuning": -0.017170758985441063,
+     "contribution": -0.0006584844836113296
+    },
+    {
+     "mode": 7,
+     "frequency_hz": -7.872586877688259,
+     "normalized_power": 0.03834917746907162,
+     "tuning": -0.06042005298018048,
+     "contribution": -0.0023170593344276507
+    },
+    {
+     "mode": 8,
+     "frequency_hz": -4.026433031534412,
+     "normalized_power": 0.001465678231436,
+     "tuning": -0.07669806412273139,
+     "contribution": -0.00011241468297796986
+    },
+    {
+     "mode": 9,
+     "frequency_hz": -0.18027918538056661,
+     "normalized_power": 0.16281958313038042,
+     "tuning": -0.006161781335343271,
+     "contribution": -0.0010032586683611502
+    },
+    {
+     "mode": 10,
+     "frequency_hz": 3.6658746607732797,
+     "normalized_power": 0.010718732185994801,
+     "tuning": 0.07062403766861287,
+     "contribution": 0.0007570001456634701
+    },
+    {
+     "mode": 11,
+     "frequency_hz": 7.512028506927126,
+     "normalized_power": 0.32693755884188447,
+     "tuning": 0.06580872594152808,
+     "contribution": 0.021515344209817783
+    },
+    {
+     "mode": 12,
+     "frequency_hz": 11.358182353080972,
+     "normalized_power": 0.020421285398704636,
+     "tuning": 0.019516738226373554,
+     "contribution": 0.0003985568813725829
+    }
+   ],
+   "predicted_raw": 0.02384652855752739,
+   "predicted_ratio": 4.458067262586597,
+   "observed_raw": 0.027763842939549997,
+   "observed_ratio": 5.19685458123,
+   "phase_scores": [
+    5.19713239941,
+    5.19657676306
+   ],
+   "sign_match_both_phases": true
+  }
+ ],
+ "display_hz": 50.0,
+ "tuning": [
+  [
+   -25.0,
+   0.0
+  ],
+  [
+   -24.5,
+   -3.851763946894401e-05
+  ],
+  [
+   -24.0,
+   -0.0001704770353064631
+  ],
+  [
+   -23.5,
+   -0.0003176739313964982
+  ],
+  [
+   -23.0,
+   -0.00045747288715895524
+  ],
+  [
+   -22.5,
+   -0.0005906097193313625
+  ],
+  [
+   -22.0,
+   -0.0007278845645059323
+  ],
+  [
+   -21.5,
+   -0.0008671468617916728
+  ],
+  [
+   -21.0,
+   -0.0010185068871685545
+  ],
+  [
+   -20.5,
+   -0.0011881208301929283
+  ],
+  [
+   -20.0,
+   -0.0013808724001244293
+  ],
+  [
+   -19.5,
+   -0.0015945311101725505
+  ],
+  [
+   -19.0,
+   -0.0018337162734516892
+  ],
+  [
+   -18.5,
+   -0.002112359091945952
+  ],
+  [
+   -18.0,
+   -0.002425512027751691
+  ],
+  [
+   -17.5,
+   -0.00277696391723272
+  ],
+  [
+   -17.0,
+   -0.0031924227908829757
+  ],
+  [
+   -16.5,
+   -0.003691377964514685
+  ],
+  [
+   -16.0,
+   -0.004256781875617033
+  ],
+  [
+   -15.5,
+   -0.00490298438773393
+  ],
+  [
+   -15.20433619923482,
+   -0.005349073298569184
+  ],
+  [
+   -15.0,
+   -0.0056747483457751085
+  ],
+  [
+   -14.5,
+   -0.006581683162661486
+  ],
+  [
+   -14.0,
+   -0.007707062550099074
+  ],
+  [
+   -13.5,
+   -0.009131328800656452
+  ],
+  [
+   -13.0,
+   -0.01085313839497062
+  ],
+  [
+   -12.5,
+   -0.012958754170540487
+  ],
+  [
+   -12.0,
+   -0.015464332542130838
+  ],
+  [
+   -11.5,
+   -0.018497879500333672
+  ],
+  [
+   -11.0,
+   -0.022090023172769608
+  ],
+  [
+   -10.5,
+   -0.02636578909198306
+  ],
+  [
+   -10.0,
+   -0.03139221277182087
+  ],
+  [
+   -9.5,
+   -0.0371677583501985
+  ],
+  [
+   -9.0,
+   -0.04375354995427722
+  ],
+  [
+   -8.5,
+   -0.05103607726055891
+  ],
+  [
+   -8.0,
+   -0.0585158185959592
+  ],
+  [
+   -7.5,
+   -0.0659884962514137
+  ],
+  [
+   -7.0,
+   -0.07308297497606606
+  ],
+  [
+   -6.693011820030751,
+   -0.07691032297813816
+  ],
+  [
+   -6.5,
+   -0.07908647205294983
+  ],
+  [
+   -6.0,
+   -0.08350296756559733
+  ],
+  [
+   -5.5,
+   -0.08582167731968665
+  ],
+  [
+   -5.0,
+   -0.08553026374102046
+  ],
+  [
+   -4.5,
+   -0.08245436341851875
+  ],
+  [
+   -4.0,
+   -0.07637676544495395
+  ],
+  [
+   -3.5,
+   -0.06776812805508277
+  ],
+  [
+   -3.0,
+   -0.05790848742564028
+  ],
+  [
+   -2.5,
+   -0.0484584535814814
+  ],
+  [
+   -2.0,
+   -0.040626966131212076
+  ],
+  [
+   -1.5,
+   -0.03447517934347054
+  ],
+  [
+   -1.0,
+   -0.028009716303746678
+  ],
+  [
+   -0.5,
+   -0.017089552857518866
+  ],
+  [
+   0.0,
+   0.0
+  ],
+  [
+   0.5,
+   0.017089552857518866
+  ],
+  [
+   1.0,
+   0.028009716303746678
+  ],
+  [
+   1.5,
+   0.03447517934347054
+  ],
+  [
+   2.0,
+   0.040626966131212076
+  ],
+  [
+   2.5,
+   0.0484584535814814
+  ],
+  [
+   3.0,
+   0.05790848742564028
+  ],
+  [
+   3.5,
+   0.06776812805508277
+  ],
+  [
+   4.0,
+   0.07637676544495395
+  ],
+  [
+   4.5,
+   0.08245436341851875
+  ],
+  [
+   5.0,
+   0.08553026374102046
+  ],
+  [
+   5.5,
+   0.08582167731968665
+  ],
+  [
+   6.0,
+   0.08350296756559733
+  ],
+  [
+   6.5,
+   0.07908647205294983
+  ],
+  [
+   6.693011820030751,
+   0.07691032297813816
+  ],
+  [
+   7.0,
+   0.07308297497606606
+  ],
+  [
+   7.5,
+   0.0659884962514137
+  ],
+  [
+   8.0,
+   0.0585158185959592
+  ],
+  [
+   8.5,
+   0.05103607726055891
+  ],
+  [
+   9.0,
+   0.04375354995427722
+  ],
+  [
+   9.5,
+   0.0371677583501985
+  ],
+  [
+   10.0,
+   0.03139221277182087
+  ],
+  [
+   10.5,
+   0.02636578909198306
+  ],
+  [
+   11.0,
+   0.022090023172769608
+  ],
+  [
+   11.5,
+   0.018497879500333672
+  ],
+  [
+   12.0,
+   0.015464332542130838
+  ],
+  [
+   12.5,
+   0.012958754170540487
+  ],
+  [
+   13.0,
+   0.01085313839497062
+  ],
+  [
+   13.5,
+   0.009131328800656452
+  ],
+  [
+   14.0,
+   0.007707062550099074
+  ],
+  [
+   14.5,
+   0.006581683162661486
+  ],
+  [
+   15.0,
+   0.0056747483457751085
+  ],
+  [
+   15.20433619923482,
+   0.005349073298569184
+  ],
+  [
+   15.5,
+   0.00490298438773393
+  ],
+  [
+   16.0,
+   0.004256781875617033
+  ],
+  [
+   16.5,
+   0.003691377964514685
+  ],
+  [
+   17.0,
+   0.0031924227908829757
+  ],
+  [
+   17.5,
+   0.00277696391723272
+  ],
+  [
+   18.0,
+   0.002425512027751691
+  ],
+  [
+   18.5,
+   0.002112359091945952
+  ],
+  [
+   19.0,
+   0.0018337162734516892
+  ],
+  [
+   19.5,
+   0.0015945311101725505
+  ],
+  [
+   20.0,
+   0.0013808724001244293
+  ],
+  [
+   20.5,
+   0.0011881208301929283
+  ],
+  [
+   21.0,
+   0.0010185068871685545
+  ],
+  [
+   21.5,
+   0.0008671468617916728
+  ],
+  [
+   22.0,
+   0.0007278845645059323
+  ],
+  [
+   22.5,
+   0.0005906097193313625
+  ],
+  [
+   23.0,
+   0.00045747288715895524
+  ],
+  [
+   23.5,
+   0.0003176739313964982
+  ],
+  [
+   24.0,
+   0.0001704770353064631
+  ],
+  [
+   24.5,
+   3.851763946894401e-05
+  ],
+  [
+   25.0,
+   0.0
+  ]
+ ],
+ "endpoint_measurements": {
+  "0": "-5182512377359663/10000000000000000000",
+  "25": "-1371781496237851/625000000000000000000"
+ },
+ "p3_fast_signed_degrees_per_three_frames": -31.586338096527996,
+ "p3_apparent_cycles_per_second": -1.4623304674318516,
+ "correct_signs": 12,
+ "measured_conditions": 12
+}

@@ -1,0 +1,31 @@
+\subsection{From a tuning curve to a certified bound}\label{sec:tuning-certificate}
+
+Write \(T(f)\) for the signed response to an unmodulated carrier at temporal frequency \(f\) and contrast gain \(\mu\), holding the spatial frequency and the readout fixed. For the second-order detector of Eq.~\eqref{thy:score}, \(T(f)\) is proportional to \(\sum_\ell w_\ell \sin(2\pi f\ell/F)\), where \(F\) is the display rate in frames/s. It is odd and \(F\)-periodic. Assume \(T(\nu)>0\) at the carrier. Grouping the two conjugate modulation sidebands gives the normalized kernel
+\[
+ H_\nu(\theta)=\frac{T(\nu+\theta)+T(\nu-\theta)}{2T(\nu)} .
+\]
+The discrete spectral powers of the mean-subtracted real gain weigh this kernel as in Eq.~\eqref{thy:transfer}. Their sum is bounded by
+\(V_\ast=(g_{\max}-\mu)(\mu-b)/\mu^2\).
+Consequently \(1+V_\ast\min(0,\inf_\theta H_\nu(\theta))\) is an all-period lower bound. Extending \(T\) periodically accounts for display aliasing. The same bound applies to a convex mixture of normalized kernels, giving a lower bound for the maximum of the corresponding scores.
+
+\paragraph{Finding, then verifying, a stronger certificate.}
+The range and mean constrain the autocorrelations beyond their total spectral power. Write these linear inequalities as \(L_h(M)\le B_h\). With a fixed scene weight \(\lambda\), take a dictionary of the variance bound, negative lag-product bounds, signed triangle inequalities and the six-frame inequality derived above. On a grid \(\theta_k\), solve the linear program
+\[
+ \min_{\eta\ge0}\sum_h\eta_h B_h,\qquad
+ H_{\rm mix}(\theta_k)+\sum_h \eta_h L_h(T_0(x_k),\ldots,T_m(x_k))\ge0,\quad
+ x_k=\cos(2\pi\theta_k/F).
+\]
+Here \(T_j\) inside \(L_h\) is a Chebyshev polynomial. We use the original scene weight, 479 candidate inequalities up to lag 18, and 2049 grid points covering the positive half-band. The solution selects 13 nonzero multipliers. Retaining their rounded rational values, we use Bernstein coefficient ratios on frequency subintervals to bound the residual at every frequency. If the residual bound is \(h<0\), we deduct \(|h|V_\ast\); a failed proposal can therefore give a valid but weak lower bound. This independent reconstruction uses the same certificate method as Table~\ref{thy:mult}; alternative dual optima and rounding can give different vectors.
+
+\begin{center}\small
+\begin{tabular}{@{}llr@{}}\toprule
+Reference two-speed objective at \(\rho=0.86\) & Direction & Bound\\\midrule
+Energy-only mixture, certified on all frequencies & lower & \(-0.23139\)\\
+Moment-constrained mixture, independently fitted & lower & \(+0.02335\)\\
+Best attained maximum in the deposited search & upper & \(+0.02443\)\\\bottomrule
+\end{tabular}
+\end{center}
+The energy row uses a finite menu of convex mixture weights. The lower and upper entries are rounded outward. The gap between the moment bound and the finite gain is less than \(0.0011\) before rounding. For scene \(A\) alone, the energy-only bound at this retention is about \(-0.6423\). Over the stable retention range this relaxation changes sign twice: it is positive between approximately \(0.07315\) and \(0.78340\). These two zeros follow by minimizing the quadratic numerator of \(H+1/V_\ast\) over modulation-frequency cosine and testing the vertex and endpoints. The 4400- and 136-frame gains change sign near \(0.85876\) and \(0.85993\), respectively. A zero of a particular waveform or of a relaxation cannot by itself establish the first retention permitting reversal.
+
+\paragraph{Measured tuning as input.}
+For a tabulated positive-half-band curve, \texttt{certify.py --tuning} defines a second-order surrogate by piecewise-linear interpolation, odd reflection, and periodic extension. Oddness forces zero at DC and Nyquist; the release preserves empirical endpoint values separately. Between consecutive shifted knots of \(T(\nu+\theta)\) and \(T(\nu-\theta)\), the kernel is affine. Evaluating all knots and endpoints using the deposited decimal values as rational numbers therefore certifies its global minimum. For the independently measured 53-frequency curve of checkpoint 000 (50-Hz display, 10-ms integration), the all-period lower bound on the slow carrier is \(S_A\ge0.33716\). The minimizing modulation frequency is approximately 12.193~Hz. The corresponding bound for the fast carrier is approximately \(-9.598\), which leaves its sign open. The bound describes the specified second-order surrogate. Frequency interpolation, finite-duration measurement and the neural network's higher-order responses limit what it can establish about the actual FlyVis readout.

@@ -1,0 +1,49 @@
+% Compile from paper/ with pdflatex, three times.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\providecommand{\DoNotLoadEpstopdf}{} % All figures are native TikZ.
+\usepackage{lmodern,microtype}
+\usepackage[letterpaper,margin=1in]{geometry}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,graphicx,tikz}
+\usepackage[colorlinks=true]{hyperref}
+\definecolor{paperteal}{HTML}{155660}
+\hypersetup{linkcolor=paperteal,citecolor=paperteal,urlcolor=paperteal,pdfauthor={Vasilii Korolkov},pdftitle={Can Contrast Modulation Reverse the Estimated Direction of Rightward Motion at Two Speeds? Correlation Detectors and the FlyVis Optic Flow Model}}
+\newtheorem{theorem}{Theorem}
+\setlength{\emergencystretch}{1.4em}\raggedbottom
+\title{\bfseries Can Contrast Modulation Reverse the Estimated\\Direction of Rightward Motion at Two Speeds?\\[3pt]\large Correlation Detectors and the FlyVis Optic Flow Model}
+\author{Vasilii Korolkov\\[1pt]\small CEO at Binat, Inc.\\
+\small\href{https://www.binat.us}{www.binat.us}\enspace $\cdot$\enspace\href{mailto:vk@binat.us}{vk@binat.us}\\
+\small ORCID: \href{https://orcid.org/0009-0003-3605-0392}{0009-0003-3605-0392}}
+\date{December 16, 2026}
+\input{summary-values}
+\input{phase-values}
+\setlength{\belowcaptionskip}{4pt}
+\begin{document}
+\maketitle
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+
+\section{Introduction}
+A striped pattern translates to the right. Its bright and dark stripes keep their order, but the contrast changes from one video frame to the next. A direction estimator that gives greater weight to high-contrast frame pairs can report motion to the left. Which waveforms produce that error depends on the speed. We ask a stronger question: if a separate waveform can reverse the estimate at each of two speeds, must there be one waveform that works at both?
+
+Let \(S_s(g)\) be the signed response to grating \(s\) under a periodic contrast gain \(g\), normalized so that constant contrast gives \(S_s=1\). A reversal means \(S_s<0\). An experimenter who can choose the gain after seeing the speed needs one witness for each grating. A common reversal requires a single gain with \(\max\{S_A(g),S_B(g)\}<0\). In both experiments the gain stays positive, is bounded above, and has the same temporal mean. This fixes the physical motion and excludes a contrast-polarity exchange. It still leaves infinitely many admissible gains and periods.
+
+A three-frame pulse train illustrates the distinction between drift and image evidence. On the faster grating, the phase advances by almost a full cycle between successive high-contrast frames. Its displacement modulo one wavelength is \(3\arccos(-1/3)-2\pi\simeq-31.6^\circ\). At 50 frames per second the pulse train places a component at about \(-1.46\)~Hz alongside the forward carrier. An adjacent-frame phase estimate follows the carrier; a detector integrating frame pairs over several delays can favor the backward component. This distinction matters for motion estimation under changing illumination, including the interpretation of direction-selective features in a network trained on optic flow.
+
+We give exact individual witnesses and a sharp common lower bound for a two-delay detector (Theorem~\ref{thy:delay-bound}). We then show that the separation persists across an interval of first-order filter retentions (Proposition~\ref{prop:separation-band}) and give a shared reversal at a longer retention (Theorem~\ref{thy:lowpass-bound}). Finally, we apply the stimuli and matched controls to the horizontal T4/T5 population of one released FlyVis network. This experiment tests both direction and amplitude: a model can get the sign right on every grating while predicting the effect of changing contrast poorly.
+
+\input{related}
+\input{theory}
+\input{pilot-results}
+\input{discussion}
+
+\section*{Code, data, and provenance}
+The source distribution contains the synthetic retinal movies, trained-checkpoint identifier and digest, cell-type responses, analytic witnesses and executable verifiers. The analytic companion (\texttt{benchmark/}) checks exact inequalities over the permitted gains. The model companion (\texttt{pilot/}) reconstructs the scores from the stored responses, and independently estimates drift from the saved retinal pixels. Both directories are in the ancillary files. The paper uses newly generated stimuli and publicly released parameters. The signed T4/T5 readout is an internal motion signal from one checkpoint. The experiment measures neither behavior nor the accuracy of a dense flow field.
+
+An independent run through the official FlyVis simulator reproduced the archived tuning, contrast and gray-gap observations for checkpoint 000 at wavelength 12 across the 20-, 10- and 5-ms updates. The release includes the two-phase mirror measurements, their comparison tolerances and a script that rebuilds the comparison without weights. The separate ensemble protocol is archived with the code. Its other 49 networks have not been measured in this study.
+
+\input{references}
+\end{document}

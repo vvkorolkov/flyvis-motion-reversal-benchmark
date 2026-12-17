@@ -1,0 +1,42 @@
+{
+  "model": "000",
+  "spec": [
+    20,
+    "tuning",
+    7.0,
+    0.34375,
+    272
+  ],
+  "archive_sha256": "6d89ef50dc43b47dec3ec6f3f5b6acf48c0242c54eec7881ff53b9e38a7e2771",
+  "checkpoint_sha256": "d0e42857e738d0315897c2d50fde9eb3fb1a3fb1f071d55dfc13d53d72bccc3f",
+  "stimulus_sha256": "d4cd6d20a3405129d0735f2f73fdc20b83c28219c4d00f196ace54cc712a6ae8",
+  "lane_function_sha256": "c9e1f9d0f95b4ea83e355ab31cdb532e46b521b7c2a9466b06768f0d67dd24db",
+  "configurations": [
+    {
+      "threads": 2,
+      "lane_batch_size": 4,
+      "chunk_frames": 8,
+      "max_cell_error_vs_archive": 0.0,
+      "max_opponent_pair_error_vs_archive": 0.0
+    },
+    {
+      "threads": 1,
+      "lane_batch_size": 1,
+      "chunk_frames": 4,
+      "max_cell_error_vs_archive": 5.551115123125783e-17,
+      "max_opponent_pair_error_vs_archive": 5.551115123125783e-17
+    }
+  ],
+  "max_native_mean_difference": {
+    "opponent": 5.551115123125783e-17,
+    "T4b": 2.7755575615628914e-17,
+    "T5b": 2.7755575615628914e-17,
+    "T4a": 5.551115123125783e-17,
+    "T5a": 4.163336342344337e-17,
+    "rectified_opponent": 1.6653345369377348e-16,
+    "flow_x": 4.978740886230071e-07
+  },
+  "activity_tolerance": 2e-05,
+  "phase_tolerance": 2e-05,
+  "passed": true
+}

@@ -1,0 +1,12 @@
+\paragraph{Separating mean luminance from uniform flicker.}
+Multiplying the whole frame by its gain changes both the spatial mean and the contrast. We independently varied the mean level $u$ and the zero-mean uniform term $q(g_n-\mu)/2$, with $q=0$ or $1$. The grating amplitude was $0.185g_n$ in every condition, allowing both mean levels and both flicker settings to remain within the display range. We used the P3 schedule and a duration-matched constant at both carriers. The spatial means are specified over one complete spatial cycle. Table~\ref{tab:uniform-factorial} gives the within-level flicker difference and the steady-level difference at fixed grating contrast.
+\begin{table}[tbp]\centering\small
+\caption{Mean-luminance and uniform-flicker effects at half the original grating amplitude, in raw phase-averaged $D$ units. The two middle columns give $D(q=1)-D(q=0)$ for each mean level. The last column gives $D(\mu/2)-D(1/2)$ at $q=0$.}\label{tab:uniform-factorial}
+\begin{tabular}{@{}rrrrr@{}}\toprule
+Step (ms) & Carrier (Hz) & Flicker at $u=\mu/2$ & Flicker at $u=1/2$ & Level effect\\\midrule
+10 & 6.69 & $-0.00531$ & $-0.00849$ & $-0.01035$\\
+10 & 15.20 & $+0.00479$ & $+0.00455$ & $-0.00107$\\
+20 & 6.69 & $-0.04283$ & $-0.03925$ & $+0.00219$\\
+20 & 15.20 & $+0.00219$ & $-0.00005$ & $-0.00230$\\
+\bottomrule\end{tabular}\end{table}
+At the configured 20-ms step and the 6.69-Hz carrier, adding uniform flicker about mean $1/2$ changed the mean readout from $+0.06426$ to $+0.02502$ while leaving the moving grating component identical. The observed difference therefore falls outside the parameter-free rule based only on the moving grating's frequency components. Uniform--carrier interactions in a finite spatial window are a possible explanation.

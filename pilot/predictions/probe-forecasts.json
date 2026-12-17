@@ -1,0 +1,2225 @@
+{
+  "version": 3,
+  "development_model": "flow/0000/000",
+  "development_checkpoint_sha256": "d0e42857e738d0315897c2d50fde9eb3fb1a3fb1f071d55dfc13d53d72bccc3f",
+  "input_sha256": {
+    "probe-contrast.json": "c89f6fd714faa9d4a67af395d49164b95193a6f20973e8bb5a13ec14157c934a",
+    "probe-brightness.json": "10e2098c7eee16e7804d44ff992751d29a963b02dd06fd9819dc7f0971171be7"
+  },
+  "independent_model_ids": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038",
+    "039",
+    "040",
+    "041",
+    "042",
+    "043",
+    "044",
+    "045",
+    "046",
+    "047",
+    "048",
+    "049"
+  ],
+  "descriptive_model_ids": [
+    "000",
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038",
+    "039",
+    "040",
+    "041",
+    "042",
+    "043",
+    "044",
+    "045",
+    "046",
+    "047",
+    "048",
+    "049"
+  ],
+  "development_phases_turns": [
+    0.137,
+    0.419
+  ],
+  "prospective_phases_turns": [
+    0.137,
+    0.419,
+    0.631,
+    0.883
+  ],
+  "gains": [
+    0.03125,
+    0.0625,
+    0.125,
+    0.171875,
+    0.34375,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "relative_carriers": [
+    0.5,
+    1.0,
+    1.5
+  ],
+  "primary": {
+    "dt_ms": 20,
+    "wavelength": 12
+  },
+  "paired_interpretation_steps_ms": [
+    20,
+    5
+  ],
+  "sensitivity_steps_ms": [
+    10
+  ],
+  "replication_wavelength": 16,
+  "paired_endpoints": [
+    "subquadratic",
+    "approximately_linear",
+    "gray_gap_80ms"
+  ],
+  "paired_clock_outcomes": {
+    "both": "The same trained weights pass the endpoint at 20 and 5 ms.",
+    "20_only": "The endpoint is specific to the configured 20-ms map among these two updates.",
+    "5_only": "The endpoint occurs with the 5-ms update alone.",
+    "neither": "The endpoint does not reproduce at either tested update.",
+    "unscorable": "One or both steps are unscorable; give the reason and retain the member in the denominator."
+  },
+  "paired_clock_accounting": "Apply the outcome categories to each member at wavelength 12; also tabulate wavelength 16 separately. Missing, weak or unstable at either step is unscorable for pairing. Report the five counts, each step's successes and their intersection, all over the same 49 independent members, with eligible counts and 95% Wilson intervals. A majority for any specific two-clock interpretation requires at least 25 members in that same paired category. Marginal majorities on both steps do not establish a paired majority. Conclusions concern these two discrete implementations with fixed weights.",
+  "endpoint_rule": {
+    "executable": "pilot/c3_endpoint.py",
+    "tests": "pilot/test_c3_endpoint.py",
+    "precedence": "The scoring code in the final pre-acquisition protocol amendment governs a disagreement with the prose.",
+    "epsilon": 1e-06,
+    "boundary_policy": "Compare in peak-normalized response, matched no-gap ratio or exponent units as applicable. Values within the closed epsilon band have boundary status. Inclusive inequalities accept them; strict inequalities reject them. Record each member's distance to its closest applicable threshold. Frequencies, registered schedule coordinates and integer counts are exact design values."
+  },
+  "acquisition_failures": "Acquire with FlyVis 1.2.0 NetworkView/Network.simulate on CPU. Log every attempt and its count. Retry a technical interruption with identical inputs until completion. A deterministic out-of-band, weak-control, invalid-orientation, nonfinite or unstable result is final and unscorable even if a trial mean is finite. Preserve its reason.",
+  "approximate_linearity_endpoint": {
+    "inclusive_exponent_bounds": [
+      0.7,
+      1.3
+    ],
+    "all_three_carriers_required": true,
+    "development_eligible_measured_count": 24,
+    "development_measured_full_range_min": 0.7683486918541965,
+    "development_measured_full_range_max": 1.2089552026195987,
+    "point_forecast_absolute_tolerance": 0.3,
+    "distinction": "Evaluate closeness to 1 and agreement with each unrounded point prediction separately. All three slopes must be in [0.70, 1.30] for approximate linearity; all three must independently lie within +/-0.30 of the corresponding forecast to count as point-accurate. Apply the same control, eligibility and denominator rules to each score."
+  },
+  "registered_gap_frames": [
+    2,
+    4,
+    8
+  ],
+  "primary_gap_frames": 4,
+  "secondary_gap_frames": [
+    2,
+    8
+  ],
+  "secondary_gap_protocol": "Report phase-specific D, D/tuning peak and D divided by matched-phase K=0 for every gap, wavelength, step and background, plus descriptive sign and size counts. All use the original 272-frame no-gap anchor. Scored gap windows are whole four-position cycles covering at least 272 frames. Only K=4 enters the primary endpoint; report every secondary gap even if it gives a stronger reversal.",
+  "no_gap_window_frames": 272,
+  "k4_gap_window_frames": 288,
+  "gap_frames": 4,
+  "on_frames": 2,
+  "adaptation_frames": 136,
+  "display_hz": 50,
+  "gray_pre_s": 1,
+  "calibration_grid_hz": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5,
+    10.0,
+    10.5,
+    11.0,
+    11.5,
+    12.0,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "peak_grid_hz": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5,
+    10.0,
+    10.5,
+    11.0,
+    11.5,
+    12.0
+  ],
+  "peak_rule": "Use only sampled 0 < f <= 12 Hz, including 12 Hz. Orient each setting by the common 2-Hz control sign, requiring every oriented anchor phase divided by the positive in-band peak to exceed the zero band. Select the largest phase-mean oriented constant-gain response, choosing the lowest frequency in an exact tie. Knots above 12 Hz remain available for calibration interpolation.",
+  "contrast_protocol": "Same .37 maximum amplitude and fixed .5 background, eight positive gains, fixed wavelength and frequency. Fit OLS of ln(phase-mean oriented D) against ln(gain). Apply the setting-specific 2-Hz orientation multiplier to every phase before checking positivity and taking the phase mean. Every oriented D must be finite and positive beyond the zero band in tuning-peak units. Window nearest integer frame to the first complete carrier-cycle count covering at least 272 frames.",
+  "contrast_endpoint": "All three slopes strictly below 1.5; each carrier and gain-11/32 control must pass gates. Out-of-band or failed conditions cannot count as positive.",
+  "gap_endpoint": "At all four phases gray ratio < -0.10, dark and light each > -0.10, and each exceeds gray ratio by at least 0.05. A ratio within epsilon of the strict -0.10 boundary is a scored failure for the relevant background. A difference within epsilon of the inclusive +0.05 separation passes that comparison. The denominator is the oriented same-phase no-gap control, the same physical movie for all three colors. Orient the numerator with the same sign. Report each raw signed D, peak-scaled D, phase ratio and sign separately.",
+  "control_rule": "Finite stable calibration and oriented reference (gain 11/32 at each fitted carrier, or no-gap for gap probe) strictly positive and at least 0.10 of the positive tuning peak at all four phases. Scaled contrast carriers above 12 Hz are diagnostic and prevent success on the all-three primary contrast endpoint. Candidate failures remain in accounting. Quarter-step pulses are targeted mechanistic diagnostics with broad spectra.",
+  "nuisance": "Hold background 0.5, spatial phase, central readout, scored window, adaptation and mirror pairing fixed within each contrast series. For gap conditions change only uniform intermediate-frame level; report dark/gray/light and no-gap regardless of outcome. Raw membrane T4b/T5b minus T4a/T5a opponent is primary; subtypes and secondary readouts descriptive.",
+  "forecast_scope": "Same point forecast for each independent member at a matched relative carrier; the gap ratio multiplies that member's measured no-gap control at the same phase. Reference raw values are descriptive for 000 only. Compare errors, signs and effects on each held-out member separately.",
+  "majority_criterion": "For each endpoint separately more than half of all 49 independent identifiers at primary step/wavelength. Report overlap separately, per-eligible fractions, and the full n/50 including development as descriptive. Report successes S, scored failures and unavailable U with reasons. The possible success range is [S,S+U]. A majority requires S >= 25. Non-reproduction in a majority requires S+U <= 24. Otherwise majority status is unresolved.",
+  "majority_threshold": 25,
+  "wilson_rule": "Two-sided 95% Wilson score intervals. Use the lower limit at S and the upper limit at S+U, both with denominator 49. The majority criterion requires the lower limit to exceed 0.5; a minority requires the upper limit to fall below 0.5 even if every unavailable member passes. Otherwise the interval result is inconclusive. Finite released ensemble is descriptive; no neuron, phase or trial is an independent network.",
+  "minimum_count_with_wilson_lower_above_half": 32,
+  "maximum_count_with_wilson_upper_below_half": 17,
+  "contrast_forecasts": [
+    {
+      "dt_ms": 20,
+      "wavelength": 12,
+      "relative_frequency": 0.5,
+      "reference_peak_hz": 7.0,
+      "reference_carrier_hz": 3.5,
+      "reference_peak_raw": 0.17100483595974017,
+      "reference_slope_source_hz": [
+        2.0,
+        5.5
+      ],
+      "predicted_full_range_exponent": 0.9433480166720871,
+      "point_accuracy_lower": 0.6433480166720871,
+      "point_accuracy_upper": 1.2433480166720872
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 12,
+      "relative_frequency": 1.0,
+      "reference_peak_hz": 7.0,
+      "reference_carrier_hz": 7.0,
+      "reference_peak_raw": 0.17100483595974017,
+      "reference_slope_source_hz": [
+        6.693011820030751,
+        12.0
+      ],
+      "predicted_full_range_exponent": 0.790148753186925,
+      "point_accuracy_lower": 0.490148753186925,
+      "point_accuracy_upper": 1.090148753186925
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 12,
+      "relative_frequency": 1.5,
+      "reference_peak_hz": 7.0,
+      "reference_carrier_hz": 10.5,
+      "reference_peak_raw": 0.17100483595974017,
+      "reference_slope_source_hz": [
+        6.693011820030751,
+        12.0
+      ],
+      "predicted_full_range_exponent": 0.9357045234397776,
+      "point_accuracy_lower": 0.6357045234397776,
+      "point_accuracy_upper": 1.2357045234397777
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 16,
+      "relative_frequency": 0.5,
+      "reference_peak_hz": 7.0,
+      "reference_carrier_hz": 3.5,
+      "reference_peak_raw": 0.15236983871122833,
+      "reference_slope_source_hz": [
+        2.0,
+        5.5
+      ],
+      "predicted_full_range_exponent": 0.946847277719295,
+      "point_accuracy_lower": 0.6468472777192951,
+      "point_accuracy_upper": 1.246847277719295
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 16,
+      "relative_frequency": 1.0,
+      "reference_peak_hz": 7.0,
+      "reference_carrier_hz": 7.0,
+      "reference_peak_raw": 0.15236983871122833,
+      "reference_slope_source_hz": [
+        6.693011820030751,
+        12.0
+      ],
+      "predicted_full_range_exponent": 0.779427651167398,
+      "point_accuracy_lower": 0.479427651167398,
+      "point_accuracy_upper": 1.079427651167398
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 16,
+      "relative_frequency": 1.5,
+      "reference_peak_hz": 7.0,
+      "reference_carrier_hz": 10.5,
+      "reference_peak_raw": 0.15236983871122833,
+      "reference_slope_source_hz": [
+        6.693011820030751,
+        12.0
+      ],
+      "predicted_full_range_exponent": 0.9057398681396908,
+      "point_accuracy_lower": 0.6057398681396908,
+      "point_accuracy_upper": 1.2057398681396907
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 12,
+      "relative_frequency": 0.5,
+      "reference_peak_hz": 5.5,
+      "reference_carrier_hz": 2.75,
+      "reference_peak_raw": 0.08582167731968665,
+      "reference_slope_source_hz": [
+        2.0,
+        5.5
+      ],
+      "predicted_full_range_exponent": 1.023579320784399,
+      "point_accuracy_lower": 0.723579320784399,
+      "point_accuracy_upper": 1.323579320784399
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 12,
+      "relative_frequency": 1.0,
+      "reference_peak_hz": 5.5,
+      "reference_carrier_hz": 5.5,
+      "reference_peak_raw": 0.08582167731968665,
+      "reference_slope_source_hz": [
+        5.5
+      ],
+      "predicted_full_range_exponent": 0.9679531683926996,
+      "point_accuracy_lower": 0.6679531683926996,
+      "point_accuracy_upper": 1.2679531683926997
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 12,
+      "relative_frequency": 1.5,
+      "reference_peak_hz": 5.5,
+      "reference_carrier_hz": 8.25,
+      "reference_peak_raw": 0.08582167731968665,
+      "reference_slope_source_hz": [
+        6.693011820030751,
+        12.0
+      ],
+      "predicted_full_range_exponent": 1.0345706810456223,
+      "point_accuracy_lower": 0.7345706810456223,
+      "point_accuracy_upper": 1.3345706810456224
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 16,
+      "relative_frequency": 0.5,
+      "reference_peak_hz": 5.0,
+      "reference_carrier_hz": 2.5,
+      "reference_peak_raw": 0.08182729722145321,
+      "reference_slope_source_hz": [
+        2.0,
+        5.5
+      ],
+      "predicted_full_range_exponent": 1.0377474531309314,
+      "point_accuracy_lower": 0.7377474531309314,
+      "point_accuracy_upper": 1.3377474531309315
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 16,
+      "relative_frequency": 1.0,
+      "reference_peak_hz": 5.0,
+      "reference_carrier_hz": 5.0,
+      "reference_peak_raw": 0.08182729722145321,
+      "reference_slope_source_hz": [
+        2.0,
+        5.5
+      ],
+      "predicted_full_range_exponent": 0.9730969244168269,
+      "point_accuracy_lower": 0.673096924416827,
+      "point_accuracy_upper": 1.2730969244168269
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 16,
+      "relative_frequency": 1.5,
+      "reference_peak_hz": 5.0,
+      "reference_carrier_hz": 7.5,
+      "reference_peak_raw": 0.08182729722145321,
+      "reference_slope_source_hz": [
+        6.693011820030751,
+        12.0
+      ],
+      "predicted_full_range_exponent": 0.99672566398953,
+      "point_accuracy_lower": 0.6967256639895301,
+      "point_accuracy_upper": 1.29672566398953
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 12,
+      "relative_frequency": 0.5,
+      "reference_peak_hz": 4.5,
+      "reference_carrier_hz": 2.25,
+      "reference_peak_raw": 0.0668969543444826,
+      "reference_slope_source_hz": [
+        2.0,
+        5.5
+      ],
+      "predicted_full_range_exponent": 1.039360961820531,
+      "point_accuracy_lower": 0.739360961820531,
+      "point_accuracy_upper": 1.339360961820531
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 12,
+      "relative_frequency": 1.0,
+      "reference_peak_hz": 4.5,
+      "reference_carrier_hz": 4.5,
+      "reference_peak_raw": 0.0668969543444826,
+      "reference_slope_source_hz": [
+        2.0,
+        5.5
+      ],
+      "predicted_full_range_exponent": 1.023330132317049,
+      "point_accuracy_lower": 0.7233301323170489,
+      "point_accuracy_upper": 1.323330132317049
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 12,
+      "relative_frequency": 1.5,
+      "reference_peak_hz": 4.5,
+      "reference_carrier_hz": 6.75,
+      "reference_peak_raw": 0.0668969543444826,
+      "reference_slope_source_hz": [
+        6.693011820030751,
+        12.0
+      ],
+      "predicted_full_range_exponent": 1.0439908352506009,
+      "point_accuracy_lower": 0.7439908352506008,
+      "point_accuracy_upper": 1.343990835250601
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 16,
+      "relative_frequency": 0.5,
+      "reference_peak_hz": 4.5,
+      "reference_carrier_hz": 2.25,
+      "reference_peak_raw": 0.06393760426186312,
+      "reference_slope_source_hz": [
+        2.0,
+        5.5
+      ],
+      "predicted_full_range_exponent": 1.0507851190092472,
+      "point_accuracy_lower": 0.7507851190092472,
+      "point_accuracy_upper": 1.3507851190092472
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 16,
+      "relative_frequency": 1.0,
+      "reference_peak_hz": 4.5,
+      "reference_carrier_hz": 4.5,
+      "reference_peak_raw": 0.06393760426186312,
+      "reference_slope_source_hz": [
+        2.0,
+        5.5
+      ],
+      "predicted_full_range_exponent": 1.0256774089185683,
+      "point_accuracy_lower": 0.7256774089185682,
+      "point_accuracy_upper": 1.3256774089185683
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 16,
+      "relative_frequency": 1.5,
+      "reference_peak_hz": 4.5,
+      "reference_carrier_hz": 6.75,
+      "reference_peak_raw": 0.06393760426186312,
+      "reference_slope_source_hz": [
+        6.693011820030751,
+        12.0
+      ],
+      "predicted_full_range_exponent": 1.0413780393052352,
+      "point_accuracy_lower": 0.7413780393052352,
+      "point_accuracy_upper": 1.3413780393052352
+    }
+  ],
+  "gap_forecasts": [
+    {
+      "dt_ms": 20,
+      "wavelength": 12,
+      "level": "dark",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.17100483595974017,
+      "reference_no_gap_D": 0.25540255401307044,
+      "reference_gap_D": 0.002560896624559321,
+      "reference_gap_D_phase": [
+        0.002116907592126689,
+        0.0030048856569919527
+      ],
+      "reference_no_gap_D_phase": [
+        0.2557549308882752,
+        0.2550501771378656
+      ],
+      "reference_fraction_peak": 0.014975580136004078,
+      "reference_phase_ratios": [
+        0.008277093953865725,
+        0.011781547030126871
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.0100293204919963,
+        0.0100293204919963,
+        0.0100293204919963,
+        0.0100293204919963
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 12,
+      "level": "gray",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.17100483595974017,
+      "reference_no_gap_D": 0.25540255401307044,
+      "reference_gap_D": -0.051178271702436925,
+      "reference_gap_D_phase": [
+        -0.051163778287017896,
+        -0.051192765117855955
+      ],
+      "reference_no_gap_D_phase": [
+        0.2557549308882752,
+        0.2550501771378656
+      ],
+      "reference_fraction_peak": -0.2992796748419786,
+      "reference_phase_ratios": [
+        -0.20005001705858974,
+        -0.20071644604341546
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.2003832315510026,
+        -0.2003832315510026,
+        -0.2003832315510026,
+        -0.2003832315510026
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 12,
+      "level": "light",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.17100483595974017,
+      "reference_no_gap_D": 0.25540255401307044,
+      "reference_gap_D": -0.003733809062824174,
+      "reference_gap_D_phase": [
+        -0.004132805771351902,
+        -0.003334812354296446
+      ],
+      "reference_no_gap_D_phase": [
+        0.2557549308882752,
+        0.2550501771378656
+      ],
+      "reference_fraction_peak": -0.021834523227771338,
+      "reference_phase_ratios": [
+        -0.01615924180620115,
+        -0.013075122674758372
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.01461718224047976,
+        -0.01461718224047976,
+        -0.01461718224047976,
+        -0.01461718224047976
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 12,
+      "level": "dark",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.17100483595974017,
+      "reference_no_gap_D": 0.25540255401307044,
+      "reference_gap_D": 0.0015940734204680958,
+      "reference_gap_D_phase": [
+        0.0016191357054695862,
+        0.0015690111354666053
+      ],
+      "reference_no_gap_D_phase": [
+        0.2557549308882752,
+        0.2550501771378656
+      ],
+      "reference_fraction_peak": 0.009321803161422814,
+      "reference_phase_ratios": [
+        0.0063308093409815604,
+        0.006151774341322991
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.006241291841152276,
+        0.006241291841152276,
+        0.006241291841152276,
+        0.006241291841152276
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 12,
+      "level": "gray",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.17100483595974017,
+      "reference_no_gap_D": 0.25540255401307044,
+      "reference_gap_D": -0.05952228407689593,
+      "reference_gap_D_phase": [
+        -0.05831686144382628,
+        -0.06072770670996558
+      ],
+      "reference_no_gap_D_phase": [
+        0.2557549308882752,
+        0.2550501771378656
+      ],
+      "reference_fraction_peak": -0.34807368892719104,
+      "reference_phase_ratios": [
+        -0.22801852242411544,
+        -0.23810101757796326
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.23305977000103933,
+        -0.23305977000103933,
+        -0.23305977000103933,
+        -0.23305977000103933
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 12,
+      "level": "light",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.17100483595974017,
+      "reference_no_gap_D": 0.25540255401307044,
+      "reference_gap_D": 0.0014576075393253896,
+      "reference_gap_D_phase": [
+        0.0014691404390355725,
+        0.0014460746396152066
+      ],
+      "reference_no_gap_D_phase": [
+        0.2557549308882752,
+        0.2550501771378656
+      ],
+      "reference_fraction_peak": 0.008523779641346256,
+      "reference_phase_ratios": [
+        0.0057443288930267246,
+        0.005669765282435154
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.005707047087730939,
+        0.005707047087730939,
+        0.005707047087730939,
+        0.005707047087730939
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 12,
+      "level": "dark",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.17100483595974017,
+      "reference_no_gap_D": 0.25540255401307044,
+      "reference_gap_D": -0.0004915403280067836,
+      "reference_gap_D_phase": [
+        -0.0004746367447036673,
+        -0.0005084439113098999
+      ],
+      "reference_no_gap_D_phase": [
+        0.2557549308882752,
+        0.2550501771378656
+      ],
+      "reference_fraction_peak": -0.0028744235521064878,
+      "reference_phase_ratios": [
+        -0.0018558263688413855,
+        -0.001993505423189979
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.0019246658960156823,
+        -0.0019246658960156823,
+        -0.0019246658960156823,
+        -0.0019246658960156823
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 12,
+      "level": "gray",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.17100483595974017,
+      "reference_no_gap_D": 0.25540255401307044,
+      "reference_gap_D": 0.004220786745671443,
+      "reference_gap_D_phase": [
+        0.0040896634740160455,
+        0.00435191001732684
+      ],
+      "reference_no_gap_D_phase": [
+        0.2557549308882752,
+        0.2550501771378656
+      ],
+      "reference_fraction_peak": 0.02468226539900396,
+      "reference_phase_ratios": [
+        0.015990555723840907,
+        0.017062956262815867
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.01652675599332839,
+        0.01652675599332839,
+        0.01652675599332839,
+        0.01652675599332839
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 12,
+      "level": "light",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.17100483595974017,
+      "reference_no_gap_D": 0.25540255401307044,
+      "reference_gap_D": -0.0006583723430854463,
+      "reference_gap_D_phase": [
+        -0.0006543272524140858,
+        -0.0006624174337568067
+      ],
+      "reference_no_gap_D_phase": [
+        0.2557549308882752,
+        0.2550501771378656
+      ],
+      "reference_fraction_peak": -0.0038500217809071054,
+      "reference_phase_ratios": [
+        -0.0025584150035407303,
+        -0.0025972043665695695
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.00257780968505515,
+        -0.00257780968505515,
+        -0.00257780968505515,
+        -0.00257780968505515
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 16,
+      "level": "dark",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.15236983871122833,
+      "reference_no_gap_D": 0.22890643003764874,
+      "reference_gap_D": 0.003858764814367529,
+      "reference_gap_D_phase": [
+        0.004184850940980735,
+        0.003532678687754323
+      ],
+      "reference_no_gap_D_phase": [
+        0.22851801950272438,
+        0.2292948405725731
+      ],
+      "reference_fraction_peak": 0.02532499113345305,
+      "reference_phase_ratios": [
+        0.018313001968454583,
+        0.015406708144556835
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.01685985505650571,
+        0.01685985505650571,
+        0.01685985505650571,
+        0.01685985505650571
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 16,
+      "level": "gray",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.15236983871122833,
+      "reference_no_gap_D": 0.22890643003764874,
+      "reference_gap_D": -0.05729407954769319,
+      "reference_gap_D_phase": [
+        -0.05695545666265603,
+        -0.057632702432730346
+      ],
+      "reference_no_gap_D_phase": [
+        0.22851801950272438,
+        0.2292948405725731
+      ],
+      "reference_fraction_peak": -0.37601982145742807,
+      "reference_phase_ratios": [
+        -0.24923836109990885,
+        -0.25134757628569177
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.2502929686928003,
+        -0.2502929686928003,
+        -0.2502929686928003,
+        -0.2502929686928003
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 16,
+      "level": "light",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.15236983871122833,
+      "reference_no_gap_D": 0.22890643003764874,
+      "reference_gap_D": -0.002446799589105309,
+      "reference_gap_D_phase": [
+        -0.002637112483224735,
+        -0.0022564866949858833
+      ],
+      "reference_no_gap_D_phase": [
+        0.22851801950272438,
+        0.2292948405725731
+      ],
+      "reference_fraction_peak": -0.016058293490370423,
+      "reference_phase_ratios": [
+        -0.011540063619330009,
+        -0.009840983291866494
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.01069052345559825,
+        -0.01069052345559825,
+        -0.01069052345559825,
+        -0.01069052345559825
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 16,
+      "level": "dark",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.15236983871122833,
+      "reference_no_gap_D": 0.22890643003764874,
+      "reference_gap_D": 0.0016132722588129908,
+      "reference_gap_D_phase": [
+        0.0014656581139812913,
+        0.0017608864036446903
+      ],
+      "reference_no_gap_D_phase": [
+        0.22851801950272438,
+        0.2292948405725731
+      ],
+      "reference_fraction_peak": 0.01058787140853032,
+      "reference_phase_ratios": [
+        0.00641375291616256,
+        0.007679572725001459
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.007046662820582009,
+        0.007046662820582009,
+        0.007046662820582009,
+        0.007046662820582009
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 16,
+      "level": "gray",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.15236983871122833,
+      "reference_no_gap_D": 0.22890643003764874,
+      "reference_gap_D": -0.05497863796002396,
+      "reference_gap_D_phase": [
+        -0.05537166157713121,
+        -0.05458561434291671
+      ],
+      "reference_no_gap_D_phase": [
+        0.22851801950272438,
+        0.2292948405725731
+      ],
+      "reference_fraction_peak": -0.3608236277273982,
+      "reference_phase_ratios": [
+        -0.24230763813560477,
+        -0.23805862446189696
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.24018313129875085,
+        -0.24018313129875085,
+        -0.24018313129875085,
+        -0.24018313129875085
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 16,
+      "level": "light",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.15236983871122833,
+      "reference_no_gap_D": 0.22890643003764874,
+      "reference_gap_D": 0.001128975240539544,
+      "reference_gap_D_phase": [
+        0.0012534041129078494,
+        0.0010045463681712385
+      ],
+      "reference_no_gap_D_phase": [
+        0.22851801950272438,
+        0.2292948405725731
+      ],
+      "reference_fraction_peak": 0.00740944041214863,
+      "reference_phase_ratios": [
+        0.005484924627105419,
+        0.004381024735065044
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.004932974681085231,
+        0.004932974681085231,
+        0.004932974681085231,
+        0.004932974681085231
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 16,
+      "level": "dark",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.15236983871122833,
+      "reference_no_gap_D": 0.22890643003764874,
+      "reference_gap_D": -0.0006062828870069259,
+      "reference_gap_D_phase": [
+        -0.0006568885281272446,
+        -0.0005556772458866072
+      ],
+      "reference_no_gap_D_phase": [
+        0.22851801950272438,
+        0.2292948405725731
+      ],
+      "reference_fraction_peak": -0.003979021649789593,
+      "reference_phase_ratios": [
+        -0.0028745589934513383,
+        -0.0024234180084428555
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.002648988500947097,
+        -0.002648988500947097,
+        -0.002648988500947097,
+        -0.002648988500947097
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 16,
+      "level": "gray",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.15236983871122833,
+      "reference_no_gap_D": 0.22890643003764874,
+      "reference_gap_D": 0.0006489766115172265,
+      "reference_gap_D_phase": [
+        0.0006849128530575389,
+        0.0006130403699769141
+      ],
+      "reference_no_gap_D_phase": [
+        0.22851801950272438,
+        0.2292948405725731
+      ],
+      "reference_fraction_peak": 0.004259219652697595,
+      "reference_phase_ratios": [
+        0.00299719407050687,
+        0.0026735899004359997
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.002835391985471435,
+        0.002835391985471435,
+        0.002835391985471435,
+        0.002835391985471435
+      ]
+    },
+    {
+      "dt_ms": 20,
+      "wavelength": 16,
+      "level": "light",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.15236983871122833,
+      "reference_no_gap_D": 0.22890643003764874,
+      "reference_gap_D": -0.0007083192806541239,
+      "reference_gap_D_phase": [
+        -0.0006774781196976845,
+        -0.0007391604416105632
+      ],
+      "reference_no_gap_D_phase": [
+        0.22851801950272438,
+        0.2292948405725731
+      ],
+      "reference_fraction_peak": -0.004648684323913555,
+      "reference_phase_ratios": [
+        -0.0029646595098799535,
+        -0.0032236243945341406
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.003094141952207047,
+        -0.003094141952207047,
+        -0.003094141952207047,
+        -0.003094141952207047
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 12,
+      "level": "dark",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.08582167731968665,
+      "reference_no_gap_D": 0.17246569764735314,
+      "reference_gap_D": 0.041427580082467205,
+      "reference_gap_D_phase": [
+        0.041369928591473794,
+        0.041485231573460624
+      ],
+      "reference_no_gap_D_phase": [
+        0.17262676888426273,
+        0.17230462641044358
+      ],
+      "reference_fraction_peak": 0.4827169705405434,
+      "reference_phase_ratios": [
+        0.23964955643241043,
+        0.24076678866787615
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.2402081725501433,
+        0.2402081725501433,
+        0.2402081725501433,
+        0.2402081725501433
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 12,
+      "level": "gray",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.08582167731968665,
+      "reference_no_gap_D": 0.17246569764735314,
+      "reference_gap_D": 0.05264335428434125,
+      "reference_gap_D_phase": [
+        0.05289753477475589,
+        0.0523891737939266
+      ],
+      "reference_no_gap_D_phase": [
+        0.17262676888426273,
+        0.17230462641044358
+      ],
+      "reference_fraction_peak": 0.6134039315992882,
+      "reference_phase_ratios": [
+        0.30642718459395446,
+        0.3040497222003276
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.30523845339714106,
+        0.30523845339714106,
+        0.30523845339714106,
+        0.30523845339714106
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 12,
+      "level": "light",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.08582167731968665,
+      "reference_no_gap_D": 0.17246569764735314,
+      "reference_gap_D": 0.036163525450426864,
+      "reference_gap_D_phase": [
+        0.036191367944839466,
+        0.03613568295601427
+      ],
+      "reference_no_gap_D_phase": [
+        0.17262676888426273,
+        0.17230462641044358
+      ],
+      "reference_fraction_peak": 0.42137984923922367,
+      "reference_phase_ratios": [
+        0.2096509607331172,
+        0.20971974873115795
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.20968535473213756,
+        0.20968535473213756,
+        0.20968535473213756,
+        0.20968535473213756
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 12,
+      "level": "dark",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.08582167731968665,
+      "reference_no_gap_D": 0.17246569764735314,
+      "reference_gap_D": 0.0006481789379096086,
+      "reference_gap_D_phase": [
+        0.0005021734201970246,
+        0.0007941844556221926
+      ],
+      "reference_no_gap_D_phase": [
+        0.17262676888426273,
+        0.17230462641044358
+      ],
+      "reference_fraction_peak": 0.007552624909615029,
+      "reference_phase_ratios": [
+        0.0029090124517924896,
+        0.004609188227658966
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.0037591003397257276,
+        0.0037591003397257276,
+        0.0037591003397257276,
+        0.0037591003397257276
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 12,
+      "level": "gray",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.08582167731968665,
+      "reference_no_gap_D": 0.17246569764735314,
+      "reference_gap_D": -0.018805676509145997,
+      "reference_gap_D_phase": [
+        -0.01869681592708932,
+        -0.018914537091202673
+      ],
+      "reference_no_gap_D_phase": [
+        0.17262676888426273,
+        0.17230462641044358
+      ],
+      "reference_fraction_peak": -0.21912501708740384,
+      "reference_phase_ratios": [
+        -0.10830774420405541,
+        -0.10977382026961198
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.1090407822368337,
+        -0.1090407822368337,
+        -0.1090407822368337,
+        -0.1090407822368337
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 12,
+      "level": "light",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.08582167731968665,
+      "reference_no_gap_D": 0.17246569764735314,
+      "reference_gap_D": -0.0014761447107755682,
+      "reference_gap_D_phase": [
+        -0.0016112894194924999,
+        -0.0013410000020586364
+      ],
+      "reference_no_gap_D_phase": [
+        0.17262676888426273,
+        0.17230462641044358
+      ],
+      "reference_fraction_peak": -0.017200138203742086,
+      "reference_phase_ratios": [
+        -0.00933394878388059,
+        -0.00778272777693308
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.008558338280406835,
+        -0.008558338280406835,
+        -0.008558338280406835,
+        -0.008558338280406835
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 12,
+      "level": "dark",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.08582167731968665,
+      "reference_no_gap_D": 0.17246569764735314,
+      "reference_gap_D": 0.00011731747633477937,
+      "reference_gap_D_phase": [
+        -6.285617876404526e-06,
+        0.00024092057054596328
+      ],
+      "reference_no_gap_D_phase": [
+        0.17262676888426273,
+        0.17230462641044358
+      ],
+      "reference_fraction_peak": 0.0013669911844972516,
+      "reference_phase_ratios": [
+        -3.6411605900002135e-05,
+        0.0013982246186011915
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.0006809065063505947,
+        0.0006809065063505947,
+        0.0006809065063505947,
+        0.0006809065063505947
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 12,
+      "level": "gray",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.08582167731968665,
+      "reference_no_gap_D": 0.17246569764735314,
+      "reference_gap_D": 2.492439951830728e-05,
+      "reference_gap_D_phase": [
+        9.090767811616163e-06,
+        4.0758031224998395e-05
+      ],
+      "reference_no_gap_D_phase": [
+        0.17262676888426273,
+        0.17230462641044358
+      ],
+      "reference_fraction_peak": 0.00029042079223718303,
+      "reference_phase_ratios": [
+        5.2661402807759495e-05,
+        0.00023654635440785823
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.00014460387860780886,
+        0.00014460387860780886,
+        0.00014460387860780886,
+        0.00014460387860780886
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 12,
+      "level": "light",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.08582167731968665,
+      "reference_no_gap_D": 0.17246569764735314,
+      "reference_gap_D": -0.0011575063671833575,
+      "reference_gap_D_phase": [
+        -0.0011844348457608657,
+        -0.0011305778886058493
+      ],
+      "reference_no_gap_D_phase": [
+        0.17262676888426273,
+        0.17230462641044358
+      ],
+      "reference_fraction_peak": -0.013487342631065507,
+      "reference_phase_ratios": [
+        -0.006861246685066368,
+        -0.006561506281977137
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.006711376483521752,
+        -0.006711376483521752,
+        -0.006711376483521752,
+        -0.006711376483521752
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 16,
+      "level": "dark",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.08182729722145321,
+      "reference_no_gap_D": 0.15592847644139135,
+      "reference_gap_D": 0.035419796795930075,
+      "reference_gap_D_phase": [
+        0.035265363367644194,
+        0.035574230224215964
+      ],
+      "reference_no_gap_D_phase": [
+        0.15576841970237987,
+        0.15608853318040283
+      ],
+      "reference_fraction_peak": 0.43286040231869993,
+      "reference_phase_ratios": [
+        0.22639610413345806,
+        0.22791059342648987
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.22715334877997395,
+        0.22715334877997395,
+        0.22715334877997395,
+        0.22715334877997395
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 16,
+      "level": "gray",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.08182729722145321,
+      "reference_no_gap_D": 0.15592847644139135,
+      "reference_gap_D": 0.04536139445307901,
+      "reference_gap_D_phase": [
+        0.04552125956829781,
+        0.04520152933786021
+      ],
+      "reference_no_gap_D_phase": [
+        0.15576841970237987,
+        0.15608853318040283
+      ],
+      "reference_fraction_peak": 0.5543552823248611,
+      "reference_phase_ratios": [
+        0.2922367682439955,
+        0.28958904550417885
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.2909129068740872,
+        0.2909129068740872,
+        0.2909129068740872,
+        0.2909129068740872
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 16,
+      "level": "light",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.08182729722145321,
+      "reference_no_gap_D": 0.15592847644139135,
+      "reference_gap_D": 0.029729709455483214,
+      "reference_gap_D_phase": [
+        0.02983806269784349,
+        0.029621356213122937
+      ],
+      "reference_no_gap_D_phase": [
+        0.15576841970237987,
+        0.15608853318040283
+      ],
+      "reference_fraction_peak": 0.36332263761595657,
+      "reference_phase_ratios": [
+        0.19155399248996566,
+        0.18977278861918312
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.19066339055457437,
+        0.19066339055457437,
+        0.19066339055457437,
+        0.19066339055457437
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 16,
+      "level": "dark",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.08182729722145321,
+      "reference_no_gap_D": 0.15592847644139135,
+      "reference_gap_D": -0.0007269576453836635,
+      "reference_gap_D_phase": [
+        -0.0008053410177429506,
+        -0.0006485742730243764
+      ],
+      "reference_no_gap_D_phase": [
+        0.15576841970237987,
+        0.15608853318040283
+      ],
+      "reference_fraction_peak": -0.008884048111918721,
+      "reference_phase_ratios": [
+        -0.005170117404295952,
+        -0.0041551692479214475
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.0046626433261087,
+        -0.0046626433261087,
+        -0.0046626433261087,
+        -0.0046626433261087
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 16,
+      "level": "gray",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.08182729722145321,
+      "reference_no_gap_D": 0.15592847644139135,
+      "reference_gap_D": -0.022440201066274312,
+      "reference_gap_D_phase": [
+        -0.022438096441166837,
+        -0.02244230569138179
+      ],
+      "reference_no_gap_D_phase": [
+        0.15576841970237987,
+        0.15608853318040283
+      ],
+      "reference_fraction_peak": -0.27423857109129857,
+      "reference_phase_ratios": [
+        -0.14404778891663894,
+        -0.14377933621455455
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.14391356256559673,
+        -0.14391356256559673,
+        -0.14391356256559673,
+        -0.14391356256559673
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 16,
+      "level": "light",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.08182729722145321,
+      "reference_no_gap_D": 0.15592847644139135,
+      "reference_gap_D": -0.001973681785683667,
+      "reference_gap_D_phase": [
+        -0.001963182249002989,
+        -0.001984181322364345
+      ],
+      "reference_no_gap_D_phase": [
+        0.15576841970237987,
+        0.15608853318040283
+      ],
+      "reference_fraction_peak": -0.024120090149650133,
+      "reference_phase_ratios": [
+        -0.012603210925256599,
+        -0.01271189678021436
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.01265755385273548,
+        -0.01265755385273548,
+        -0.01265755385273548,
+        -0.01265755385273548
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 16,
+      "level": "dark",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.08182729722145321,
+      "reference_no_gap_D": 0.15592847644139135,
+      "reference_gap_D": 0.00012558124258897976,
+      "reference_gap_D_phase": [
+        0.0001839769035411401,
+        6.718558163681942e-05
+      ],
+      "reference_no_gap_D_phase": [
+        0.15576841970237987,
+        0.15608853318040283
+      ],
+      "reference_fraction_peak": 0.0015347108709837147,
+      "reference_phase_ratios": [
+        0.0011810924441080996,
+        0.0004304325261303351
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.0008057624851192174,
+        0.0008057624851192174,
+        0.0008057624851192174,
+        0.0008057624851192174
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 16,
+      "level": "gray",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.08182729722145321,
+      "reference_no_gap_D": 0.15592847644139135,
+      "reference_gap_D": -0.000306674092696216,
+      "reference_gap_D_phase": [
+        -0.0003328793367212996,
+        -0.00028046884867113236
+      ],
+      "reference_no_gap_D_phase": [
+        0.15576841970237987,
+        0.15608853318040283
+      ],
+      "reference_fraction_peak": -0.0037478213641378,
+      "reference_phase_ratios": [
+        -0.0021370142764323996,
+        -0.0017968574818175412
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.0019669358791249703,
+        -0.0019669358791249703,
+        -0.0019669358791249703,
+        -0.0019669358791249703
+      ]
+    },
+    {
+      "dt_ms": 10,
+      "wavelength": 16,
+      "level": "light",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.08182729722145321,
+      "reference_no_gap_D": 0.15592847644139135,
+      "reference_gap_D": -0.0013423126082800878,
+      "reference_gap_D_phase": [
+        -0.001349166737886015,
+        -0.0013354584786741605
+      ],
+      "reference_no_gap_D_phase": [
+        0.15576841970237987,
+        0.15608853318040283
+      ],
+      "reference_fraction_peak": -0.016404215388506865,
+      "reference_phase_ratios": [
+        -0.008661362428044213,
+        -0.008555775696416305
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.008608569062230259,
+        -0.008608569062230259,
+        -0.008608569062230259,
+        -0.008608569062230259
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 12,
+      "level": "dark",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.0668969543444826,
+      "reference_no_gap_D": 0.13712532904163013,
+      "reference_gap_D": 0.05308920842274828,
+      "reference_gap_D_phase": [
+        0.05312785878071308,
+        0.05305055806478348
+      ],
+      "reference_no_gap_D_phase": [
+        0.13709414045832305,
+        0.13715651762493722
+      ],
+      "reference_fraction_peak": 0.7935967929028277,
+      "reference_phase_ratios": [
+        0.3875282970016073,
+        0.38678845878730633
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.38715837789445684,
+        0.38715837789445684,
+        0.38715837789445684,
+        0.38715837789445684
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 12,
+      "level": "gray",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.0668969543444826,
+      "reference_no_gap_D": 0.13712532904163013,
+      "reference_gap_D": 0.06266439258717368,
+      "reference_gap_D_phase": [
+        0.06266950943587718,
+        0.06265927573847019
+      ],
+      "reference_no_gap_D_phase": [
+        0.13709414045832305,
+        0.13715651762493722
+      ],
+      "reference_fraction_peak": 0.9367301277198129,
+      "reference_phase_ratios": [
+        0.4571275564831953,
+        0.45684504698359113
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.4569863017333932,
+        0.4569863017333932,
+        0.4569863017333932,
+        0.4569863017333932
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 12,
+      "level": "light",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.0668969543444826,
+      "reference_no_gap_D": 0.13712532904163013,
+      "reference_gap_D": 0.04805312832163241,
+      "reference_gap_D_phase": [
+        0.04796021466908689,
+        0.048146041974177926
+      ],
+      "reference_no_gap_D_phase": [
+        0.13709414045832305,
+        0.13715651762493722
+      ],
+      "reference_fraction_peak": 0.7183156362274008,
+      "reference_phase_ratios": [
+        0.3498341687598743,
+        0.3510299241180517
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.350432046438963,
+        0.350432046438963,
+        0.350432046438963,
+        0.350432046438963
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 12,
+      "level": "dark",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.0668969543444826,
+      "reference_no_gap_D": 0.13712532904163013,
+      "reference_gap_D": 0.0037042964387284036,
+      "reference_gap_D_phase": [
+        0.00366843508446537,
+        0.0037401577929914373
+      ],
+      "reference_no_gap_D_phase": [
+        0.13709414045832305,
+        0.13715651762493722
+      ],
+      "reference_fraction_peak": 0.05537317019924868,
+      "reference_phase_ratios": [
+        0.026758511138414286,
+        0.027269267678690447
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.027013889408552365,
+        0.027013889408552365,
+        0.027013889408552365,
+        0.027013889408552365
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 12,
+      "level": "gray",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.0668969543444826,
+      "reference_no_gap_D": 0.13712532904163013,
+      "reference_gap_D": -0.0007210304643952741,
+      "reference_gap_D_phase": [
+        -0.00078798477812193,
+        -0.0006540761506686182
+      ],
+      "reference_no_gap_D_phase": [
+        0.13709414045832305,
+        0.13715651762493722
+      ],
+      "reference_fraction_peak": -0.010778225577839655,
+      "reference_phase_ratios": [
+        -0.005747764094713292,
+        -0.00476883025316543
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.0052582971739393615,
+        -0.0052582971739393615,
+        -0.0052582971739393615,
+        -0.0052582971739393615
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 12,
+      "level": "light",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.0668969543444826,
+      "reference_no_gap_D": 0.13712532904163013,
+      "reference_gap_D": -0.0005376593221121297,
+      "reference_gap_D_phase": [
+        -0.00048803459099468205,
+        -0.0005872840532295774
+      ],
+      "reference_no_gap_D_phase": [
+        0.13709414045832305,
+        0.13715651762493722
+      ],
+      "reference_fraction_peak": -0.008037127061771442,
+      "reference_phase_ratios": [
+        -0.003559850110027465,
+        -0.004281853049342804
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.0039208515796851345,
+        -0.0039208515796851345,
+        -0.0039208515796851345,
+        -0.0039208515796851345
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 12,
+      "level": "dark",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.0668969543444826,
+      "reference_no_gap_D": 0.13712532904163013,
+      "reference_gap_D": 1.3325907223459346e-05,
+      "reference_gap_D_phase": [
+        6.668657130962097e-06,
+        1.9983157315956596e-05
+      ],
+      "reference_no_gap_D_phase": [
+        0.13709414045832305,
+        0.13715651762493722
+      ],
+      "reference_fraction_peak": 0.00019920050701917216,
+      "reference_phase_ratios": [
+        4.864290412900167e-05,
+        0.0001456960096537428
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        9.716945689137223e-05,
+        9.716945689137223e-05,
+        9.716945689137223e-05,
+        9.716945689137223e-05
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 12,
+      "level": "gray",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.0668969543444826,
+      "reference_no_gap_D": 0.13712532904163013,
+      "reference_gap_D": -0.0026013653239455635,
+      "reference_gap_D_phase": [
+        -0.002658092737978483,
+        -0.002544637909912644
+      ],
+      "reference_no_gap_D_phase": [
+        0.13709414045832305,
+        0.13715651762493722
+      ],
+      "reference_fraction_peak": -0.03888615482477662,
+      "reference_phase_ratios": [
+        -0.019388813621735713,
+        -0.018552803424705708
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.01897080852322071,
+        -0.01897080852322071,
+        -0.01897080852322071,
+        -0.01897080852322071
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 12,
+      "level": "light",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.0668969543444826,
+      "reference_no_gap_D": 0.13712532904163013,
+      "reference_gap_D": -0.0010491834986688878,
+      "reference_gap_D_phase": [
+        -0.001031593247483087,
+        -0.0010667737498546888
+      ],
+      "reference_no_gap_D_phase": [
+        0.13709414045832305,
+        0.13715651762493722
+      ],
+      "reference_fraction_peak": -0.015683576463977247,
+      "reference_phase_ratios": [
+        -0.007524707066504376,
+        -0.0077777838656697745
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.007651245466087075,
+        -0.007651245466087075,
+        -0.007651245466087075,
+        -0.007651245466087075
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 16,
+      "level": "dark",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.06393760426186312,
+      "reference_no_gap_D": 0.12488840709984823,
+      "reference_gap_D": 0.046408974962747276,
+      "reference_gap_D_phase": [
+        0.04643535687458044,
+        0.046382593050914106
+      ],
+      "reference_no_gap_D_phase": [
+        0.12489345325550805,
+        0.12488336094418842
+      ],
+      "reference_fraction_peak": 0.7258478871475147,
+      "reference_phase_ratios": [
+        0.37179976743522825,
+        0.3714073091902366
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.3716035383127324,
+        0.3716035383127324,
+        0.3716035383127324,
+        0.3716035383127324
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 16,
+      "level": "gray",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.06393760426186312,
+      "reference_no_gap_D": 0.12488840709984823,
+      "reference_gap_D": 0.05750101656828038,
+      "reference_gap_D_phase": [
+        0.057570302013867626,
+        0.05743173112269313
+      ],
+      "reference_no_gap_D_phase": [
+        0.12489345325550805,
+        0.12488336094418842
+      ],
+      "reference_fraction_peak": 0.8993301709081712,
+      "reference_phase_ratios": [
+        0.46095532242262394,
+        0.4598829715061875
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.4604191469644057,
+        0.4604191469644057,
+        0.4604191469644057,
+        0.4604191469644057
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 16,
+      "level": "light",
+      "gap_frames": 2,
+      "gap_ms": 40.0,
+      "scored_frames": 272,
+      "role": "secondary",
+      "reference_peak_raw": 0.06393760426186312,
+      "reference_no_gap_D": 0.12488840709984823,
+      "reference_gap_D": 0.0423308807095215,
+      "reference_gap_D_phase": [
+        0.04247161087294124,
+        0.04219015054610175
+      ],
+      "reference_no_gap_D_phase": [
+        0.12489345325550805,
+        0.12488336094418842
+      ],
+      "reference_fraction_peak": 0.6620654808420873,
+      "reference_phase_ratios": [
+        0.3400627476129791,
+        0.33783644375936467
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.3389495956861719,
+        0.3389495956861719,
+        0.3389495956861719,
+        0.3389495956861719
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 16,
+      "level": "dark",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.06393760426186312,
+      "reference_no_gap_D": 0.12488840709984823,
+      "reference_gap_D": 0.0016866968706179108,
+      "reference_gap_D_phase": [
+        0.0017071334894151607,
+        0.0016662602518206608
+      ],
+      "reference_no_gap_D_phase": [
+        0.12489345325550805,
+        0.12488336094418842
+      ],
+      "reference_fraction_peak": 0.02638035769544739,
+      "reference_phase_ratios": [
+        0.013668718775216289,
+        0.013342532097333035
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.013505625436274662,
+        0.013505625436274662,
+        0.013505625436274662,
+        0.013505625436274662
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 16,
+      "level": "gray",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.06393760426186312,
+      "reference_no_gap_D": 0.12488840709984823,
+      "reference_gap_D": -0.004629979430723729,
+      "reference_gap_D_phase": [
+        -0.004596724653715176,
+        -0.0046632342077322815
+      ],
+      "reference_no_gap_D_phase": [
+        0.12489345325550805,
+        0.12488336094418842
+      ],
+      "reference_fraction_peak": -0.07241402745966466,
+      "reference_phase_ratios": [
+        -0.036805168997218446,
+        -0.03734071674941809
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.03707294287331827,
+        -0.03707294287331827,
+        -0.03707294287331827,
+        -0.03707294287331827
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 16,
+      "level": "light",
+      "gap_frames": 4,
+      "gap_ms": 80.0,
+      "scored_frames": 288,
+      "role": "primary",
+      "reference_peak_raw": 0.06393760426186312,
+      "reference_no_gap_D": 0.12488840709984823,
+      "reference_gap_D": -0.0014849020141506717,
+      "reference_gap_D_phase": [
+        -0.0014663605785851068,
+        -0.0015034434497162366
+      ],
+      "reference_no_gap_D_phase": [
+        0.12489345325550805,
+        0.12488336094418842
+      ],
+      "reference_fraction_peak": -0.023224236054718295,
+      "reference_phase_ratios": [
+        -0.011740892259462267,
+        -0.012038781134246859
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.011889836696854563,
+        -0.011889836696854563,
+        -0.011889836696854563,
+        -0.011889836696854563
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 16,
+      "level": "dark",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.06393760426186312,
+      "reference_no_gap_D": 0.12488840709984823,
+      "reference_gap_D": 0.00010000083046698971,
+      "reference_gap_D_phase": [
+        0.00011408426882033446,
+        8.591739211364496e-05
+      ],
+      "reference_no_gap_D_phase": [
+        0.12489345325550805,
+        0.12488336094418842
+      ],
+      "reference_fraction_peak": 0.001564037808758456,
+      "reference_phase_ratios": [
+        0.0009134527539000777,
+        0.0006879811006371159
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        0.0008007169272685968,
+        0.0008007169272685968,
+        0.0008007169272685968,
+        0.0008007169272685968
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 16,
+      "level": "gray",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.06393760426186312,
+      "reference_no_gap_D": 0.12488840709984823,
+      "reference_gap_D": -0.002968416467904588,
+      "reference_gap_D_phase": [
+        -0.0029957639581490586,
+        -0.0029410689776601176
+      ],
+      "reference_no_gap_D_phase": [
+        0.12489345325550805,
+        0.12488336094418842
+      ],
+      "reference_fraction_peak": -0.046426770320438175,
+      "reference_phase_ratios": [
+        -0.02398655718182682,
+        -0.02355052711124991
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.023768542146538365,
+        -0.023768542146538365,
+        -0.023768542146538365,
+        -0.023768542146538365
+      ]
+    },
+    {
+      "dt_ms": 5,
+      "wavelength": 16,
+      "level": "light",
+      "gap_frames": 8,
+      "gap_ms": 160.0,
+      "scored_frames": 280,
+      "role": "secondary",
+      "reference_peak_raw": 0.06393760426186312,
+      "reference_no_gap_D": 0.12488840709984823,
+      "reference_gap_D": -0.001074763900708476,
+      "reference_gap_D_phase": [
+        -0.0010656073227957204,
+        -0.0010839204786212316
+      ],
+      "reference_no_gap_D_phase": [
+        0.12489345325550805,
+        0.12488336094418842
+      ],
+      "reference_fraction_peak": -0.01680957416400321,
+      "reference_phase_ratios": [
+        -0.00853213114874558,
+        -0.008679462743684854
+      ],
+      "predicted_gap_to_no_gap_by_phase": [
+        -0.008605796946215216,
+        -0.008605796946215216,
+        -0.008605796946215216,
+        -0.008605796946215216
+      ]
+    }
+  ]
+}

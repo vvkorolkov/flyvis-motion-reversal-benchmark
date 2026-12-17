@@ -1,0 +1,60 @@
+\subsection{Display and integration clocks}\label{sec:clockcheck}
+We use the 20-ms update as the primary computer-vision setting because the released flow-task configuration samples inputs and sets the training integration interval at 20 ms. Lappalainen et al.~\cite{flyvis} integrated responses to circular flashes and moving edges at 5~ms. For clustering, they computed central-column responses to naturalistic Sintel clips at 10~ms (Methods, Model characterization). In the Model training section they report that steps below 20~ms yielded no qualitative improvement in task performance or in the realism of tuning predictions. Here we ask whether the sign of the directional response to a gray gap is stable across steps (Table~\ref{tab:clock-effects}). With the weights fixed, a change of step changes the number of Euler updates per display frame and can change which time constants the simulator clips. Holding the physical movie fixed isolates these effects from display sampling.
+\begin{table}[tbp]\centering\small
+\caption{Effect of the integration step in checkpoint 000 at a fixed 50-Hz display. Each peak percentage uses the signed phase mean and the same step and wavelength's positive tuning maximum at 0.5--12 Hz. The no-gap percentages divide phase means. The criterion is evaluated separately at each of the two measured phases.}\label{tab:clock-effects}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Measurement & 20 ms & 10 ms & 5 ms\\
+\midrule
+Fast P3, diagnostic (\% of peak, $\lambda=12$) & $-0.3$ & $-17.9$ & $-27.7$\\
+Gray gap (\% of peak, $\lambda=12$) & $-34.8$ & $-21.9$ & $-1.1$\\
+Gray gap (\% of no gap, $\lambda=12$) & $-23.3$ & $-10.9$ & $-0.5$\\
+Gray gap (\% of peak, $\lambda=16$) & $-36.1$ & $-27.4$ & $-7.2$\\
+Gray gap (\% of no gap, $\lambda=16$) & $-24.0$ & $-14.4$ & $-3.7$\\
+Gray-gap criterion at both wavelengths & pass & pass & fail\\
+Full-range gain exponent at peak carrier, $\lambda=12$ & 0.79 & 0.97 & 1.02\\
+Three-tone residual (\% of peak, $\lambda=12$) & $-44.0$ & $-48.1$ & $-47.6$\\
+\bottomrule\end{tabular}\end{table}
+The fast diagnostic uses the 15.2-Hz grating with one bright frame in three. The gray gap lasts 80 ms. The exponent at the peak carrier uses the measured full-range log--log slopes, interpolated in frequency when the peak falls between measured carriers. The three-tone residual subtracts the three individually measured responses from the response to their sum (4-Hz carrier, 2-Hz modulation).
+\begin{table}[tbp]\centering\small
+\caption{Sinusoidal contrast probes for checkpoint 000. Each carrier $f$ and modulation frequency $m$ produces stimulus lines at $f$ and $f\pm m$. Signed means $D_g$ and $D_\mu$ are in membrane-activity units. The two ratios divide within phase by its duration-matched constant. The final column is the weaker phase's constant as a percentage of the same-clock tuning peak. At 100~Hz, a dagger denotes the maximum sampled over 0.5--12~Hz only.}\label{tab:clock-inband}
+\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}rrrrrrrrr@{}}\toprule
+Display & Step & $f$ & $m$ & $D_g$ & $D_\mu$ & \multicolumn{2}{c}{Phase ratios} & Control\\
+(Hz) & (ms) & (Hz) & (Hz) & & & 0.137 & 0.419 & (\%)\\\midrule
+50 & 20 & 4 & 1 & $+0.1043$ & $+0.1078$ & $+0.969$ & $+0.966$ & 63.0\\
+50 & 20 & 6 & 2 & $+0.1556$ & $+0.1647$ & $+0.949$ & $+0.941$ & 96.3\\
+50 & 20 & 9 & 3 & $+0.1281$ & $+0.1303$ & $+0.985$ & $+0.982$ & 76.2\\
+\midrule
+50 & 10 & 4 & 1 & $+0.0747$ & $+0.0763$ & $+0.978$ & $+0.979$ & 88.9\\
+50 & 10 & 6 & 2 & $+0.0822$ & $+0.0835$ & $+0.982$ & $+0.987$ & 97.3\\
+50 & 10 & 9 & 3 & $+0.0466$ & $+0.0438$ & $+1.064$ & $+1.063$ & 51.0\\
+\midrule
+50 & 5 & 4 & 1 & $+0.0635$ & $+0.0646$ & $+0.981$ & $+0.983$ & 96.6\\
+50 & 5 & 6 & 2 & $+0.0592$ & $+0.0592$ & $+1.000$ & $+1.000$ & 88.5\\
+50 & 5 & 9 & 3 & $+0.0282$ & $+0.0259$ & $+1.090$ & $+1.089$ & 38.7\\
+\midrule
+100 & 10 & 4 & 1 & $+0.0753$ & $+0.0769$ & $+0.979$ & $+0.979$ & 88.3$^\dagger$\\
+100 & 10 & 6 & 2 & $+0.0836$ & $+0.0850$ & $+0.980$ & $+0.986$ & 97.6$^\dagger$\\
+100 & 10 & 9 & 3 & $+0.0484$ & $+0.0456$ & $+1.061$ & $+1.059$ & 52.4$^\dagger$\\
+\midrule
+100 & 5 & 4 & 1 & $+0.0640$ & $+0.0651$ & $+0.981$ & $+0.983$ & 96.4$^\dagger$\\
+100 & 5 & 6 & 2 & $+0.0602$ & $+0.0603$ & $+0.999$ & $+0.999$ & 89.2$^\dagger$\\
+100 & 5 & 9 & 3 & $+0.0293$ & $+0.0270$ & $+1.083$ & $+1.082$ & 40.0$^\dagger$\\
+\bottomrule\end{tabular}\end{table}
+At 50\,Hz, 9 of 9 probe--step pairs cleared the 10\% two-phase control cutoff. Across those pairs 18 of 18 phase ratios were positive. The largest component frequency was 12\,Hz. At 100\,Hz the carrier and sinusoidal gain were both resampled at every physical display frame. Their strength percentages use only the sampled in-band maximum. The 100-Hz percentages describe that sampled band only.
+\begin{table}[tbp]\centering\small
+\caption{Fast-carrier P3 diagnostics. Signed means and ratios follow Table~\ref{tab:clock-inband}. At native 100\,Hz the carrier advances every frame and each gain value still lasts 20\,ms. Replay supplies the identical luminance of each original 50-Hz frame twice. The replay tests the input clock independently of changes in sampled motion. Its dash indicates that no tuning sweep was repeated with duplicated frames. A dagger denotes the restricted 100-Hz reference in Table~\ref{tab:clock-inband}.}\label{tab:clock-fast}
+\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Display (Hz) & Step (ms) & $D_g$ & $D_\mu$ & \multicolumn{2}{c}{Phase ratios} & Control\\
+& & & & 0.137 & 0.419 & (\%)\\\midrule
+Native 50 & 20 & $-0.0004$ & $+0.0105$ & $-0.042$ & $-0.042$ & 6.1\\
+Native 50 & 10 & $-0.0154$ & $+0.0053$ & $-2.877$ & $-2.877$ & 6.2\\
+Native 50 & 5 & $-0.0185$ & $+0.0033$ & $-5.623$ & $-5.621$ & 4.9\\
+Native 100 & 10 & $-0.0101$ & $+0.0061$ & $-1.669$ & $-1.668$ & 7.0$^\dagger$\\
+Native 100 & 5 & $-0.0145$ & $+0.0038$ & $-3.854$ & $-3.853$ & 5.6$^\dagger$\\
+Replay 100 & 10 & $-0.0154$ & $+0.0053$ & $-2.877$ & $-2.877$ & ---\\
+Replay 100 & 5 & $-0.0185$ & $+0.0033$ & $-5.623$ & $-5.621$ & ---\\
+\bottomrule\end{tabular}\end{table}
+The 15.20-Hz diagnostic carrier in Table~\ref{tab:clock-fast} exceeds the 12-Hz primary limit. At the 50-Hz display the tuning peaks for 20, 10 and 5\,ms, respectively, were 0.1710 at 7\,Hz, 0.0858 at 5.5\,Hz, 0.0669 at 4.5\,Hz. The matched fast control fell below the cutoff at 3 of 3 native 50-Hz steps and 2 of 2 native 100-Hz steps. A larger full-band 100-Hz peak could only decrease these percentages. Both phase ratios were negative for P8 (0,4) and P3 at 20\,ms, P8 (0,3) and P3 at 10\,ms, and P8 (0,3) and P3 at 5\,ms. The pair after P8 gives its high-frame indices.
+For the replay sham, the largest absolute change against native 50\,Hz was \(7.6\times 10^{-11}\) activity units over both phases, both matched steps and both constant and P3 conditions. Updating the drifting grating on every native 100-Hz frame changed P3 phase responses by up to 0.0053 units at the same integration step.
+At the trained update the signed constant response was negative at every half-hertz grid point from 18.5 to 24.5\,Hz.
+The 2.5-ms refinement sampled the three smooth gains and the fast P3 condition at a 50-Hz display. For the smooth gains the absolute differences in raw phase-mean $D$ from this reference, ordered as (5\,ms, 10\,ms), were 4\,Hz (0.00489, 0.01610), 6\,Hz (0.00862, 0.03168), 9\,Hz (0.00551, 0.02384). At 2.5\,ms, both phases preserved the control sign in 3 of 3 smooth probes. Fast P3 had $D=-0.01915$, phase ratios $-7.342$ and $-7.342$, and corresponding absolute differences (0.00063, 0.00379). Across these four conditions the 5-ms responses lay closer to the 2.5-ms measurements than the 10-ms responses.

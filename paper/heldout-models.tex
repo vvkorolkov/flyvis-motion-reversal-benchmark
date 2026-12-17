@@ -1,0 +1,27 @@
+\subsection{Testing a reduced description on held-out gains}\label{sec:heldout}
+Let $a_j=|\widehat g_j|/\mu$, $V=\sum_{j\ne0}a_j^2$ and $Z=\sum_{j\ne0}a_j^{3/2}T(f_j)$, with the baseline $T_c=T(f)$. We compared the unchanged duration-matched control, the quadratic spectral rule, the same rule with exponent $3/2$, and a two-coefficient model
+\[\widehat D=T_c+\beta Z+\gamma V T_c.\]
+The last term allows modulation energy to change the carrier-dependent baseline. It vanishes for constant gain. Coefficients minimize squared raw prediction errors scaled by the tuning peak. Each primitive waveform at each carrier has equal weight in the fit. The quadratic and power formulas retain their independently measured tuning at the matching display, update and wavelength.
+We used the 10-ms pulse sweep for training. Its 284 primitive waveforms were split into five folds by a deterministic hash, retaining both carriers and all nominal repetitions together. Each test prediction uses coefficients estimated exclusively from its training fold. We also held out each fundamental period in turn, each nominal period after excluding every shared primitive from training, and each waveform family (exhaustive or ranked). A carrier-transfer test trained on one carrier and evaluated the other only on disjoint waveforms. The complete-sweep fit ($\beta=0.730$, $\gamma=-0.120$) was frozen for all smooth and component tests.
+\begin{table}[tbp]\centering\small
+\caption{Held-out mean absolute error in units of the matched tuning peak. The first five rows pool the two sweep carriers. Smooth and component probes were evaluated with the frozen fit. Each component row includes every full carrier-plus-two-sideband stimulus at that clock and wavelength.}\label{tab:heldout-models}
+\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}lrrrrr@{}}\toprule
+Test set & $n$ & Unchanged & Quadratic & Power 1.5 & Interaction\\\midrule
+Primitive waveform & 580 & 0.212 & 0.096 & 0.071 & 0.056\\
+Fundamental period & 580 & 0.212 & 0.096 & 0.071 & 0.059\\
+Nominal period & 580 & 0.212 & 0.096 & 0.071 & 0.059\\
+Waveform family & 580 & 0.212 & 0.096 & 0.071 & 0.142\\
+Opposite carrier + new waveform & 580 & 0.212 & 0.096 & 0.071 & 0.231\\
+Smooth, 20\,ms & 18 & 0.028 & 0.090 & 0.157 & 0.106\\
+Smooth, 10\,ms & 18 & 0.006 & 0.083 & 0.158 & 0.103\\
+Components, 20\,ms, $\lambda=16$ & 7 & 0.058 & 0.054 & 0.100 & 0.068\\
+Components, 20\,ms, $\lambda=12$ & 7 & 0.063 & 0.049 & 0.086 & 0.054\\
+Components, 10\,ms, $\lambda=16$ & 7 & 0.113 & 0.088 & 0.083 & 0.075\\
+Components, 10\,ms, $\lambda=12$ & 7 & 0.124 & 0.100 & 0.084 & 0.082\\
+Components, 5\,ms, $\lambda=16$ & 7 & 0.129 & 0.104 & 0.095 & 0.089\\
+Components, 5\,ms, $\lambda=12$ & 7 & 0.136 & 0.112 & 0.101 & 0.096\\
+\bottomrule\end{tabular}\end{table}
+On the fast sweep carrier the fixed $3/2$ rule predicted 278/290 signs, with sensitivity 0.945 for negative responses and specificity 0.972 for positive responses. For the quadratic rule the corresponding fractions were 0.759 and 0.986. The unchanged control gave balanced accuracy 0.500 and the fitted interaction 0.945. The fixed power rule got 254/266 of the exhaustive fast signs and 24/24 of the independently ranked fast signs. All 290 measured slow responses were positive. Regressing the normalized measured response change on the predicted change (with intercept) gave slope 0.501 on the slow carrier and 0.937 on the fast. The slow-carrier slope corresponds to a roughly 2.00-fold overestimate of the scale of gain-dependent changes around the carrier response.
+For the grouped waveform split (Table~\ref{tab:heldout-models}), the fitted-minus-quadratic difference in normalized mean absolute error was $-0.040$. A paired resampling interval was $[-0.044, -0.036]$, obtained from 1000 bootstrap draws of whole primitive waveforms, jointly across carriers and repeated nominal periods. This interval conditions on the finite waveform set, frozen predictions and checkpoint.
+The 18 eligible smooth probes at the trained 20-ms update had 18 correct quadratic signs and 0 observed reversals. The quadratic rule was within 10\% of the tuning peak for 12/18, with a maximum error of 0.252 of peak. Corresponding raw MAE values were 0.01534 for the quadratic rule and 0.00474 for the unchanged control. At 10\,ms the 90th percentile of the quadratic error on the fast pulse sweep was 0.113 of peak. These are finite-design accuracy ranges.
+On the slow sweep the largest quadratic error included A-P16\_001 (predicted $+0.1122$, measured $+0.0699$). For the 20-ms, wavelength-12 component tests the fitted model's largest raw discrepancy had predicted $+0.1326$ and measured $+0.1071$. When the fitted interaction was transferred to a new waveform family or to a new carrier together with new waveforms, its mean error was 0.142 or 0.231 of peak. Both exceeded the fixed quadratic error of 0.096 on the same use-once test rows. The fit describes amplitude changes within the two-carrier pulse collection but fails as a general replacement across carrier and stimulus families.

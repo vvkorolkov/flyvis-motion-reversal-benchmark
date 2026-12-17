@@ -1,0 +1,53 @@
+\input{pilot-methods}
+\subsection{Measured responses}\label{sec:flyresults}
+At the configured 20-ms update, each of the \SmoothCount{} sinusoidally modulated gratings in the primary panel gave a positive directional response at both initial phases. The same panel preserved direction at 10~ms. Across well-driven carriers, the full-range contrast exponents spanned \FullSlopeLow{}--\FullSlopeHigh{} (Section~\ref{sec:contrast-probe}). In the 4-Hz carrier experiment, adding the sidebands at 2 and 6~Hz produced a smaller response than the sum of the three individually measured responses (Table~\ref{tab:component-addition}). The following measurements report signed mirror differences on the tuning-peak scale and retain the phase-specific observations.
+
+\paragraph{Diagnostic responses to the original waveforms.}
+The independent slow calibration yielded mirror differences \(+0.041905\) and \(+0.041853\) at the two phases. Both constant-gain controls had positive mirror differences at both scoring durations. On the 272-frame window the respective values were \(+0.076922,+0.076899\) on scene \(A\) and \(+0.005347,+0.005351\) on scene \(B\). Thus the fast unmodulated grating produced a consistently smaller measurable response.
+
+\begin{table}[htbp]\centering\small
+\caption{Original 10-ms FlyVis panel. The 15.20-Hz fast carrier is diagnostic. Raw \(D\) is averaged across the two phases in membrane-activity units. Normalized entries give the two phase-specific scores \(D_g/D_\mu\), ordered \(0.137,0.419\) turns, using duration-matched controls. Negative entries in both phases satisfy the reversal criterion. \(P\) counts frames in the stored cycle. The uniform eight-frame sequence repeats after four frames.}
+\label{tab:fly-score}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lr rr rr@{}}\toprule
+ & & \multicolumn{2}{c}{Scene \(A\), 6.69 Hz} & \multicolumn{2}{c}{Scene \(B\), 15.20 Hz}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Gain & \(P\) & Raw \(D\) & Phase scores & Raw \(D\) & Phase scores\\\midrule
+Constant & 1 & $+0.07691$ & $+1.000,\ +1.000$ & $+0.00535$ & $+1.000,\ +1.000$ \\
+Uniform peaks & 8 & $+0.03183$ & $+0.414,\ +0.413$ & $+0.01609$ & $+3.015,\ +3.001$ \\
+Alternating gaps 3, 5 & 8 & $+0.04851$ & $+0.632,\ +0.630$ & $-0.01647$ & $-3.072,\ -3.086$ \\
+Adjacent peaks & 8 & $+0.05046$ & $+0.654,\ +0.658$ & $+0.02416$ & $+4.531,\ +4.502$ \\
+Mixed 6/19-frame blocks & 136 & $+0.05530$ & $+0.721,\ +0.717$ & $+0.02643$ & $+4.924,\ +4.956$ \\
+One peak in three & 3 & $+0.06392$ & $+0.831,\ +0.831$ & $-0.01537$ & $-2.877,\ -2.877$ \\
+Three-level gain & 13 & $+0.05715$ & $+0.741,\ +0.745$ & $+0.02776$ & $+5.197,\ +5.197$ \\
+\bottomrule\end{tabular}
+\end{table}
+
+All six nonconstant gains gave a positive slow-grating response at each phase. On the fast diagnostic grating, alternating gaps of three and five frames between peaks and one peak every three frames gave negative responses at both phases. Their signed phase means were \FastEightPercent{}\% and \FastThreePercent{}\% of the 10-ms tuning peak. The 272-frame unmodulated fast response was \FastControlPercent{}\% of peak, below the two-phase strength criterion. None of the six schedules produced a shared reversal in this checkpoint.
+
+The absolute scale across speeds and the phase ranges are shown in Figure~\ref{fig:fly-pilot}.
+
+\input{pilot-figure}
+
+Figure~\ref{fig:sideband-panel} relates these signs to the temporal frequencies in the movies. For each waveform, the second-order calculation weights the signed constant-gain tuning curve by the power in each stimulus component and sums the contributions. The three-frame pulse train moves some power to the backward side of the tuning curve, where the diagnostic fast carrier has a negative contribution. The sign of the sum agrees with the network readout for each of the six waveforms at each speed. The response magnitudes differ, including for both waveforms that reverse the fast response.
+
+\input{sideband-figure}
+
+\paragraph{Checks on the measurement.} A separate analysis regenerated the 60 phase/direction sequences (15 conditions, four presentations per condition), checked the saved luminances and reconstructed all readouts from the archived cell-type means. An additional replay of the rightward 136-frame waveform on scene \(A\) at phase \(0.137\) used the public \texttt{Network.simulate} entry point. All four population traces over 272 display frames agreed with the archived outputs at the stored precision.
+
+\input{clock-sensitivity}
+
+\input{sweep-figure}
+
+\paragraph{Decomposing the response.}
+We varied grating contrast, tested component addition and changed the luminance of the intervals between displaced gratings. These experiments all use checkpoint 000. Positive and negative signs refer to the same mirror-odd T4/T5 readout as above. For a single subtype we also retain the difference between mirror presentations before combining cell types. This distinguishes an offset shared by both directions from a contribution to the directional signal. The units are model membrane activity.
+\input{probe-contrast}
+\input{probe-components}
+\input{probe-brightness}
+\input{brightness-factorial}
+
+\subsection{Modeling and intervening on departures from spectral summation}
+\input{accuracy-tolerance}
+\input{heldout-models}
+\input{interaction-validation}
+\input{synapse-ablation}

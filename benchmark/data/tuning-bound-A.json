@@ -1,0 +1,19 @@
+{
+  "display_hz": "50",
+  "carrier_hz": "6693011820030751/1000000000000000",
+  "floor": "1/8",
+  "mean": "11/32",
+  "peak": "1",
+  "control": "961379037226727/12500000000000000",
+  "endpoint_measurements": {
+    "0": "-5182512377359663/10000000000000000000",
+    "25": "-1371781496237851/625000000000000000000"
+  },
+  "minimum_kernel": "-52452777286178125919744532688407/96137903722672700000000000000000",
+  "minimum_modulation_hz": "12193011820030751/1000000000000000",
+  "variance_over_mean_squared": "147/121",
+  "exact_bound": "560304012767887455685364813543453/1661812335777628100000000000000000",
+  "lower_decimal": 0.33716443229174786,
+  "evaluated_breakpoints": 105,
+  "scope": "specified second-order detector with odd periodic piecewise-linear tuning"
+}

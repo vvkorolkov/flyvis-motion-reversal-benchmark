@@ -1,0 +1,11 @@
+{
+  "model": "flow/0000/000",
+  "scene": "A",
+  "gain": "memory_A136",
+  "phase_turns": 0.137,
+  "direction": 1,
+  "scored_frames": 272,
+  "cell_types": 4,
+  "max_absolute_difference": 0.0,
+  "tolerance": 2e-05
+}

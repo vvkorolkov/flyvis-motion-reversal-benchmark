@@ -1,0 +1,43 @@
+Motion direction under positive contrast modulation
+Copyright (c) 2026 Vasilii Korolkov
+
+Scope
+
+The MIT License below applies to the original software in benchmark/ and
+pilot/. The original data in benchmark/data/, pilot/results/ and
+pilot/predictions/, including the synthetic stimuli, measurements, forecasts
+and numerical certificates, are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+For data attribution, credit Vasilii Korolkov, identify the source as the
+companion to "Can Contrast Modulation Reverse the Estimated Direction of
+Rightward Motion at Two Speeds? Correlation Detectors and the FlyVis Optic
+Flow Model" (2026), link to CC BY 4.0 and indicate any changes.
+
+These licenses do not cover the manuscript, third-party works or software,
+FlyVis model weights, or any materials to which the author does not hold
+the applicable rights. Third-party terms continue to apply.
+
+MIT License
+
+Copyright (c) 2026 Vasilii Korolkov
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

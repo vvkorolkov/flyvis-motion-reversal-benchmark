@@ -1,0 +1,10 @@
+{
+  "phase_cases": 192,
+  "phase_max_abs_score_error": 7.105427357601002e-15,
+  "left_max_abs_score_error": 7.105427357601002e-15,
+  "stationary_cases": 12,
+  "stationary_max_abs_raw": 0.0,
+  "max_main_score_error": 2.886579864025407e-15,
+  "gratings_sha256": "72aafc5ae71539436cc2c8fb12d85ea84cbf28f8de0349c7f06991c8a551d5a4",
+  "scores_sha256": "eb58555803244123ee160c228733eb8cc89997730afe7266e6672f3fa24da06d"
+}

@@ -1,0 +1,76 @@
+\begin{figure}[tbp]\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=0.57cm,every node/.style={font=\sffamily\small}]
+\definecolor{pilotPOS}{RGB}{12,99,108}
+\definecolor{pilotNEG}{RGB}{150,68,17}
+\begin{scope}[xshift=0cm]
+\node[anchor=west,font=\sffamily\bfseries\small] at (0,7.87) {a \quad Slow grating (6.69 Hz)};
+\draw[black!17] (0,6.5) -- (5,6.5);
+\draw[black!58,line width=.6pt] (1,.7) -- (1,7.32);
+\draw[black!68] (0.000,.65) -- (0.000,.48) node[below,font=\sffamily\scriptsize] {$-0.02$};
+\draw[black!68] (1.000,.65) -- (1.000,.48) node[below,font=\sffamily\scriptsize] {$0$};
+\draw[black!68] (2.000,.65) -- (2.000,.48) node[below,font=\sffamily\scriptsize] {$0.02$};
+\draw[black!68] (3.000,.65) -- (3.000,.48) node[below,font=\sffamily\scriptsize] {$0.04$};
+\draw[black!68] (4.000,.65) -- (4.000,.48) node[below,font=\sffamily\scriptsize] {$0.06$};
+\draw[black!68] (5.000,.65) -- (5.000,.48) node[below,font=\sffamily\scriptsize] {$0.08$};
+\draw[black!68,line width=.5pt] (0,.65) -- (5,.65);
+\node[anchor=east,font=\sffamily\small] at (-.15,7) {Constant contrast};
+\draw[pilotPOS,line width=.68pt] (4.84493,6.860) -- (4.84493,7.140) (4.84610,6.860) -- (4.84610,7.140) (4.84493,7) -- (4.84610,7);
+\fill[pilotPOS] (4.84552,7) circle (2.05pt);
+\node[anchor=east,font=\sffamily\small] at (-.15,6) {Peaks 0 and 4, 8};
+\draw[pilotPOS,line width=.68pt] (2.58955,5.860) -- (2.58955,6.140) (2.59339,5.860) -- (2.59339,6.140) (2.58955,6) -- (2.59339,6);
+\fill[pilotPOS] (2.59147,6) circle (2.05pt);
+\node[anchor=east,font=\sffamily\small] at (-.15,5) {Peaks 0 and 3, 8};
+\draw[pilotPOS,line width=.68pt] (3.42206,4.860) -- (3.42206,5.140) (3.42896,4.860) -- (3.42896,5.140) (3.42206,5) -- (3.42896,5);
+\fill[pilotPOS] (3.42551,5) circle (2.05pt);
+\node[anchor=east,font=\sffamily\small] at (-.15,4) {Adjacent peaks, 8};
+\draw[pilotPOS,line width=.68pt] (3.51606,3.860) -- (3.51606,4.140) (3.52996,3.860) -- (3.52996,4.140) (3.51606,4) -- (3.52996,4);
+\fill[pilotPOS] (3.52301,4) circle (2.05pt);
+\node[anchor=east,font=\sffamily\small] at (-.15,3) {Two block lengths, 136};
+\draw[pilotPOS,line width=.68pt] (3.75744,2.860) -- (3.75744,3.140) (3.77295,2.860) -- (3.77295,3.140) (3.75744,3) -- (3.77295,3);
+\fill[pilotPOS] (3.76520,3) circle (2.05pt);
+\node[anchor=east,font=\sffamily\small] at (-.15,2) {One peak, 3};
+\draw[pilotPOS,line width=.68pt] (4.19322,1.860) -- (4.19322,2.140) (4.19832,1.860) -- (4.19832,2.140) (4.19322,2) -- (4.19832,2);
+\fill[pilotPOS] (4.19577,2) circle (2.05pt);
+\node[anchor=east,font=\sffamily\small] at (-.15,1) {Three full peaks, 13};
+\draw[pilotPOS,line width=.68pt] (3.85000,0.860) -- (3.85000,1.140) (3.86494,0.860) -- (3.86494,1.140) (3.85000,1) -- (3.86494,1);
+\fill[pilotPOS] (3.85747,1) circle (2.05pt);
+\end{scope}
+\begin{scope}[xshift=5.73cm]
+\node[anchor=west,font=\sffamily\bfseries\small] at (0,7.87) {b \quad Fast grating (15.20 Hz)};
+\draw[black!17] (0,6.5) -- (5,6.5);
+\draw[black!58,line width=.6pt] (1,.7) -- (1,7.32);
+\draw[black!68] (0.000,.65) -- (0.000,.48) node[below,font=\sffamily\scriptsize] {$-0.02$};
+\draw[black!68] (1.000,.65) -- (1.000,.48) node[below,font=\sffamily\scriptsize] {$0$};
+\draw[black!68] (2.000,.65) -- (2.000,.48) node[below,font=\sffamily\scriptsize] {$0.02$};
+\draw[black!68] (3.000,.65) -- (3.000,.48) node[below,font=\sffamily\scriptsize] {$0.04$};
+\draw[black!68] (4.000,.65) -- (4.000,.48) node[below,font=\sffamily\scriptsize] {$0.06$};
+\draw[black!68] (5.000,.65) -- (5.000,.48) node[below,font=\sffamily\scriptsize] {$0.08$};
+\draw[black!68,line width=.5pt] (0,.65) -- (5,.65);
+\draw[pilotPOS,line width=.68pt] (1.26734,6.860) -- (1.26734,7.140) (1.26756,6.860) -- (1.26756,7.140) (1.26734,7) -- (1.26756,7);
+\fill[pilotPOS] (1.26745,7) circle (2.05pt);
+\node[anchor=west,font=\sffamily\scriptsize,text=black!75] at (1.4175,7) {control};
+\draw[pilotPOS,line width=.68pt] (1.80284,5.860) -- (1.80284,6.140) (1.80603,5.860) -- (1.80603,6.140) (1.80284,6) -- (1.80603,6);
+\fill[pilotPOS] (1.80444,6) circle (2.05pt);
+\draw[pilotNEG,line width=.68pt] (0.17426,4.860) -- (0.17426,5.140) (0.17863,4.860) -- (0.17863,5.140) (0.17426,5) -- (0.17863,5);
+\fill[pilotNEG] (0.17645,5) +(-2pt,-2pt) rectangle +(2pt,2pt);
+\draw[pilotPOS,line width=.68pt] (2.20467,3.860) -- (2.20467,4.140) (2.21124,3.860) -- (2.21124,4.140) (2.20467,4) -- (2.21124,4);
+\fill[pilotPOS] (2.20795,4) circle (2.05pt);
+\draw[pilotPOS,line width=.68pt] (2.31639,2.860) -- (2.31639,3.140) (2.32615,2.860) -- (2.32615,3.140) (2.31639,3) -- (2.32615,3);
+\fill[pilotPOS] (2.32127,3) circle (2.05pt);
+\draw[pilotNEG,line width=.68pt] (0.23152,1.860) -- (0.23152,2.140) (0.23170,1.860) -- (0.23170,2.140) (0.23152,2) -- (0.23170,2);
+\fill[pilotNEG] (0.23161,2) +(-2pt,-2pt) rectangle +(2pt,2pt);
+\draw[pilotPOS,line width=.68pt] (2.38793,0.860) -- (2.38793,1.140) (2.38846,0.860) -- (2.38846,1.140) (2.38793,1) -- (2.38846,1);
+\fill[pilotPOS] (2.38819,1) circle (2.05pt);
+\node[anchor=west,font=\sffamily\scriptsize,text=black!75] at (2.5382,1) {$5.20\times$ control};
+\end{scope}
+\node at (5.36,-.62) {Raw mirror difference $D$ (activity units)};
+\end{tikzpicture}}
+\caption{FlyVis directional responses in raw model activity units on a common horizontal scale.
+Row labels give the waveform and its period in display frames.
+Markers show the two-phase mean. End ticks give the phase range, often narrower than a marker.
+Circles indicate positive responses and squares indicate reversals.
+The constant row shows the 272-frame baseline. Ratios use controls matched by phase and window length.
+Scene B is diagnostic. The two negative responses in that panel have phase means of \FastEightPercent{}\% and \FastThreePercent{}\% of the 10-ms tuning peak.}
+\label{fig:fly-pilot}
+\end{figure}

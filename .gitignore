@@ -1,0 +1,7 @@
+qa/
+.DS_Store
+__pycache__/
+*.pyc
+*.aux
+*.log
+*.out

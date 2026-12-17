@@ -1,0 +1,374 @@
+{
+  "model": "flow/0000/000",
+  "passed": true,
+  "completed_utc": "2026-12-06T18:00:09.733037+00:00",
+  "first_saved_utc": "2026-12-06T17:46:49.025458+00:00",
+  "scope": "Development-only replay of both archived phases and mirrored directions at wavelength 12; no held-out checkpoints.",
+  "coverage": {
+    "steps_ms": [
+      20,
+      10,
+      5
+    ],
+    "wavelength": 12,
+    "per_clock": {
+      "tuning_frequencies": 24,
+      "constant_contrast_movies": 32,
+      "gray_gap_durations": 4
+    },
+    "conditions": 180,
+    "phase_mirror_pairs": 360,
+    "mirrored_movies": 720
+  },
+  "landmarks": {
+    "full_range_exponents": "OLS(log gain, log mean oriented phase response) at each archival carrier",
+    "interpolated_forecasts": "Registered piecewise linear interpolation of independently remeasured eligible exponents at peak-relative carriers",
+    "gray_gap_mean_of_phase_ratios": "mean of the two phase-matched D_gap/D_no_gap ratios, exactly as used in the registered forecast"
+  },
+  "acquisition": {
+    "archive_sha256": {
+      "probe-brightness.json": "10e2098c7eee16e7804d44ff992751d29a963b02dd06fd9819dc7f0971171be7",
+      "probe-contrast.json": "c89f6fd714faa9d4a67af395d49164b95193a6f20973e8bb5a13ec14157c934a"
+    },
+    "completed_utc": "2026-12-06T18:00:09.733037+00:00",
+    "condition_count": 180,
+    "directions": [
+      1,
+      -1
+    ],
+    "engine": {
+      "backend_sha256": "b59c366d71522d7d22daff90b11412710f3ec6140d2844725bcddf50627f870d",
+      "checkpoint": "chkpt_00000",
+      "checkpoint_sha256": "d0e42857e738d0315897c2d50fde9eb3fb1a3fb1f071d55dfc13d53d72bccc3f",
+      "chunk_frames": 8,
+      "connectome_sha256": "bfbb0766251ff09e22723d0ebbf7b14793e70b3ae8ad0eea64eac9d28223351a",
+      "decoder_config": {
+        "flow": {
+          "const_weight": 0.001,
+          "kernel_size": 5,
+          "n_out_features": null,
+          "p_dropout": 0.5,
+          "shape": [
+            8,
+            2
+          ],
+          "type": "DecoderGAVP"
+        }
+      },
+      "device": "cpu",
+      "display_hz": 50,
+      "flow_requested": false,
+      "flyvis": "1.2.0",
+      "gray_seconds": 1,
+      "input_dtype": "float32",
+      "model": "flow/0000/000",
+      "model_config_sha256": "2aa8a9505324c82bbb4011ee2f7c375b5f8b1bddde1a5281e038baecf91fc5dd",
+      "numpy": "2.2.6",
+      "reduction_dtype": "float64",
+      "simulator": "flyvis.network.Network.simulate",
+      "threads": 2,
+      "torch": "2.14.1"
+    },
+    "first_saved_utc": "2026-12-06T17:46:49.025458+00:00",
+    "implementation_stamp": "89d44d545ec8a8ffef9a1e00f01333edd4ab47ffec88367c1c3b270f38f1b6af",
+    "phases_turns": [
+      0.137,
+      0.419
+    ],
+    "source_sha256": {
+      "drifting_movie": "6dabe6e3c48df4e357dd22ec76a7d5bee9183cda319e95c092265dc0e26775e8",
+      "eligibility.py": "d8354aeb93c39513b1d0f70df7da4ec350a5efdd9df73514df947577438d7134",
+      "endpoint_thresholds.py": "15e67c348e18632c9fc27ea17db85606ce9e41a6ec396bbca0ad9247929326b7",
+      "ensemble_engine.py": "b59c366d71522d7d22daff90b11412710f3ec6140d2844725bcddf50627f870d",
+      "prospective_readouts.py": "31f9d1824d84860907c7ceb955da10bb50af6be9fbcc0036ead1279f574e0e4c",
+      "quarter_movie": "20b3ffd5832be4c8a7399162b95f90c1097d752c799ebf54230afa2662ae7bf8",
+      "verify_ensemble_000.py": "31e49490bb38e1c2967ee9ecf625464133509f3a6d68102b4903b3e4b52fa7eb"
+    },
+    "tolerances": {
+      "gap_ratio": 0.0002,
+      "mirror_mean": 2e-05,
+      "phase_response": 2e-05,
+      "slope": 0.0002
+    },
+    "type": "acquisition_metadata",
+    "wavelength": 12
+  },
+  "source_forecast_sha256": "400fe13244135b37a3137d8352e4afbdc24e9ac97c8a6040fbddba1a82ccf942",
+  "evidence_sha256": "6d89ef50dc43b47dec3ec6f3f5b6acf48c0242c54eec7881ff53b9e38a7e2771",
+  "analysis_script_sha256": "a772ecf6ce438425907519ddc6f215704b7573c41409e745cb292bdc3b47c16d",
+  "clocks": [
+    {
+      "dt_ms": 20,
+      "official_replay": {
+        "orientation": 1,
+        "peak_hz": 7.0,
+        "peak": 0.17100483089967333,
+        "measured_carrier_exponents": {
+          "2.0": 1.0334600300962264,
+          "5.5": 0.8231993570668336,
+          "6.693011820030751": 0.777382005507651,
+          "12.0": 0.9980858035445974
+        },
+        "interpolated_forecast_exponents": {
+          "0.5": 0.9433483130836295,
+          "1.0": 0.7901488433022766,
+          "1.5": 0.9357047154719011
+        },
+        "gray_gap_phase_ratios": {
+          "40": [
+            -0.20005002664561247,
+            -0.20071646180786124
+          ],
+          "80": [
+            -0.22801848618572582,
+            -0.23810098004641492
+          ],
+          "160": [
+            0.015990563049975353,
+            0.017062956657410484
+          ]
+        },
+        "gray_gap_mean_of_phase_ratios": {
+          "40": -0.20038324422673687,
+          "80": -0.23305973311607037,
+          "160": 0.016526759853692917
+        },
+        "gray_gap_ratio_of_phase_means": {
+          "40": -0.20038278448951993,
+          "80": -0.2330527777542748,
+          "160": 0.01652602006791868
+        }
+      },
+      "archived_reference": {
+        "orientation": 1,
+        "peak_hz": 7.0,
+        "peak": 0.17100483595974017,
+        "measured_carrier_exponents": {
+          "2.0": 1.0334595672074613,
+          "5.5": 0.8231992826249214,
+          "6.693011820030751": 0.7773819243315121,
+          "12.0": 0.9980855678338574
+        },
+        "interpolated_forecast_exponents": {
+          "0.5": 0.9433480166720871,
+          "1.0": 0.790148753186925,
+          "1.5": 0.9357045234397776
+        },
+        "gray_gap_phase_ratios": {
+          "40": [
+            -0.20005001705858974,
+            -0.20071644604341546
+          ],
+          "80": [
+            -0.22801852242411544,
+            -0.23810101757796326
+          ],
+          "160": [
+            0.015990555723840907,
+            0.017062956262815867
+          ]
+        },
+        "gray_gap_mean_of_phase_ratios": {
+          "40": -0.2003832315510026,
+          "80": -0.23305977000103933,
+          "160": 0.01652675599332839
+        },
+        "gray_gap_ratio_of_phase_means": {
+          "40": -0.200382771817614,
+          "80": -0.2330528146317982,
+          "160": 0.016526016202075413
+        }
+      },
+      "max_absolute_errors": {
+        "mirror_mean": 6.535595147016959e-08,
+        "phase_response": 1.1092095075770914e-08,
+        "slope": 4.628887650959257e-07,
+        "interpolated_forecast_slope": 2.9641154242199264e-07,
+        "gap_ratio": 3.753154834140737e-08
+      },
+      "passed": true
+    },
+    {
+      "dt_ms": 10,
+      "official_replay": {
+        "orientation": 1,
+        "peak_hz": 5.5,
+        "peak": 0.08582167059786353,
+        "measured_carrier_exponents": {
+          "2.0": 1.0387505273494335,
+          "5.5": 0.9679533073049553,
+          "6.693011820030751": 0.9806592223767733,
+          "12.0": 1.1644173859989737
+        },
+        "interpolated_forecast_exponents": {
+          "0.5": 1.0235796944827595,
+          "1.0": 0.9679533073049553,
+          "1.5": 1.0345710230121157
+        },
+        "gray_gap_phase_ratios": {
+          "40": [
+            0.3064271769585091,
+            0.30404970600309106
+          ],
+          "80": [
+            -0.10830773627669572,
+            -0.10977380696671259
+          ],
+          "160": [
+            5.266075681392445e-05,
+            0.00023655008451622868
+          ]
+        },
+        "gray_gap_mean_of_phase_ratios": {
+          "40": 0.30523844148080004,
+          "80": -0.10904077162170416,
+          "160": 0.00014460542066507657
+        },
+        "gray_gap_ratio_of_phase_means": {
+          "40": 0.3052395516774318,
+          "80": -0.10904008701744507,
+          "160": 0.00014451955071500945
+        }
+      },
+      "archived_reference": {
+        "orientation": 1,
+        "peak_hz": 5.5,
+        "peak": 0.08582167731968665,
+        "measured_carrier_exponents": {
+          "2.0": 1.038750089618499,
+          "5.5": 0.9679531683926996,
+          "6.693011820030751": 0.9806590477644235,
+          "12.0": 1.1644166409606735
+        },
+        "interpolated_forecast_exponents": {
+          "0.5": 1.023579320784399,
+          "1.0": 0.9679531683926996,
+          "1.5": 1.0345706810456223
+        },
+        "gray_gap_phase_ratios": {
+          "40": [
+            0.30642718459395446,
+            0.3040497222003276
+          ],
+          "80": [
+            -0.10830774420405541,
+            -0.10977382026961198
+          ],
+          "160": [
+            5.2661402807759495e-05,
+            0.00023654635440785823
+          ]
+        },
+        "gray_gap_mean_of_phase_ratios": {
+          "40": 0.30523845339714106,
+          "80": -0.1090407822368337,
+          "160": 0.00014460387860780886
+        },
+        "gray_gap_ratio_of_phase_means": {
+          "40": 0.3052395635912657,
+          "80": -0.10904009762914504,
+          "160": 0.0001445180105859143
+        }
+      },
+      "max_absolute_errors": {
+        "mirror_mean": 6.190576195587438e-08,
+        "phase_response": 8.990244007578418e-09,
+        "slope": 7.450383001650351e-07,
+        "interpolated_forecast_slope": 3.736983604785138e-07,
+        "gap_ratio": 1.6197236551995786e-08
+      },
+      "passed": true
+    },
+    {
+      "dt_ms": 5,
+      "official_replay": {
+        "orientation": 1,
+        "peak_hz": 4.5,
+        "peak": 0.06689694855003983,
+        "measured_carrier_exponents": {
+          "2.0": 1.041142676414971,
+          "5.5": 1.0162055088659665,
+          "6.693011820030751": 1.042282544253152,
+          "12.0": 1.201387371415099
+        },
+        "interpolated_forecast_exponents": {
+          "0.5": 1.0393614501614705,
+          "1.0": 1.0233304138799677,
+          "1.5": 1.0439910640796148
+        },
+        "gray_gap_phase_ratios": {
+          "40": [
+            0.4571275417436978,
+            0.4568450300611289
+          ],
+          "80": [
+            -0.005747764156631136,
+            -0.0047688122817780496
+          ],
+          "160": [
+            -0.01938880190700042,
+            -0.018552790026923737
+          ]
+        },
+        "gray_gap_mean_of_phase_ratios": {
+          "40": 0.45698628590241336,
+          "80": -0.005258288219204593,
+          "160": -0.01897079596696208
+        },
+        "gray_gap_ratio_of_phase_means": {
+          "40": 0.45698625377271695,
+          "80": -0.005258176884245583,
+          "160": -0.018970700888387954
+        }
+      },
+      "archived_reference": {
+        "orientation": 1,
+        "peak_hz": 4.5,
+        "peak": 0.0668969543444826,
+        "measured_carrier_exponents": {
+          "2.0": 1.0411421650986956,
+          "5.5": 1.0162053192043903,
+          "6.693011820030751": 1.0422823245625525,
+          "12.0": 1.2013863007154402
+        },
+        "interpolated_forecast_exponents": {
+          "0.5": 1.039360961820531,
+          "1.0": 1.023330132317049,
+          "1.5": 1.0439908352506009
+        },
+        "gray_gap_phase_ratios": {
+          "40": [
+            0.4571275564831953,
+            0.45684504698359113
+          ],
+          "80": [
+            -0.005747764094713292,
+            -0.00476883025316543
+          ],
+          "160": [
+            -0.019388813621735713,
+            -0.018552803424705708
+          ]
+        },
+        "gray_gap_mean_of_phase_ratios": {
+          "40": 0.4569863017333932,
+          "80": -0.0052582971739393615,
+          "160": -0.01897080852322071
+        },
+        "gray_gap_ratio_of_phase_means": {
+          "40": 0.4569862696055904,
+          "80": -0.005258185846732774,
+          "160": -0.018970713449707095
+        }
+      },
+      "max_absolute_errors": {
+        "mirror_mean": 6.371043800162957e-08,
+        "phase_response": 8.069892157291925e-09,
+        "slope": 1.0706996589338047e-06,
+        "interpolated_forecast_slope": 4.883409394640381e-07,
+        "gap_ratio": 1.797138738084819e-08
+      },
+      "passed": true
+    }
+  ]
+}

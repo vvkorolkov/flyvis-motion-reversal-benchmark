@@ -1,0 +1,27 @@
+\subsection{Predicting a response at a second spatial wavelength}\label{sec:interaction-validation}
+
+We asked whether measurements at one spatial wavelength predict the quarter-step response at another. We used wavelengths 12 and 16 in turn as the source and target, keeping the integration step and initial phase fixed. The only measurement supplied at the target wavelength was the corresponding no-gap response. These are retrospective splits of the deterministic checkpoint-000 measurements. The two directions of the split reuse the same wavelengths.
+
+For each subtype or opponent readout $Y$, let $D_0>0$ denote the opponent response without a gap. At the source wavelength we measured $(Y_{K,b}-Y_0)/D_0$ for gap length $K$ and uniform level $b$. To predict the target response we multiplied this change by the target $D_0$ and added its measured $Y_0$. Using the common opponent scale avoids division by small subtype responses. For the opponent readout the rule reduces to applying the source ratio $D_{K,b}/D_0$ to the target no-gap response. A brightness-invariant comparison averages the source changes across dark, gray and light frames. Two further comparisons use the target no-gap response unchanged or set the directional response to zero.
+
+The wavelength split used all four positive gap lengths at the source. The joint split omitted the 80-ms gap at both wavelengths and used the two neighboring gap lengths, 40 and 160~ms, to interpolate linearly at 80~ms for each background. The error analysis compares each prediction to its held-out phase response in raw activity units and as a fraction of the target no-gap opponent response.
+
+\begin{table}[htbp]\centering\small
+\caption{Held-out quarter-step predictions. Mean absolute errors (MAE) average over phases and conditions. The last column counts conditions in which the predicted sign equals the observed sign at both phases. A zero prediction has no strict sign.}\label{tab:interaction-validation}
+\begin{tabular}{llrrr}\toprule
+Withheld & Predictor & Raw MAE & Normalized MAE & Sign matches \\\midrule
+Wavelength & Brightness-specific & 0.0023 & 0.014 & 66/72 \\
+Wavelength & Pooled brightness & 0.0089 & 0.044 & 54/72 \\
+Wavelength & No change from no gap & 0.1496 & 0.807 & 45/72 \\
+Wavelength & Zero directional signal & 0.0377 & 0.231 & 0/72 \\
+Wavelength and 80-ms gap & Brightness-specific & 0.0256 & 0.169 & 7/18 \\
+Wavelength and 80-ms gap & Pooled brightness & 0.0308 & 0.190 & 5/18 \\
+Wavelength and 80-ms gap & No change from no gap & 0.1878 & 1.041 & 7/18 \\
+Wavelength and 80-ms gap & Zero directional signal & 0.0100 & 0.049 & 0/18 \\
+\bottomrule\end{tabular}\end{table}
+
+The withheld gray 80-ms condition gave a negative response at both phases in 6 of the 6 clock--wavelength settings. Brightness-specific interpolation predicted both phases negative in 2 of them. Its predicted phase-mean relative responses spanned $-16.6\%$ to $+29.9\%$, against $-24.0\%$ to $-0.5\%$ measured. A direct measurement of the same interval at another wavelength and an estimate from neighboring gap lengths therefore provide different information.
+
+At a previously measured gap length (Table~\ref{tab:interaction-validation}), keeping brightness separate reduced mean absolute error from 0.044 to 0.014 in no-gap response units. For an unseen 80-ms interval the zero-response comparison had a lower normalized error (0.049) than interpolation (0.169). The zero comparison cannot predict a directional sign.
+
+For the joint holdout, the raw subtype MAEs of brightness-specific interpolation were $\mathrm{T4b}$ 0.0288, $\mathrm{T5b}$ 0.0105, $\mathrm{T4a}$ 0.0130, $\mathrm{T5a}$ 0.0217. The phase predictions, both source--target directions and all comparison errors accompany the code. This calibrated description concerns the tested quarter-step stimulus family and leaves the contributing synapses unidentified.
